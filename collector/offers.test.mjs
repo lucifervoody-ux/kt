@@ -99,3 +99,16 @@ test('название с маркой не дублирует наблюдае�
     [row('Новый X50', 2099990), row('X50', 2299990)], { brand: 'Belgee', site: 'dealer.example' });
   assert.equal(belgee.find(m => m.model === 'X50').price, 2299990);
 });
+
+test('цены Deepal и Star Truck остаются у собственных моделей', () => {
+  const deepal = labelledOffers('Deepal S09\nВсе места — главные\nОт 6 589 900 ₽\nDeepal S07\nОт 5 289 900 ₽\nDeepal G318\nОт 5 660 000 ₽', {brand: 'Deepal'});
+  assert.deepEqual(deepal.map(r => [r.model, r.price]), [['S09', 6589900], ['S07', 5289900], ['G318', 5660000]]);
+  const truck = labelledOffers('Star Truck\nот 1 619 900\n₽\nПодробнее о модели\nDEEPAL G318', {brand: 'Changan'});
+  assert.equal(truck.find(r => r.model === 'Star Truck').price, 1619900);
+});
+
+test('баннер TANK 300 с ценой после названия и выгоды перед заголовками', () => {
+  const rows = labelledOffers('TANK 300\nот\n4 099 000 ₽\nМодели в наличии\nвыгода до 400 000 ₽*\nTANK 300\nвыгода до 700 000 ₽*\nTANK 400',
+    {brand: 'TANK', site: 'tank-dynamica.ru'});
+  assert.deepEqual(rows, [{model: '300', price: 4099000, max_benefit: 400000}, {model: '400', price: '-', max_benefit: 700000}]);
+});
