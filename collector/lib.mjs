@@ -278,6 +278,14 @@ export function decideChange(site, prevSite) {
   }
   const changes = diffModels(prevSite.models, site.models);
   const diff = diffDetails(prevSite.models, site.models);
+  // Прочерк хранит неизвестную сумму. Изменение условий подтверждают две числовые величины.
+  const onlyMissingAmounts = diff.length > 0 && diff.every(item =>
+    item.type === 'changed' && !['price', 'max_benefit'].some(field =>
+      Number.isFinite(item.was[field]) && Number.isFinite(item.now[field]) && item.was[field] !== item.now[field]));
+  if (onlyMissingAmounts) {
+    const note = 'Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки';
+    return { change: CHANGE.check, changes, diff, comment: [site.comment, note].filter(Boolean).join('; ') };
+  }
   return { change: changes.length ? CHANGE.changed : CHANGE.same, changes, diff };
 }
 
