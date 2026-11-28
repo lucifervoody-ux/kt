@@ -218,3 +218,16 @@ test('даты исключены из сумм, повторный ID блок�
 test('дата окончания трейд-ин не превращается в выгоду 11 202 рубля', () => {
   assert.equal(benefitTotal('С учетом выгоды, получаемой при сдаче автомобиля в трейд-ин, действующей по 30.11.2026 (включительно) на автомобили 2025 г.в.'), null);
 });
+
+test('восстановленная или пропущенная сумма требует сверки, числовое изменение сохраняется', () => {
+  const report = (price, max_benefit) => ({ status: 'ok', models: [{ model: 'WEY 07', price, max_benefit }] });
+  const old = report(6149000, '-');
+  const current = report(6149000, 450000);
+  for (const [a, b] of [[current, old], [old, current]]) {
+    const change = decideChange(a, b);
+    assert.equal(change.change, CHANGE.check);
+    assert.match(change.comment, /сумм/);
+    assert.equal(change.diff.length, 1);
+  }
+  assert.equal(decideChange(report(6099000, 450000), old).change, CHANGE.changed);
+});
