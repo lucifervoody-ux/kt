@@ -14,7 +14,8 @@ const namesByBrand = {
   'jetour': 'T1|T1 Гибрид|T2|Dashing|Dashing AWD|X50|X70|X70+|X90+',
   'geely': 'Новый Coolray|Coolray|Cityray|Atlas|Atlas Pro|Monjaro|EX5|EX5 Гибрид|EX5 EM-i|Preface|Okavango|Emgrand',
   'gac': 'GS3|GS4|GS8|GS8 Traveller|AION V|HYPTEC HT|M8|S7|S9|Empow',
-  'changan': 'CS35 MAX|CS35PLUS|CS75PLUS|CS75PLUS NEW|CS75PLUS NEW AWD|CS75 PRO|CS95|CS95NEW|UNI-S|UNI-S 4x4|UNI-V|UNI-V 2.0|UNI-T|UNI-K|UNI-K iDD|UNI-Z|UNI-L|ALSVIN|EADO PLUS|HUNTERplus|Lamore|Deepal S07|Deepal S09|Deepal G318',
+  'deepal': 'S07|S09|G318',
+  'changan': 'Star Truck|CS35 MAX|CS35PLUS|CS75PLUS|CS75PLUS NEW|CS75PLUS NEW AWD|CS75 PRO|CS95|CS95NEW|UNI-S|UNI-S 4x4|UNI-V|UNI-V 2.0|UNI-T|UNI-K|UNI-K iDD|UNI-Z|UNI-L|ALSVIN|EADO PLUS|HUNTERplus|Lamore|Deepal S07|Deepal S09|Deepal G318',
   'jac': 'J7|T8 PRO|T9|RF8|JS3|JS4|JS6',
   'jaecoo': 'J6|J7|J8|JELAND J6|JELAND J7',
   'omoda': 'C5|C5 NEW|C7', 'exeed': 'VX|RX|TXL|LX|EXLANTIX ET|EXLANTIX ET8|EXLANTIX ES',
@@ -111,6 +112,8 @@ export function labelledOffers(text, site, names = []) {
     const facts = inline ? [inline] : [];
     const reverse = ['tank-dynamica.ru','chery-center-spb.ru','belgee-cartelauto42.ru'].includes(host);
     if (reverse) {
+      // В верхнем баннере «Динамики» цена стоит непосредственно после названия модели.
+      if (host === 'tank-dynamica.ru' && /^от\s+/i.test(lines[i+1] || '')) facts.push(lines[i+1]);
       const prior = lines.slice(Math.max(0,i-4),i).join(' ');
       const b = prior.match(/(?:выгода\s*до|выгода)\s*([\d ,]+)\s*(?:₽|руб)\s*[*]*$/i);
       const p = prior.match(/(?:спеццена от|цена от:\s*от)\s+([\d ,]+)\s*₽[*]*$/i);
