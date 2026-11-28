@@ -89,3 +89,13 @@ test('сноски WEY привязаны к модели и версии 80 Л�
   assert.equal(labelledOffers('WEY 80\n' + lounge, site)[0].max_benefit, '-');
   assert.equal(labelledOffers('WEY 07\n' + note, site)[0].max_benefit, '-');
 });
+
+test('название с маркой не дублирует наблюдаемую модель, разные поколения сохраняются', () => {
+  const row = (model, price) => ({ model, price, max_benefit: '-' });
+  const gac = reconcileOffers([row('НОВЫЙ GAC S9', 6599000)], [row('S9', 6599000)],
+    { brand: 'GAC', site: 'gac-autoimport.ru' });
+  assert.deepEqual(gac.map(m => m.model), ['S9']);
+  const belgee = reconcileOffers([{ ...row('Новый X50', 2099990), modelDetail: true }],
+    [row('Новый X50', 2099990), row('X50', 2299990)], { brand: 'Belgee', site: 'dealer.example' });
+  assert.equal(belgee.find(m => m.model === 'X50').price, 2299990);
+});
