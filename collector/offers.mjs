@@ -175,7 +175,8 @@ export function reconcileOffers(rows, labelled, site) {
     if (!name || anchoredOnly || key(name) === key(brand) || (host === 'demidich.ru' && /^(haval|tenet(?: plus)?|changan(?: uni)?|jac|sollers)$/i.test(name))) continue;
     let model = lookup.get(key(name)) || name;
     const bare = model.replace(/^нов(?:ая|ый)\s+/i,'');
-    if (observed.has(key(bare))) model = observed.get(key(bare)).model;
+    const candidate = cleanModel(bare, site.brand);
+    if (!observed.has(key(model)) && observed.has(key(candidate))) model = observed.get(key(candidate)).model;
     const fact = observed.get(key(model));
     // Полный текст карточки и числа из чужого блока не могут опровергать подписанную цену.
     const confirmedPrice = validPrice(fact?.price);
