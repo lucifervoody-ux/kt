@@ -120,6 +120,11 @@ export function parseAmounts(text) {
 
 // Чистит название модели: убирает марку в начале и хвост с ценой.
 // «TENET T8 - от 2 899 000 ₽*» → «T8».
+// В меню ESTEO те же автомобили EXLANTIX подписаны сокращённо.
+function esteoModel(name, brand) {
+  return /^esteo$/i.test(brand) && /^(?:ET8?|ES)$/i.test(name) ? 'EXLANTIX ' + name.toUpperCase() : name;
+}
+
 export function cleanModel(name, brand = '') {
   let m = String(name || '').replace(/[\u00a0\u202f]/g, ' ').replace(/[¹²³⁴⁵⁶⁷⁸⁹⁰*]/g, '').replace(/\s+/g, ' ').trim();
   // «Ли Л6 | Li L6» — берём латинское название после черты.
@@ -130,7 +135,7 @@ export function cleanModel(name, brand = '') {
   if (/^(?:\+7(?:\D|$)|Подробнее о модели$|Обзор$|О модели$|Подробнее$|Честный trade-in$|Получи список наличия)/i.test(m)) return '';
   if (/^#rec|[{}<>]|расход топлива|дорожный просвет|кол\. мест|антикор|оформление|публичной офертой|компенсация проезда|авто с птс|госпрограмма|соцпрограмма|тест-драйв|открой другой|интеллектуальный$|^динамике$|приобретая|лизинг для|премиальные автомобили|^новинка$|^новая модель$|готов ко всему/i.test(m)) return '';
   m = m.replace(/\s+\d[.,]\d(?:hyb|t|\s+(?:AT|MT|CVT))(?=\s|$).*$/i, '').replace(/,\s*II(?:\s+Dragon)?$/i, '');
-  return m.replace(/[\s*\-–—:]+$/, '').trim();
+  return esteoModel(m.replace(/[\s*\-–—:]+$/, '').trim(), brand);
 }
 
 // Цены из текста. Если рядом есть «от 2 199 000», берём только такие суммы:
@@ -276,8 +281,11 @@ export function decideChange(site, prevSite) {
   if (!prevSite || prevSite.status !== 'ok' || !prevSite.models?.length) {
     return { change: CHANGE.first, changes: [`Записано моделей: ${site.models.length}`] };
   }
-  const changes = diffModels(prevSite.models, site.models);
-  const diff = diffDetails(prevSite.models, site.models);
+  const previous = /^esteo$/i.test(site.brand)
+    ? mergeModels(prevSite.models.map(row => ({ ...row, model: esteoModel(row.model, site.brand) })))
+    : prevSite.models;
+  const changes = diffModels(previous, site.models);
+  const diff = diffDetails(previous, site.models);
   // Прочерк хранит неизвестную сумму. Изменение условий подтверждают две числовые величины.
   const onlyMissingAmounts = diff.length > 0 && diff.every(item =>
     item.type === 'changed' && !['price', 'max_benefit'].some(field =>

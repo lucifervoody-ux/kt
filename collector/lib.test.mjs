@@ -231,3 +231,13 @@ test('восстановленная или пропущенная сумма т
   }
   assert.equal(decideChange(report(6099000, 450000), old).change, CHANGE.changed);
 });
+
+test('ESTEO: сокращения EXLANTIX совпадают с карточкой и прежними строками отчёта', () => {
+  for (const name of ['ET8', 'ET', 'ES']) assert.equal(cleanModel(name, 'ESTEO'), 'EXLANTIX ' + name);
+  assert.equal(cleanModel('ES', 'Lexus'), 'ES');
+  const row = (model, price) => ({ model, price, max_benefit: '-' });
+  const previous = {status: 'ok', models: [row('ET', 6990000), row('EXLANTIX ET', 5840000)]};
+  const current = {brand: 'ESTEO', status: 'ok', models: [row('EXLANTIX ET', 5840000)]};
+  assert.equal(decideChange(current, previous).change, CHANGE.same);
+  assert.equal(decideChange({...current, models: [row('EXLANTIX ET', 5800000)]}, previous).change, CHANGE.changed);
+});
