@@ -2,6 +2,7 @@
 name: Сайты и скрипт Конгет
 
 on:
+  workflow_call:
   workflow_dispatch:
     inputs:
       site:
