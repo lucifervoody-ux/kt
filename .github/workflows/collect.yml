@@ -1,5 +1,5 @@
 # Сбор УТП. Запускается кнопкой «Сверить УТП» в приложении,
-# вручную на вкладке Actions или сам 1-го числа каждого месяца.
+# вручную на вкладке Actions или после проверки сайтов 1-го и 5-го числа.
 name: Сбор УТП
 
 on:
@@ -10,7 +10,7 @@ on:
         required: false
         default: ''
   schedule:
-    - cron: '0 4 1 * *' # 1-е число, 07:00 по Москве
+    - cron: '0 4 1,5 * *' # 1-е и 5-е числа, 07:00 по Москве
 
 permissions:
   contents: write
@@ -21,7 +21,16 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  health:
+    if: github.event_name == 'schedule'
+    uses: ./.github/workflows/health.yml
+    secrets: inherit
+
   run:
+    needs: health
+    if: >-
+      ${{ !cancelled() && (needs.health.result == 'success' ||
+          (github.event_name == 'workflow_dispatch' && needs.health.result == 'skipped')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 360 # максимум GitHub для одного запуска — 6 часов
     steps:
@@ -39,7 +48,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       # Пока ждали, «Работа сайтов» могла сохранить свежий результат: забираем его.
       - name: Забрать свежий результат проверки работы
-        run: git pull --ff-only origin ${{ github.ref_name }} || true
+        run: git pull --ff-only origin ${{ github.ref_name }}
       # Браузер Playwright берём из кэша: так не качаем его заново при каждом запуске.
       - uses: actions/cache@v4
         with:
