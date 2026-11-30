@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-25",
-  "checked_at": "2026-11-25T16:01:19.815Z",
-  "total_seconds": 753,
+  "date": "2026-11-30",
+  "checked_at": "2026-11-30T03:16:53.644Z",
+  "total_seconds": 485,
   "parallel": 6,
   "summary": {
     "Скрипта нет": 14,
     "Токен не тот": 0,
     "Скрипт без токена": 0,
-    "Проверить вручную": 29,
-    "Сайт не открылся": 9,
-    "Скрипт есть": 255
+    "Проверить вручную": 22,
+    "Сайт не открылся": 8,
+    "Скрипт есть": 263
   },
   "sites": [
     {
@@ -22,7 +22,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 24
+      "seconds": 19
     },
     {
       "id": 40,
@@ -34,7 +34,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 16
+      "seconds": 15
     },
     {
       "id": 52,
@@ -46,7 +46,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 16
+      "seconds": 15
     },
     {
       "id": 53,
@@ -58,7 +58,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 17
+      "seconds": 16
     },
     {
       "id": 162,
@@ -70,7 +70,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 24
+      "seconds": 14
     },
     {
       "id": 171,
@@ -82,7 +82,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 16
+      "seconds": 23
     },
     {
       "id": 173,
@@ -94,7 +94,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 17
+      "seconds": 15
     },
     {
       "id": 178,
@@ -105,8 +105,8 @@
       "konget": "Скрипта нет",
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
-      "was": "Было: Проверить вручную",
-      "seconds": 19
+      "was": "",
+      "seconds": 16
     },
     {
       "id": 184,
@@ -118,7 +118,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 34
+      "seconds": 39
     },
     {
       "id": 206,
@@ -130,7 +130,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 25
+      "seconds": 16
     },
     {
       "id": 207,
@@ -142,7 +142,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 22
+      "seconds": 17
     },
     {
       "id": 212,
@@ -154,7 +154,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 21
+      "seconds": 17
     },
     {
       "id": 296,
@@ -166,7 +166,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 21
+      "seconds": 14
     },
     {
       "id": 304,
@@ -178,43 +178,7 @@
       "kind": "",
       "reason": "В коде сайта и в загруженных файлах нет app.konget",
       "was": "",
-      "seconds": 16
-    },
-    {
-      "id": 24,
-      "company": "Hyundai Автодель",
-      "responsible": "Савастьянов А.А.",
-      "site": "hyundai-avtocenter.ru",
-      "brand": "Hyundai",
-      "konget": "Проверить вручную",
-      "kind": "",
-      "reason": "Не открылся с серверов проверки (page.goto: Timeout 60000ms exceeded.). Людям сайт может открываться, проверьте вручную",
-      "was": "Было: Скрипт есть",
-      "seconds": 90
-    },
-    {
-      "id": 27,
-      "company": "Гак Автоимпорт Лендинг Рязань",
-      "responsible": "Савастьянов А.А.",
-      "site": "sale.gac-autoimport.ru",
-      "brand": "GAC",
-      "konget": "Проверить вручную",
-      "kind": "",
-      "reason": "Не открылся с серверов проверки (page.goto: Timeout 60000ms exceeded.). Людям сайт может открываться, проверьте вручную",
-      "was": "Было: Скрипт есть",
-      "seconds": 90
-    },
-    {
-      "id": 31,
-      "company": "Автоимпорт сервис Тула",
-      "responsible": "Савастьянов А.А.",
-      "site": "service.ta-haval.ru",
-      "brand": "Сервис",
-      "konget": "Проверить вручную",
-      "kind": "",
-      "reason": "Не открылся с серверов проверки (page.goto: Timeout 60000ms exceeded.). Людям сайт может открываться, проверьте вручную",
-      "was": "Было: Скрипт есть",
-      "seconds": 90
+      "seconds": 14
     },
     {
       "id": 50,
@@ -237,8 +201,8 @@
       "konget": "Проверить вручную",
       "kind": "",
       "reason": "Часть скриптов не загрузилась. Установку Конгет проверить полностью не удалось",
-      "was": "Было: Скрипта нет",
-      "seconds": 19
+      "was": "",
+      "seconds": 16
     },
     {
       "id": 56,
@@ -250,19 +214,7 @@
       "kind": "",
       "reason": "Скрипт не найден, но на сайте есть контейнер тегов (например, Google Tag Manager). Скрипт может лежать в нём, проверьте сами",
       "was": "",
-      "seconds": 19
-    },
-    {
-      "id": 60,
-      "company": "[ct]Автотрейд Хавейл лендинг",
-      "responsible": "Савастьянов А.А.",
-      "site": "avtotrade-kostroma.ru",
-      "brand": "HAVAL CITY",
-      "konget": "Проверить вручную",
-      "kind": "",
-      "reason": "Не открылся с серверов проверки (page.goto: net::ERR_TIMED_OUT at https://avtotrade-kostroma.ru/). Людям сайт может открываться, проверьте вручную",
-      "was": "Было: Скрипт есть",
-      "seconds": 60
+      "seconds": 17
     },
     {
       "id": 66,
@@ -286,7 +238,7 @@
       "kind": "",
       "reason": "Защита сайта не пустила проверку. Людям сайт может открываться, проверьте вручную",
       "was": "",
-      "seconds": 29
+      "seconds": 26
     },
     {
       "id": 103,
@@ -298,7 +250,7 @@
       "kind": "",
       "reason": "Защита сайта не пустила проверку. Людям сайт может открываться, проверьте вручную",
       "was": "",
-      "seconds": 29
+      "seconds": 26
     },
     {
       "id": 118,
@@ -310,18 +262,6 @@
       "kind": "",
       "reason": "Не открылся с серверов проверки (page.goto: Timeout 60000ms exceeded.). Людям сайт может открываться, проверьте вручную",
       "was": "",
-      "seconds": 90
-    },
-    {
-      "id": 131,
-      "company": "АМ ГРУПП ЗАСТРОЙЩИК",
-      "responsible": "Савастьянов А.А.",
-      "site": "amg72.ru",
-      "brand": "Застройщик",
-      "konget": "Проверить вручную",
-      "kind": "",
-      "reason": "Не открылся с серверов проверки (page.goto: Timeout 60000ms exceeded.). Людям сайт может открываться, проверьте вручную",
-      "was": "Было: Скрипт есть",
       "seconds": 90
     },
     {
@@ -346,7 +286,7 @@
       "kind": "",
       "reason": "Сертификат сайта просрочен: браузер показывает посетителям «Подключение не защищено». Нужно продлить сертификат",
       "was": "",
-      "seconds": 2
+      "seconds": 1
     },
     {
       "id": 143,
@@ -380,9 +320,9 @@
       "brand": "Сервис",
       "konget": "Проверить вручную",
       "kind": "",
-      "reason": "Не открылся с серверов проверки (page.goto: Timeout 60000ms exceeded.). Людям сайт может открываться, проверьте вручную",
+      "reason": "Сертификат сайта просрочен: браузер показывает посетителям «Подключение не защищено». Нужно продлить сертификат",
       "was": "",
-      "seconds": 90
+      "seconds": 1
     },
     {
       "id": 191,
@@ -416,9 +356,9 @@
       "brand": "Мультибренд",
       "konget": "Проверить вручную",
       "kind": "",
-      "reason": "Не открылся с серверов проверки (page.goto: Timeout 60000ms exceeded.). Людям сайт может открываться, проверьте вручную",
+      "reason": "Сертификат сайта недействителен (ERR_CERT_AUTHORITY_INVALID): браузер показывает посетителям «Подключение не защищено»",
       "was": "",
-      "seconds": 90
+      "seconds": 1
     },
     {
       "id": 209,
@@ -430,7 +370,7 @@
       "kind": "",
       "reason": "Сертификат сайта просрочен: браузер показывает посетителям «Подключение не защищено». Нужно продлить сертификат",
       "was": "",
-      "seconds": 2
+      "seconds": 1
     },
     {
       "id": 211,
@@ -454,31 +394,7 @@
       "kind": "",
       "reason": "Сайт ответил кодом 403: похоже на защиту от роботов. Людям сайт может открываться, проверьте вручную",
       "was": "",
-      "seconds": 18
-    },
-    {
-      "id": 253,
-      "company": "ДИНАМИКА ДЖИЛИ АРХАНГЕЛЬСК",
-      "responsible": "Савастьянов А.А.",
-      "site": "promo.geely-dynamica.ru",
-      "brand": "Geely",
-      "konget": "Проверить вручную",
-      "kind": "",
-      "reason": "Не открылся с серверов проверки (page.goto: Timeout 60000ms exceeded.). Людям сайт может открываться, проверьте вручную",
-      "was": "Было: Скрипт есть",
-      "seconds": 90
-    },
-    {
-      "id": 264,
-      "company": "ДЖЕТУР ЧЕРЕПОВЕЦ",
-      "responsible": "Савастьянов А.А.",
-      "site": "jetour-dynamica-cherepovets.ru",
-      "brand": "Jetour",
-      "konget": "Проверить вручную",
-      "kind": "",
-      "reason": "В браузере почти нет видимого текста. Открытие сайта требует ручной проверки",
-      "was": "Было: Скрипт есть",
-      "seconds": 63
+      "seconds": 17
     },
     {
       "id": 288,
@@ -489,8 +405,8 @@
       "konget": "Проверить вручную",
       "kind": "",
       "reason": "Защита сайта не пустила проверку. Людям сайт может открываться, проверьте вручную",
-      "was": "Было: Скрипта нет",
-      "seconds": 39
+      "was": "",
+      "seconds": 37
     },
     {
       "id": 293,
@@ -538,19 +454,7 @@
       "kind": "",
       "reason": "Сайт ответил ошибкой 404",
       "was": "",
-      "seconds": 10
-    },
-    {
-      "id": 71,
-      "company": "Tenet Астрахань Новые автомобили",
-      "responsible": "Савастьянов А.А.",
-      "site": "agat30-tenet.ru",
-      "brand": "TENET",
-      "konget": "Сайт не открылся",
-      "kind": "",
-      "reason": "page.goto: net::ERR_CONNECTION_REFUSED at https://agat30-tenet.ru/",
-      "was": "Было: Скрипт есть",
-      "seconds": 55
+      "seconds": 9
     },
     {
       "id": 124,
@@ -561,8 +465,8 @@
       "konget": "Сайт не открылся",
       "kind": "",
       "reason": "На странице: «Сайт не запущен»",
-      "was": "Было: Скрипта нет",
-      "seconds": 33
+      "was": "",
+      "seconds": 29
     },
     {
       "id": 160,
@@ -598,7 +502,7 @@
       "kind": "",
       "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://knewstar-vsk.ru/",
       "was": "",
-      "seconds": 0
+      "seconds": 1
     },
     {
       "id": 201,
@@ -621,7 +525,7 @@
       "konget": "Сайт не открылся",
       "kind": "",
       "reason": "На странице: «Сайт на реконструкции»",
-      "was": "Было: Скрипта нет",
+      "was": "",
       "seconds": 26
     },
     {
@@ -646,7 +550,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 2,
@@ -658,7 +562,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 3,
@@ -670,7 +574,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 5
     },
     {
       "id": 4,
@@ -681,8 +585,8 @@
       "konget": "Скрипт есть",
       "kind": "в JavaScript сайта",
       "reason": "",
-      "was": "Было: Скрипта нет",
-      "seconds": 20
+      "was": "",
+      "seconds": 18
     },
     {
       "id": 5,
@@ -706,7 +610,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 7,
@@ -718,7 +622,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 4
     },
     {
       "id": 8,
@@ -730,7 +634,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 9,
@@ -742,7 +646,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 11,
@@ -754,7 +658,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 4
     },
     {
       "id": 12,
@@ -766,7 +670,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 15
+      "seconds": 9
     },
     {
       "id": 13,
@@ -778,7 +682,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 7
     },
     {
       "id": 14,
@@ -790,7 +694,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 7
     },
     {
       "id": 15,
@@ -802,7 +706,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 16,
@@ -814,7 +718,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 17,
@@ -826,7 +730,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 18,
@@ -838,7 +742,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 19,
@@ -862,7 +766,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 5
     },
     {
       "id": 21,
@@ -874,7 +778,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 22,
@@ -886,7 +790,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 7
     },
     {
       "id": 23,
@@ -898,7 +802,19 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 12
+    },
+    {
+      "id": 24,
+      "company": "Hyundai Автодель",
+      "responsible": "Савастьянов А.А.",
+      "site": "hyundai-avtocenter.ru",
+      "brand": "Hyundai",
+      "konget": "Скрипт есть",
+      "kind": "обычный",
+      "reason": "",
+      "was": "Было: Проверить вручную",
+      "seconds": 5
     },
     {
       "id": 25,
@@ -910,7 +826,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 13
     },
     {
       "id": 26,
@@ -922,7 +838,19 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 8
+    },
+    {
+      "id": 27,
+      "company": "Гак Автоимпорт Лендинг Рязань",
+      "responsible": "Савастьянов А.А.",
+      "site": "sale.gac-autoimport.ru",
+      "brand": "GAC",
+      "konget": "Скрипт есть",
+      "kind": "обычный",
+      "reason": "",
+      "was": "Было: Проверить вручную",
+      "seconds": 5
     },
     {
       "id": 28,
@@ -934,7 +862,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 8
     },
     {
       "id": 29,
@@ -946,7 +874,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 11
     },
     {
       "id": 30,
@@ -961,6 +889,18 @@
       "seconds": 7
     },
     {
+      "id": 31,
+      "company": "Автоимпорт сервис Тула",
+      "responsible": "Савастьянов А.А.",
+      "site": "service.ta-haval.ru",
+      "brand": "Сервис",
+      "konget": "Скрипт есть",
+      "kind": "обычный",
+      "reason": "",
+      "was": "Было: Проверить вручную",
+      "seconds": 3
+    },
+    {
       "id": 32,
       "company": "Джетур Лендинг",
       "responsible": "Савастьянов А.А.",
@@ -970,7 +910,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     },
     {
       "id": 33,
@@ -981,8 +921,8 @@
       "konget": "Скрипт есть",
       "kind": "обычный",
       "reason": "",
-      "was": "Было: Сайт не открылся",
-      "seconds": 28
+      "was": "",
+      "seconds": 26
     },
     {
       "id": 35,
@@ -994,7 +934,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 7
     },
     {
       "id": 36,
@@ -1006,7 +946,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 5
     },
     {
       "id": 37,
@@ -1018,7 +958,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 38,
@@ -1042,7 +982,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 41,
@@ -1054,7 +994,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 42,
@@ -1066,7 +1006,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 6
     },
     {
       "id": 43,
@@ -1078,7 +1018,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 44,
@@ -1090,7 +1030,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 4
     },
     {
       "id": 45,
@@ -1102,7 +1042,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 4
     },
     {
       "id": 46,
@@ -1126,7 +1066,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 8
     },
     {
       "id": 48,
@@ -1138,7 +1078,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 49,
@@ -1150,7 +1090,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 5
     },
     {
       "id": 51,
@@ -1162,7 +1102,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 3
     },
     {
       "id": 54,
@@ -1174,7 +1114,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 57,
@@ -1186,7 +1126,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 58,
@@ -1198,7 +1138,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 7
     },
     {
       "id": 59,
@@ -1210,7 +1150,19 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 6
+    },
+    {
+      "id": 60,
+      "company": "[ct]Автотрейд Хавейл лендинг",
+      "responsible": "Савастьянов А.А.",
+      "site": "avtotrade-kostroma.ru",
+      "brand": "HAVAL CITY",
+      "konget": "Скрипт есть",
+      "kind": "обычный",
+      "reason": "",
+      "was": "Было: Проверить вручную",
+      "seconds": 7
     },
     {
       "id": 61,
@@ -1222,7 +1174,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 5
     },
     {
       "id": 62,
@@ -1234,7 +1186,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 4
     },
     {
       "id": 63,
@@ -1246,7 +1198,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 64,
@@ -1258,7 +1210,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 65,
@@ -1270,7 +1222,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 67,
@@ -1306,7 +1258,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 73
+      "seconds": 4
     },
     {
       "id": 70,
@@ -1318,7 +1270,19 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 60
+      "seconds": 4
+    },
+    {
+      "id": 71,
+      "company": "Tenet Астрахань Новые автомобили",
+      "responsible": "Савастьянов А.А.",
+      "site": "agat30-tenet.ru",
+      "brand": "TENET",
+      "konget": "Скрипт есть",
+      "kind": "отложенный",
+      "reason": "",
+      "was": "Было: Сайт не открылся",
+      "seconds": 4
     },
     {
       "id": 72,
@@ -1330,7 +1294,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 43
+      "seconds": 6
     },
     {
       "id": 73,
@@ -1342,7 +1306,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 32
+      "seconds": 7
     },
     {
       "id": 74,
@@ -1354,7 +1318,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 18
+      "seconds": 7
     },
     {
       "id": 75,
@@ -1366,7 +1330,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 7
     },
     {
       "id": 76,
@@ -1378,7 +1342,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
     },
     {
       "id": 77,
@@ -1390,7 +1354,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 7
     },
     {
       "id": 78,
@@ -1402,7 +1366,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 7
     },
     {
       "id": 79,
@@ -1414,7 +1378,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 8
     },
     {
       "id": 80,
@@ -1426,7 +1390,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 7
     },
     {
       "id": 81,
@@ -1438,7 +1402,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
     },
     {
       "id": 82,
@@ -1450,7 +1414,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 10
     },
     {
       "id": 83,
@@ -1462,7 +1426,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 7
     },
     {
       "id": 84,
@@ -1474,7 +1438,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 6
     },
     {
       "id": 85,
@@ -1498,7 +1462,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 7
     },
     {
       "id": 100,
@@ -1510,7 +1474,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 101,
@@ -1522,7 +1486,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 104,
@@ -1534,7 +1498,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 105,
@@ -1546,7 +1510,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 3
     },
     {
       "id": 106,
@@ -1558,7 +1522,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 107,
@@ -1570,7 +1534,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 108,
@@ -1582,7 +1546,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 4
+      "seconds": 3
     },
     {
       "id": 109,
@@ -1594,7 +1558,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 110,
@@ -1606,7 +1570,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 111,
@@ -1618,7 +1582,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 6
     },
     {
       "id": 112,
@@ -1630,7 +1594,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     },
     {
       "id": 113,
@@ -1642,7 +1606,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 13
+      "seconds": 5
     },
     {
       "id": 114,
@@ -1654,7 +1618,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 115,
@@ -1666,7 +1630,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 116,
@@ -1678,7 +1642,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 117,
@@ -1690,7 +1654,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 6
     },
     {
       "id": 119,
@@ -1702,7 +1666,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 120,
@@ -1714,7 +1678,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 5
     },
     {
       "id": 121,
@@ -1726,7 +1690,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
     },
     {
       "id": 122,
@@ -1738,7 +1702,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 6
     },
     {
       "id": 123,
@@ -1750,7 +1714,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 6
     },
     {
       "id": 125,
@@ -1762,7 +1726,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 8
     },
     {
       "id": 126,
@@ -1774,7 +1738,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 127,
@@ -1786,7 +1750,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 128,
@@ -1798,7 +1762,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 6
     },
     {
       "id": 129,
@@ -1810,7 +1774,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 8
     },
     {
       "id": 130,
@@ -1822,7 +1786,19 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
+    },
+    {
+      "id": 131,
+      "company": "АМ ГРУПП ЗАСТРОЙЩИК",
+      "responsible": "Савастьянов А.А.",
+      "site": "amg72.ru",
+      "brand": "Застройщик",
+      "konget": "Скрипт есть",
+      "kind": "обычный",
+      "reason": "",
+      "was": "Было: Проверить вручную",
+      "seconds": 4
     },
     {
       "id": 132,
@@ -1834,7 +1810,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 4
     },
     {
       "id": 133,
@@ -1846,7 +1822,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 134,
@@ -1858,7 +1834,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 135,
@@ -1870,7 +1846,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 136,
@@ -1882,7 +1858,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 137,
@@ -1894,7 +1870,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 6
     },
     {
       "id": 138,
@@ -1906,7 +1882,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 3
     },
     {
       "id": 139,
@@ -1918,7 +1894,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 142,
@@ -1930,7 +1906,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 144,
@@ -1942,7 +1918,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     },
     {
       "id": 145,
@@ -1954,7 +1930,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 146,
@@ -1966,7 +1942,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 10
     },
     {
       "id": 147,
@@ -1990,7 +1966,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 149,
@@ -2002,7 +1978,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 6
     },
     {
       "id": 150,
@@ -2014,7 +1990,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 151,
@@ -2038,7 +2014,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 153,
@@ -2050,7 +2026,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 4
     },
     {
       "id": 154,
@@ -2086,7 +2062,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 5
     },
     {
       "id": 157,
@@ -2110,7 +2086,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 159,
@@ -2122,7 +2098,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 6
     },
     {
       "id": 163,
@@ -2134,7 +2110,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 11
     },
     {
       "id": 164,
@@ -2146,7 +2122,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 165,
@@ -2158,7 +2134,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 166,
@@ -2170,7 +2146,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 6
     },
     {
       "id": 167,
@@ -2182,7 +2158,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 7
     },
     {
       "id": 168,
@@ -2194,7 +2170,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 169,
@@ -2206,7 +2182,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 6
     },
     {
       "id": 170,
@@ -2218,7 +2194,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 8
     },
     {
       "id": 172,
@@ -2230,7 +2206,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 11
     },
     {
       "id": 174,
@@ -2242,7 +2218,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 3
     },
     {
       "id": 175,
@@ -2254,7 +2230,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 5
     },
     {
       "id": 176,
@@ -2266,7 +2242,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 3
     },
     {
       "id": 177,
@@ -2302,7 +2278,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 6
     },
     {
       "id": 181,
@@ -2326,7 +2302,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 183,
@@ -2350,7 +2326,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 9
     },
     {
       "id": 186,
@@ -2362,7 +2338,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 10
     },
     {
       "id": 187,
@@ -2374,7 +2350,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 10
     },
     {
       "id": 188,
@@ -2386,7 +2362,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 5
     },
     {
       "id": 189,
@@ -2398,7 +2374,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 5
     },
     {
       "id": 193,
@@ -2410,7 +2386,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 3
     },
     {
       "id": 194,
@@ -2422,7 +2398,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 15
+      "seconds": 6
     },
     {
       "id": 195,
@@ -2434,7 +2410,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 6
     },
     {
       "id": 196,
@@ -2446,7 +2422,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 197,
@@ -2458,7 +2434,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 13
+      "seconds": 7
     },
     {
       "id": 198,
@@ -2470,7 +2446,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 3
     },
     {
       "id": 200,
@@ -2482,7 +2458,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 3
     },
     {
       "id": 203,
@@ -2494,7 +2470,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 11
     },
     {
       "id": 204,
@@ -2506,7 +2482,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 4
     },
     {
       "id": 208,
@@ -2517,8 +2493,8 @@
       "konget": "Скрипт есть",
       "kind": "обычный",
       "reason": "",
-      "was": "Было: Проверить вручную",
-      "seconds": 13
+      "was": "",
+      "seconds": 12
     },
     {
       "id": 210,
@@ -2530,7 +2506,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 6
     },
     {
       "id": 213,
@@ -2542,7 +2518,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 214,
@@ -2554,7 +2530,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 215,
@@ -2566,7 +2542,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
     },
     {
       "id": 216,
@@ -2578,7 +2554,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 217,
@@ -2590,7 +2566,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 218,
@@ -2602,7 +2578,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 219,
@@ -2614,7 +2590,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 220,
@@ -2626,7 +2602,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 221,
@@ -2638,7 +2614,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 222,
@@ -2650,7 +2626,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 223,
@@ -2662,7 +2638,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 224,
@@ -2674,7 +2650,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 6
     },
     {
       "id": 225,
@@ -2686,7 +2662,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 6
     },
     {
       "id": 226,
@@ -2698,7 +2674,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 3
     },
     {
       "id": 227,
@@ -2722,7 +2698,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 5
     },
     {
       "id": 229,
@@ -2734,7 +2710,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 230,
@@ -2746,7 +2722,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 231,
@@ -2758,7 +2734,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 232,
@@ -2770,7 +2746,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 10
     },
     {
       "id": 233,
@@ -2782,7 +2758,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 234,
@@ -2791,10 +2767,10 @@
       "site": "perm-chery.ru",
       "brand": "Chery",
       "konget": "Скрипт есть",
-      "kind": "обычный",
+      "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 4
     },
     {
       "id": 235,
@@ -2806,7 +2782,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 5
     },
     {
       "id": 236,
@@ -2818,7 +2794,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 237,
@@ -2830,7 +2806,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 3
     },
     {
       "id": 238,
@@ -2842,7 +2818,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 4
+      "seconds": 3
     },
     {
       "id": 240,
@@ -2854,7 +2830,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 241,
@@ -2866,7 +2842,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 242,
@@ -2878,7 +2854,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 6
     },
     {
       "id": 243,
@@ -2890,7 +2866,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 8
     },
     {
       "id": 244,
@@ -2902,7 +2878,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 5
     },
     {
       "id": 245,
@@ -2914,7 +2890,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 9
     },
     {
       "id": 246,
@@ -2926,7 +2902,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 247,
@@ -2938,7 +2914,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 11
     },
     {
       "id": 248,
@@ -2950,7 +2926,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 5
     },
     {
       "id": 249,
@@ -2962,7 +2938,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 7
     },
     {
       "id": 250,
@@ -2974,7 +2950,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
     },
     {
       "id": 251,
@@ -2986,7 +2962,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     },
     {
       "id": 252,
@@ -2998,7 +2974,19 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 6
+    },
+    {
+      "id": 253,
+      "company": "ДИНАМИКА ДЖИЛИ АРХАНГЕЛЬСК",
+      "responsible": "Савастьянов А.А.",
+      "site": "promo.geely-dynamica.ru",
+      "brand": "Geely",
+      "konget": "Скрипт есть",
+      "kind": "через контейнер",
+      "reason": "",
+      "was": "Было: Проверить вручную",
+      "seconds": 4
     },
     {
       "id": 254,
@@ -3010,7 +2998,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 7
     },
     {
       "id": 255,
@@ -3022,7 +3010,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 7
     },
     {
       "id": 256,
@@ -3034,7 +3022,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 14
+      "seconds": 5
     },
     {
       "id": 257,
@@ -3046,7 +3034,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 7
     },
     {
       "id": 258,
@@ -3058,7 +3046,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
     },
     {
       "id": 259,
@@ -3070,7 +3058,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 7
     },
     {
       "id": 260,
@@ -3082,7 +3070,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
     },
     {
       "id": 261,
@@ -3094,7 +3082,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 4
     },
     {
       "id": 262,
@@ -3106,7 +3094,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 8
     },
     {
       "id": 263,
@@ -3118,7 +3106,19 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
+    },
+    {
+      "id": 264,
+      "company": "ДЖЕТУР ЧЕРЕПОВЕЦ",
+      "responsible": "Савастьянов А.А.",
+      "site": "jetour-dynamica-cherepovets.ru",
+      "brand": "Jetour",
+      "konget": "Скрипт есть",
+      "kind": "через контейнер",
+      "reason": "",
+      "was": "Было: Проверить вручную",
+      "seconds": 7
     },
     {
       "id": 265,
@@ -3130,7 +3130,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 9
     },
     {
       "id": 266,
@@ -3142,7 +3142,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 8
     },
     {
       "id": 267,
@@ -3166,7 +3166,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 7
     },
     {
       "id": 269,
@@ -3178,7 +3178,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 7
     },
     {
       "id": 270,
@@ -3190,7 +3190,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 7
     },
     {
       "id": 271,
@@ -3202,7 +3202,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 5
     },
     {
       "id": 272,
@@ -3214,7 +3214,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 273,
@@ -3226,7 +3226,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 5
     },
     {
       "id": 274,
@@ -3238,7 +3238,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 275,
@@ -3250,7 +3250,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 15
+      "seconds": 10
     },
     {
       "id": 276,
@@ -3262,7 +3262,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 4
+      "seconds": 3
     },
     {
       "id": 277,
@@ -3274,7 +3274,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 17
+      "seconds": 9
     },
     {
       "id": 278,
@@ -3286,7 +3286,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 4
     },
     {
       "id": 279,
@@ -3298,7 +3298,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 280,
@@ -3310,7 +3310,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 5
     },
     {
       "id": 281,
@@ -3322,7 +3322,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 4
     },
     {
       "id": 282,
@@ -3334,7 +3334,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 283,
@@ -3346,7 +3346,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 284,
@@ -3358,7 +3358,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     },
     {
       "id": 285,
@@ -3370,7 +3370,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 14
+      "seconds": 9
     },
     {
       "id": 286,
@@ -3382,7 +3382,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 13
+      "seconds": 7
     },
     {
       "id": 287,
@@ -3394,7 +3394,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 4
     },
     {
       "id": 289,
@@ -3406,7 +3406,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 10
+      "seconds": 6
     },
     {
       "id": 290,
@@ -3418,7 +3418,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     },
     {
       "id": 291,
@@ -3430,7 +3430,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 11
+      "seconds": 6
     },
     {
       "id": 294,
@@ -3442,7 +3442,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 12
+      "seconds": 11
     },
     {
       "id": 295,
@@ -3454,7 +3454,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 297,
@@ -3466,7 +3466,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 6
     },
     {
       "id": 299,
@@ -3478,7 +3478,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 5
     },
     {
       "id": 300,
@@ -3490,7 +3490,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 3
+      "seconds": 2
     },
     {
       "id": 301,
@@ -3502,7 +3502,7 @@
       "kind": "через контейнер",
       "reason": "",
       "was": "",
-      "seconds": 3
+      "seconds": 2
     },
     {
       "id": 302,
@@ -3514,7 +3514,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 305,
@@ -3526,7 +3526,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 306,
@@ -3538,7 +3538,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 5
     },
     {
       "id": 307,
@@ -3550,7 +3550,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 4
     },
     {
       "id": 308,
@@ -3562,7 +3562,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 6
+      "seconds": 3
     },
     {
       "id": 309,
@@ -3574,7 +3574,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 310,
@@ -3586,7 +3586,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 11
     },
     {
       "id": 311,
@@ -3610,7 +3610,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 4
     },
     {
       "id": 314,
@@ -3622,7 +3622,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 8
+      "seconds": 6
     },
     {
       "id": 315,
@@ -3634,7 +3634,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 5
+      "seconds": 3
     },
     {
       "id": 316,
@@ -3646,7 +3646,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 9
+      "seconds": 5
     },
     {
       "id": 317,
@@ -3658,7 +3658,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     },
     {
       "id": 318,
@@ -3670,7 +3670,7 @@
       "kind": "обычный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     },
     {
       "id": 319,
@@ -3694,7 +3694,7 @@
       "kind": "отложенный",
       "reason": "",
       "was": "",
-      "seconds": 7
+      "seconds": 5
     }
   ]
 }
