@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-30",
-  "checked_at": "2026-11-30T03:25:28.705Z",
-  "previous_date": "2026-11-25",
-  "previous_checked_at": "2026-11-25T16:14:19.893Z",
-  "total_seconds": 389,
+  "date": "2026-12-01",
+  "checked_at": "2026-12-01T06:21:32.730Z",
+  "previous_date": "2026-11-30",
+  "previous_checked_at": "2026-11-30T03:25:28.705Z",
+  "total_seconds": 357,
   "parallel": 6,
   "summary": {
-    "Не изменилось": 45,
-    "Изменилось": 2,
-    "Требует проверки": 86,
-    "Ошибка доступа": 15,
-    "Первая проверка": 8,
+    "Не изменилось": 61,
+    "Изменилось": 0,
+    "Требует проверки": 78,
+    "Ошибка доступа": 17,
+    "Первая проверка": 0,
     "Нет сценария": 0
   },
   "sites": [
@@ -171,7 +171,7 @@
       "screens": [],
       "comment": "Профиль домена: page.goto: Timeout 45000ms exceeded.; Автопоиск моделей: page.goto: Timeout 45000ms exceeded.",
       "status": "access_error",
-      "seconds": 145,
+      "seconds": 146,
       "pages_opened": 3,
       "change": "Ошибка доступа",
       "changes": []
@@ -221,6 +221,35 @@
       "changes": []
     },
     {
+      "id": 275,
+      "company": "Belgee-cartelauto42.ru",
+      "responsible": "Савастьянов А.А.",
+      "site": "belgee-cartelauto42.ru",
+      "brand": "Belgee",
+      "models": [],
+      "screens": [],
+      "comment": "Автопоиск моделей: Страница дилера недоступна для проверки; Обход моделей: Страница дилера недоступна для проверки",
+      "status": "access_error",
+      "seconds": 21,
+      "pages_opened": 3,
+      "change": "Ошибка доступа",
+      "changes": []
+    },
+    {
+      "id": 277,
+      "company": "Omoda-jaecoo-42.ru",
+      "responsible": "Савастьянов А.А.",
+      "site": "Omoda-jaecoo-42.ru",
+      "brand": "Omoda/Jaecoo",
+      "models": [],
+      "status": "access_error",
+      "comment": "Пропущен: на проверке работы статус «Не работает». Повторно запустите проверку работы сайта после восстановления доступа",
+      "change": "Ошибка доступа",
+      "changes": [],
+      "seconds": 0,
+      "pages_opened": 0
+    },
+    {
       "id": 313,
       "company": "Soueast-kors-tula.ru",
       "responsible": "Савастьянов А.А.",
@@ -264,130 +293,10 @@
       "comment": "Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 8,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
-    },
-    {
-      "id": 8,
-      "company": "ТАНК АВАНГАРД",
-      "responsible": "Савастьянов А.А.",
-      "site": "tank-avangard.ru",
-      "brand": "TANK",
-      "models": [
-        {
-          "model": "300",
-          "price": 4099000,
-          "max_benefit": 400000,
-          "source_url": "https://tank-avangard.ru/models/tank-300/"
-        },
-        {
-          "model": "400",
-          "price": 5599000,
-          "max_benefit": 700000,
-          "source_url": "https://tank-avangard.ru/models/tank-400/"
-        },
-        {
-          "model": "500",
-          "price": 6399000,
-          "max_benefit": 800000,
-          "source_url": "https://tank-avangard.ru/models/tank-500/"
-        },
-        {
-          "model": "700",
-          "price": 10199000,
-          "max_benefit": 500000,
-          "source_url": "https://tank-avangard.ru/models/tank-700/"
-        },
-        {
-          "model": "WEY 07",
-          "price": 6149000,
-          "max_benefit": 450000,
-          "source_url": "https://tank-avangard.ru/"
-        },
-        {
-          "model": "WEY 80",
-          "price": 6449000,
-          "max_benefit": 450000,
-          "source_url": "https://tank-avangard.ru/"
-        },
-        {
-          "model": "WEY 80 Лаундж",
-          "price": 8099000,
-          "max_benefit": 500000,
-          "source_url": "https://tank-avangard.ru/"
-        },
-        {
-          "model": "WEY V9X",
-          "price": 9349000,
-          "max_benefit": 350000,
-          "source_url": "https://tank-avangard.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis; Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 8,
-      "pages_opened": 6,
-      "change": "Требует проверки",
-      "changes": [
-        "WEY 07: 6 149 000 ₽/- → 6 149 000 ₽/450 000 ₽",
-        "WEY 80: 6 449 000 ₽/- → 6 449 000 ₽/450 000 ₽",
-        "WEY 80 Лаундж: 8 099 000 ₽/- → 8 099 000 ₽/500 000 ₽",
-        "WEY V9X: 9 349 000 ₽/- → 9 349 000 ₽/350 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "WEY 07",
-          "was": {
-            "price": 6149000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6149000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80",
-          "was": {
-            "price": 6449000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6449000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80 Лаундж",
-          "was": {
-            "price": 8099000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 8099000,
-            "max_benefit": 500000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY V9X",
-          "was": {
-            "price": 9349000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 9349000,
-            "max_benefit": 350000
-          }
-        }
-      ]
     },
     {
       "id": 9,
@@ -425,7 +334,7 @@
       "comment": "Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 11,
+      "seconds": 10,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -498,7 +407,7 @@
       "comment": "Не нашлась цена: EX5 EM-i, Monjaro, Preface, Emgrand, Atlas Pro; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 26,
+      "seconds": 30,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -577,7 +486,7 @@
       "comment": "Не нашлась цена: Atlas Pro, Coolray; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 18,
+      "seconds": 15,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -685,6 +594,12 @@
           "source_url": "https://avtoban-changanauto.ru/"
         },
         {
+          "model": "Начните с легкого старта с программой CHANGAN Лайт",
+          "price": 2399900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru/"
+        },
+        {
           "model": "CS75PLUS NEW",
           "price": 3589900,
           "max_benefit": "-",
@@ -707,7 +622,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 25,
+      "seconds": 24,
       "pages_opened": 14,
       "change": "Требует проверки",
       "changes": []
@@ -750,7 +665,7 @@
       "comment": "Не нашлась цена: KRX, KRS, HS; Собрано запасным шаблоном (движок: Next.js), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 15,
+      "seconds": 12,
       "pages_opened": 7,
       "change": "Требует проверки",
       "changes": []
@@ -834,7 +749,7 @@
       "comment": "Не нашлась цена: 3е; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 11,
+      "seconds": 9,
       "pages_opened": 8,
       "change": "Требует проверки",
       "changes": []
@@ -899,7 +814,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 20,
+      "seconds": 19,
       "pages_opened": 18,
       "change": "Требует проверки",
       "changes": []
@@ -972,8 +887,27 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 46,
+      "seconds": 24,
       "pages_opened": 12,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 35,
+      "company": "CHERY - РЕГИОН62",
+      "responsible": "Савастьянов А.А.",
+      "site": "region62-chery.ru",
+      "brand": "Chery",
+      "models": [],
+      "screens": [
+        "data/screens/35/0.jpg",
+        "data/screens/35/1.jpg"
+      ],
+      "comment": "Модели не найдены; Обход моделей: На https://region62-chery.ru/ не нашлось ссылок на модели; На странице https://region62-chery.ru не нашлось ни одной модели; На странице https://region62-chery.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "needs_check",
+      "seconds": 6,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1027,7 +961,7 @@
       "comment": "Не нашлась цена: 3е; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 9,
       "pages_opened": 8,
       "change": "Требует проверки",
       "changes": []
@@ -1045,7 +979,7 @@
       "comment": "Модели не найдены; Обход моделей: На https://exeed-service-automash.ru/ не нашлось ссылок на модели; На странице https://exeed-service-automash.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 7,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1104,7 +1038,7 @@
       "comment": "Не нашлась цена: Granta, Iskra, Vesta, Aura, Largus, Niva Legend, Niva Travel; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -1210,126 +1144,6 @@
       "changes": []
     },
     {
-      "id": 108,
-      "company": "АЕМ Основной сайт Тэнк",
-      "responsible": "Савастьянов А.А.",
-      "site": "aem-tank.ru",
-      "brand": "TANK",
-      "models": [
-        {
-          "model": "300",
-          "price": 4099000,
-          "max_benefit": 400000,
-          "source_url": "https://aem-tank.ru/models/tank-300/"
-        },
-        {
-          "model": "400",
-          "price": 5599000,
-          "max_benefit": 700000,
-          "source_url": "https://aem-tank.ru/models/tank-400/"
-        },
-        {
-          "model": "500",
-          "price": 6399000,
-          "max_benefit": 800000,
-          "source_url": "https://aem-tank.ru/models/tank-500/"
-        },
-        {
-          "model": "700",
-          "price": 10199000,
-          "max_benefit": 500000,
-          "source_url": "https://aem-tank.ru/models/tank-700/"
-        },
-        {
-          "model": "WEY 07",
-          "price": 6149000,
-          "max_benefit": 450000,
-          "source_url": "https://aem-tank.ru/"
-        },
-        {
-          "model": "WEY 80",
-          "price": 6449000,
-          "max_benefit": 450000,
-          "source_url": "https://aem-tank.ru/"
-        },
-        {
-          "model": "WEY 80 Лаундж",
-          "price": 8099000,
-          "max_benefit": 500000,
-          "source_url": "https://aem-tank.ru/"
-        },
-        {
-          "model": "WEY V9X",
-          "price": 9349000,
-          "max_benefit": 350000,
-          "source_url": "https://aem-tank.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis; Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 9,
-      "pages_opened": 6,
-      "change": "Требует проверки",
-      "changes": [
-        "WEY 07: 6 149 000 ₽/- → 6 149 000 ₽/450 000 ₽",
-        "WEY 80: 6 449 000 ₽/- → 6 449 000 ₽/450 000 ₽",
-        "WEY 80 Лаундж: 8 099 000 ₽/- → 8 099 000 ₽/500 000 ₽",
-        "WEY V9X: 9 349 000 ₽/- → 9 349 000 ₽/350 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "WEY 07",
-          "was": {
-            "price": 6149000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6149000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80",
-          "was": {
-            "price": 6449000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6449000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80 Лаундж",
-          "was": {
-            "price": 8099000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 8099000,
-            "max_benefit": 500000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY V9X",
-          "was": {
-            "price": 9349000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 9349000,
-            "max_benefit": 350000
-          }
-        }
-      ]
-    },
-    {
       "id": 112,
       "company": "ГАК АЕМ",
       "responsible": "Савастьянов А.А.",
@@ -1397,7 +1211,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 45,
+      "seconds": 29,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -1470,7 +1284,7 @@
       "comment": "Не нашлась цена: RF8, T8 PRO, T9, JS6, J7, JS3; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -1501,7 +1315,7 @@
       "comment": "Не нашлась цена: RF8; Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 8,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -1566,7 +1380,7 @@
       "comment": "Не нашлась цена: Tiggo 7 Pro Plug-in Hybrid, Tiggo 8 Pro Max, Tiggo 7 Pro Max, Arrizo 8, Tiggo 4, Tiggo 9, Tiggo 7L; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 14,
+      "seconds": 16,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1643,7 +1457,7 @@
       "comment": "Цена 3 300 000 ₽ повторяется у 3 моделей, нужна сверка с карточками; Не нашлась цена: T4L, Arrizo 8, Tiggo 8 Pro Max, Tiggo 7 Pro Max, Tiggo 7 Pro; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 11,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1704,6 +1518,59 @@
       "status": "needs_check",
       "seconds": 14,
       "pages_opened": 3,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 138,
+      "company": "АМК Чери Юг Лендинг",
+      "responsible": "Савастьянов А.А.",
+      "site": "amk-chery.ru",
+      "brand": "TENET",
+      "models": [
+        {
+          "model": "T4",
+          "price": "-",
+          "max_benefit": 260000,
+          "source_url": "https://amk-chery.ru"
+        },
+        {
+          "model": "T4L",
+          "price": "-",
+          "max_benefit": 340000,
+          "source_url": "https://amk-chery.ru"
+        },
+        {
+          "model": "T7",
+          "price": "-",
+          "max_benefit": 760000,
+          "source_url": "https://amk-chery.ru"
+        },
+        {
+          "model": "T8",
+          "price": "-",
+          "max_benefit": 830000,
+          "source_url": "https://amk-chery.ru"
+        },
+        {
+          "model": "T9",
+          "price": "-",
+          "max_benefit": 1080000,
+          "source_url": "https://amk-chery.ru"
+        },
+        {
+          "model": "A8",
+          "price": "-",
+          "max_benefit": 660000,
+          "source_url": "https://amk-chery.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Не нашлась цена: T4, T4L, T7, T8, T9, A8; Предложения подтверждены в HTML главной. Проверка в браузере не завершена; Собрано по общему шаблону движка Tilda",
+      "template": "Tilda",
+      "status": "needs_check",
+      "seconds": 3,
+      "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
     },
@@ -1777,7 +1644,7 @@
       "comment": "Модели не найдены; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 10,
+      "seconds": 13,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1970,7 +1837,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 37,
+      "seconds": 18,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -2090,126 +1957,6 @@
       "changes": []
     },
     {
-      "id": 168,
-      "company": "Танк Барс Омск",
-      "responsible": "Савастьянов А.А.",
-      "site": "bars-tank.ru",
-      "brand": "TANK",
-      "models": [
-        {
-          "model": "300",
-          "price": 4099000,
-          "max_benefit": 400000,
-          "source_url": "https://bars-tank.ru/models/tank-300/"
-        },
-        {
-          "model": "400",
-          "price": 5599000,
-          "max_benefit": 700000,
-          "source_url": "https://bars-tank.ru/models/tank-400/"
-        },
-        {
-          "model": "500",
-          "price": 6399000,
-          "max_benefit": 800000,
-          "source_url": "https://bars-tank.ru/models/tank-500/"
-        },
-        {
-          "model": "700",
-          "price": 10199000,
-          "max_benefit": 500000,
-          "source_url": "https://bars-tank.ru/models/tank-700/"
-        },
-        {
-          "model": "WEY 07",
-          "price": 6149000,
-          "max_benefit": 450000,
-          "source_url": "https://bars-tank.ru/"
-        },
-        {
-          "model": "WEY 80",
-          "price": 6449000,
-          "max_benefit": 450000,
-          "source_url": "https://bars-tank.ru/"
-        },
-        {
-          "model": "WEY 80 Лаундж",
-          "price": 8099000,
-          "max_benefit": 500000,
-          "source_url": "https://bars-tank.ru/"
-        },
-        {
-          "model": "WEY V9X",
-          "price": 9349000,
-          "max_benefit": 350000,
-          "source_url": "https://bars-tank.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis; Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 4,
-      "pages_opened": 6,
-      "change": "Требует проверки",
-      "changes": [
-        "WEY 07: 6 149 000 ₽/- → 6 149 000 ₽/450 000 ₽",
-        "WEY 80: 6 449 000 ₽/- → 6 449 000 ₽/450 000 ₽",
-        "WEY 80 Лаундж: 8 099 000 ₽/- → 8 099 000 ₽/500 000 ₽",
-        "WEY V9X: 9 349 000 ₽/- → 9 349 000 ₽/350 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "WEY 07",
-          "was": {
-            "price": 6149000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6149000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80",
-          "was": {
-            "price": 6449000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6449000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80 Лаундж",
-          "was": {
-            "price": 8099000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 8099000,
-            "max_benefit": 500000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY V9X",
-          "was": {
-            "price": 9349000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 9349000,
-            "max_benefit": 350000
-          }
-        }
-      ]
-    },
-    {
       "id": 173,
       "company": "БОЛИВАР ESTEO Лендинг",
       "responsible": "Савастьянов А.А.",
@@ -2273,7 +2020,7 @@
       "comment": "Модели не найдены; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 4,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -2385,7 +2132,7 @@
           "model": "700 Премиум 2026",
           "price": 10999000,
           "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-700-9884859"
+          "source_url": "https://tank-borishof.ru/cars/tank-700-10467409"
         }
       ],
       "screens": [
@@ -2394,8 +2141,8 @@
       "comment": "Цена 5 599 000 ₽ повторяется у 3 моделей, нужна сверка с карточками; Не нашлась цена: АВТОМОБИЛИ TANK 300 В НАЛИЧИИ, АВТОМОБИЛИ TANK 400 В НАЛИЧИИ, АВТОМОБИЛИ TANK 500 В НАЛИЧИИ, АВТОМОБИЛИ TANK 700 В НАЛИЧИИ; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 25,
-      "pages_opened": 22,
+      "seconds": 24,
+      "pages_opened": 21,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2435,130 +2182,10 @@
       "comment": "Не нашлась цена: 500, 300, 400, 700; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 10,
+      "seconds": 23,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
-    },
-    {
-      "id": 183,
-      "company": "[ct]БОРИСХОФ ТАНК ОСНОВНОЙ",
-      "responsible": "Савастьянов А.А.",
-      "site": "borishof-tank.ru",
-      "brand": "TANK",
-      "models": [
-        {
-          "model": "300",
-          "price": 4099000,
-          "max_benefit": 400000,
-          "source_url": "https://borishof-tank.ru/models/tank-300/"
-        },
-        {
-          "model": "400",
-          "price": 5599000,
-          "max_benefit": 700000,
-          "source_url": "https://borishof-tank.ru/models/tank-400/"
-        },
-        {
-          "model": "500",
-          "price": 6399000,
-          "max_benefit": 800000,
-          "source_url": "https://borishof-tank.ru/models/tank-500/"
-        },
-        {
-          "model": "700",
-          "price": 10199000,
-          "max_benefit": 500000,
-          "source_url": "https://borishof-tank.ru/models/tank-700/"
-        },
-        {
-          "model": "WEY 07",
-          "price": 6149000,
-          "max_benefit": 450000,
-          "source_url": "https://borishof-tank.ru/"
-        },
-        {
-          "model": "WEY 80",
-          "price": 6449000,
-          "max_benefit": 450000,
-          "source_url": "https://borishof-tank.ru/"
-        },
-        {
-          "model": "WEY 80 Лаундж",
-          "price": 8099000,
-          "max_benefit": 500000,
-          "source_url": "https://borishof-tank.ru/"
-        },
-        {
-          "model": "WEY V9X",
-          "price": 9349000,
-          "max_benefit": 350000,
-          "source_url": "https://borishof-tank.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis; Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 6,
-      "pages_opened": 6,
-      "change": "Требует проверки",
-      "changes": [
-        "WEY 07: 6 149 000 ₽/- → 6 149 000 ₽/450 000 ₽",
-        "WEY 80: 6 449 000 ₽/- → 6 449 000 ₽/450 000 ₽",
-        "WEY 80 Лаундж: 8 099 000 ₽/- → 8 099 000 ₽/500 000 ₽",
-        "WEY V9X: 9 349 000 ₽/- → 9 349 000 ₽/350 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "WEY 07",
-          "was": {
-            "price": 6149000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6149000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80",
-          "was": {
-            "price": 6449000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6449000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80 Лаундж",
-          "was": {
-            "price": 8099000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 8099000,
-            "max_benefit": 500000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY V9X",
-          "was": {
-            "price": 9349000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 9349000,
-            "max_benefit": 350000
-          }
-        }
-      ]
     },
     {
       "id": 188,
@@ -2674,7 +2301,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 6,
+      "seconds": 5,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -2789,7 +2416,7 @@
         },
         {
           "model": "KRX",
-          "price": 2465000,
+          "price": "-",
           "max_benefit": "-",
           "source_url": "https://solaris-vip-auto.ru/models/krx"
         },
@@ -2810,10 +2437,10 @@
         "data/screens/195/model-0.jpg",
         "data/screens/195/0.jpg"
       ],
-      "comment": "Не нашлась цена: KRS; Собрано по общему шаблону движка Каскад",
+      "comment": "Не нашлась цена: KRS, KRX; Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "needs_check",
-      "seconds": 13,
+      "seconds": 12,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -2886,7 +2513,7 @@
       "comment": "Не нашлась цена: M7, SKM M7; Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "needs_check",
-      "seconds": 6,
+      "seconds": 8,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -3075,7 +2702,7 @@
       "comment": "Не нашлась цена: Iskra, Granta, Aura, Vesta; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 11,
+      "seconds": 9,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -3134,7 +2761,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 23,
+      "seconds": 16,
       "pages_opened": 13,
       "change": "Требует проверки",
       "changes": []
@@ -3225,6 +2852,12 @@
           "source_url": "https://demidich02-changanauto.ru/"
         },
         {
+          "model": "Начните с легкого старта с программой CHANGAN Лайт",
+          "price": 2399900,
+          "max_benefit": "-",
+          "source_url": "https://demidich02-changanauto.ru/"
+        },
+        {
           "model": "CS75PLUS NEW",
           "price": 3589900,
           "max_benefit": "-",
@@ -3247,7 +2880,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 21,
+      "seconds": 20,
       "pages_opened": 14,
       "change": "Требует проверки",
       "changes": []
@@ -3338,6 +2971,12 @@
           "source_url": "https://demidich-changanauto.ru/"
         },
         {
+          "model": "Начните с легкого старта с программой CHANGAN Лайт",
+          "price": 2399900,
+          "max_benefit": "-",
+          "source_url": "https://demidich-changanauto.ru/"
+        },
+        {
           "model": "CS75PLUS NEW",
           "price": 3589900,
           "max_benefit": "-",
@@ -3360,7 +2999,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 22,
+      "seconds": 21,
       "pages_opened": 14,
       "change": "Требует проверки",
       "changes": []
@@ -3419,7 +3058,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 21,
+      "seconds": 20,
       "pages_opened": 13,
       "change": "Требует проверки",
       "changes": []
@@ -3492,7 +3131,7 @@
       "comment": "Не нашлась цена: RF8, T8 PRO, T9, JS6, J7, JS3; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 6,
+      "seconds": 5,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -3680,7 +3319,7 @@
       "comment": "Не нашлась цена: Tiggo 9; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 4,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -3696,7 +3335,7 @@
       "comment": "Модели не найдены; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 13,
+      "seconds": 12,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -3712,7 +3351,7 @@
       "comment": "Модели не найдены; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 12,
+      "seconds": 13,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -3806,7 +3445,7 @@
       "comment": "Не нашлась цена: Обновленный HAVAL F7x, F7, Обновленный Jolion, Jolion, F7x, M6, Dargo, Dargo X; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 4,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -4024,7 +3663,7 @@
       "comment": "Модели не найдены; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 6,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -4122,7 +3761,7 @@
       "comment": "Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 8,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4195,7 +3834,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 40,
+      "seconds": 35,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -4319,130 +3958,10 @@
       "comment": "Не нашлась цена: WEY V9X, 300, 400, 500, 700, WEY 07, WEY 80; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 7,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
-    },
-    {
-      "id": 251,
-      "company": "ДИНАМИКА ТЭНК АРХАНГЕЛЬСК",
-      "responsible": "Савастьянов А.А.",
-      "site": "dynamica-tank.ru",
-      "brand": "TANK",
-      "models": [
-        {
-          "model": "300",
-          "price": 4099000,
-          "max_benefit": 400000,
-          "source_url": "https://dynamica-tank.ru/models/tank-300/"
-        },
-        {
-          "model": "400",
-          "price": 5599000,
-          "max_benefit": 700000,
-          "source_url": "https://dynamica-tank.ru/models/tank-400/"
-        },
-        {
-          "model": "500",
-          "price": 6399000,
-          "max_benefit": 800000,
-          "source_url": "https://dynamica-tank.ru/models/tank-500/"
-        },
-        {
-          "model": "700",
-          "price": 10199000,
-          "max_benefit": 500000,
-          "source_url": "https://dynamica-tank.ru/models/tank-700/"
-        },
-        {
-          "model": "WEY 07",
-          "price": 6149000,
-          "max_benefit": 450000,
-          "source_url": "https://dynamica-tank.ru/"
-        },
-        {
-          "model": "WEY 80",
-          "price": 6449000,
-          "max_benefit": 450000,
-          "source_url": "https://dynamica-tank.ru/"
-        },
-        {
-          "model": "WEY 80 Лаундж",
-          "price": 8099000,
-          "max_benefit": 500000,
-          "source_url": "https://dynamica-tank.ru/"
-        },
-        {
-          "model": "WEY V9X",
-          "price": 9349000,
-          "max_benefit": 350000,
-          "source_url": "https://dynamica-tank.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis; Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 6,
-      "pages_opened": 6,
-      "change": "Требует проверки",
-      "changes": [
-        "WEY 07: 6 149 000 ₽/- → 6 149 000 ₽/450 000 ₽",
-        "WEY 80: 6 449 000 ₽/- → 6 449 000 ₽/450 000 ₽",
-        "WEY 80 Лаундж: 8 099 000 ₽/- → 8 099 000 ₽/500 000 ₽",
-        "WEY V9X: 9 349 000 ₽/- → 9 349 000 ₽/350 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "WEY 07",
-          "was": {
-            "price": 6149000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6149000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80",
-          "was": {
-            "price": 6449000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6449000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80 Лаундж",
-          "was": {
-            "price": 8099000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 8099000,
-            "max_benefit": 500000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY V9X",
-          "was": {
-            "price": 9349000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 9349000,
-            "max_benefit": 350000
-          }
-        }
-      ]
     },
     {
       "id": 253,
@@ -4504,7 +4023,7 @@
       "comment": "Не нашлась цена: Emgrand, Новый Coolray; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 7,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -4621,7 +4140,7 @@
       "comment": "Не нашлась цена: J7; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4727,7 +4246,7 @@
       "comment": "Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 6,
+      "seconds": 7,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4803,7 +4322,7 @@
       "comment": "Не нашлась цена: Dashing, T2, T1, X70, X50; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 8,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4862,7 +4381,7 @@
       "comment": "Не нашлась цена: DASHING - лучший автомобиль; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 8,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4915,7 +4434,7 @@
       "comment": "Не нашлась цена: T1 Гибрид; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 7,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4968,108 +4487,8 @@
       "comment": "Не нашлась цена: F7x; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 8,
       "pages_opened": 1,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 275,
-      "company": "Belgee-cartelauto42.ru",
-      "responsible": "Савастьянов А.А.",
-      "site": "belgee-cartelauto42.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto42.ru"
-        },
-        {
-          "model": "X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto42.ru"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto42.ru"
-        },
-        {
-          "model": "X70",
-          "price": 2039000,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto42.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Автопоиск моделей: Страница дилера недоступна для проверки; Обход моделей: Страница дилера недоступна для проверки; Предложения подтверждены в HTML главной. Проверка в браузере не завершена; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
-      "template": "*",
-      "status": "needs_check",
-      "seconds": 12,
-      "pages_opened": 4,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 277,
-      "company": "Omoda-jaecoo-42.ru",
-      "responsible": "Савастьянов А.А.",
-      "site": "Omoda-jaecoo-42.ru",
-      "brand": "Omoda/Jaecoo",
-      "models": [
-        {
-          "model": "C5",
-          "price": "-",
-          "max_benefit": 330000,
-          "source_url": "https://Omoda-jaecoo-42.ru"
-        },
-        {
-          "model": "J7",
-          "price": "-",
-          "max_benefit": 400000,
-          "source_url": "https://Omoda-jaecoo-42.ru"
-        },
-        {
-          "model": "J6",
-          "price": "-",
-          "max_benefit": 450000,
-          "source_url": "https://Omoda-jaecoo-42.ru"
-        },
-        {
-          "model": "JELAND J6",
-          "price": "-",
-          "max_benefit": 450000,
-          "source_url": "https://Omoda-jaecoo-42.ru"
-        },
-        {
-          "model": "JELAND J7",
-          "price": "-",
-          "max_benefit": 400000,
-          "source_url": "https://Omoda-jaecoo-42.ru"
-        },
-        {
-          "model": "J8",
-          "price": "-",
-          "max_benefit": 480000,
-          "source_url": "https://Omoda-jaecoo-42.ru"
-        },
-        {
-          "model": "C7",
-          "price": "-",
-          "max_benefit": 430000,
-          "source_url": "https://Omoda-jaecoo-42.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Не нашлась цена: C5, J7, J6, JELAND J6, JELAND J7, J8, C7; Автопоиск моделей: Страница дилера недоступна для проверки; Обход моделей: Страница дилера недоступна для проверки; Предложения подтверждены в HTML главной. Проверка в браузере не завершена; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
-      "template": "*",
-      "status": "needs_check",
-      "seconds": 12,
-      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -5121,7 +4540,7 @@
       "comment": "Автопоиск моделей: Страница дилера недоступна для проверки; Обход моделей: Страница дилера недоступна для проверки; Предложения подтверждены в HTML главной. Проверка в браузере не завершена; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 12,
+      "seconds": 14,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -5194,370 +4613,10 @@
       "comment": "Не нашлась цена: EX5 EM-i; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 11,
+      "seconds": 12,
       "pages_opened": 10,
       "change": "Требует проверки",
       "changes": []
-    },
-    {
-      "id": 315,
-      "company": "КОРСГРУПП ТЭНК КУРСК",
-      "responsible": "Савастьянов А.А.",
-      "site": "korsgroup-kursk-tank.ru",
-      "brand": "TANK",
-      "models": [
-        {
-          "model": "300",
-          "price": 4099000,
-          "max_benefit": 400000,
-          "source_url": "https://korsgroup-kursk-tank.ru/models/tank-300/"
-        },
-        {
-          "model": "400",
-          "price": 5599000,
-          "max_benefit": 700000,
-          "source_url": "https://korsgroup-kursk-tank.ru/models/tank-400/"
-        },
-        {
-          "model": "500",
-          "price": 6399000,
-          "max_benefit": 800000,
-          "source_url": "https://korsgroup-kursk-tank.ru/models/tank-500/"
-        },
-        {
-          "model": "700",
-          "price": 10199000,
-          "max_benefit": 500000,
-          "source_url": "https://korsgroup-kursk-tank.ru/models/tank-700/"
-        },
-        {
-          "model": "WEY 07",
-          "price": 6149000,
-          "max_benefit": 450000,
-          "source_url": "https://korsgroup-kursk-tank.ru/"
-        },
-        {
-          "model": "WEY 80",
-          "price": 6449000,
-          "max_benefit": 450000,
-          "source_url": "https://korsgroup-kursk-tank.ru/"
-        },
-        {
-          "model": "WEY 80 Лаундж",
-          "price": 8099000,
-          "max_benefit": 500000,
-          "source_url": "https://korsgroup-kursk-tank.ru/"
-        },
-        {
-          "model": "WEY V9X",
-          "price": 9349000,
-          "max_benefit": 350000,
-          "source_url": "https://korsgroup-kursk-tank.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis; Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 11,
-      "pages_opened": 6,
-      "change": "Требует проверки",
-      "changes": [
-        "WEY 07: 6 149 000 ₽/- → 6 149 000 ₽/450 000 ₽",
-        "WEY 80: 6 449 000 ₽/- → 6 449 000 ₽/450 000 ₽",
-        "WEY 80 Лаундж: 8 099 000 ₽/- → 8 099 000 ₽/500 000 ₽",
-        "WEY V9X: 9 349 000 ₽/- → 9 349 000 ₽/350 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "WEY 07",
-          "was": {
-            "price": 6149000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6149000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80",
-          "was": {
-            "price": 6449000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6449000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80 Лаундж",
-          "was": {
-            "price": 8099000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 8099000,
-            "max_benefit": 500000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY V9X",
-          "was": {
-            "price": 9349000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 9349000,
-            "max_benefit": 350000
-          }
-        }
-      ]
-    },
-    {
-      "id": 318,
-      "company": "КОРСГРУПП ТЭНК ТУЛА",
-      "responsible": "Савастьянов А.А.",
-      "site": "korsgroup-tank.ru",
-      "brand": "TANK",
-      "models": [
-        {
-          "model": "300",
-          "price": 4099000,
-          "max_benefit": 400000,
-          "source_url": "https://korsgroup-tank.ru/models/tank-300/"
-        },
-        {
-          "model": "400",
-          "price": 5599000,
-          "max_benefit": 700000,
-          "source_url": "https://korsgroup-tank.ru/models/tank-400/"
-        },
-        {
-          "model": "500",
-          "price": 6399000,
-          "max_benefit": 800000,
-          "source_url": "https://korsgroup-tank.ru/models/tank-500/"
-        },
-        {
-          "model": "700",
-          "price": 10199000,
-          "max_benefit": 500000,
-          "source_url": "https://korsgroup-tank.ru/models/tank-700/"
-        },
-        {
-          "model": "WEY 07",
-          "price": 6149000,
-          "max_benefit": 450000,
-          "source_url": "https://korsgroup-tank.ru/"
-        },
-        {
-          "model": "WEY 80",
-          "price": 6449000,
-          "max_benefit": 450000,
-          "source_url": "https://korsgroup-tank.ru/"
-        },
-        {
-          "model": "WEY 80 Лаундж",
-          "price": 8099000,
-          "max_benefit": 500000,
-          "source_url": "https://korsgroup-tank.ru/"
-        },
-        {
-          "model": "WEY V9X",
-          "price": 9349000,
-          "max_benefit": 350000,
-          "source_url": "https://korsgroup-tank.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis; Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 12,
-      "pages_opened": 6,
-      "change": "Требует проверки",
-      "changes": [
-        "WEY 07: 6 149 000 ₽/- → 6 149 000 ₽/450 000 ₽",
-        "WEY 80: 6 449 000 ₽/- → 6 449 000 ₽/450 000 ₽",
-        "WEY 80 Лаундж: 8 099 000 ₽/- → 8 099 000 ₽/500 000 ₽",
-        "WEY V9X: 9 349 000 ₽/- → 9 349 000 ₽/350 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "WEY 07",
-          "was": {
-            "price": 6149000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6149000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80",
-          "was": {
-            "price": 6449000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6449000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80 Лаундж",
-          "was": {
-            "price": 8099000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 8099000,
-            "max_benefit": 500000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY V9X",
-          "was": {
-            "price": 9349000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 9349000,
-            "max_benefit": 350000
-          }
-        }
-      ]
-    },
-    {
-      "id": 319,
-      "company": "КОРСГРУПП ТЭНК ЯРОСЛАВЛЬ",
-      "responsible": "Савастьянов А.А.",
-      "site": "korsgroup-yar-tank.ru",
-      "brand": "TANK",
-      "models": [
-        {
-          "model": "300",
-          "price": 4099000,
-          "max_benefit": 400000,
-          "source_url": "https://korsgroup-yar-tank.ru/models/tank-300/"
-        },
-        {
-          "model": "400",
-          "price": 5599000,
-          "max_benefit": 700000,
-          "source_url": "https://korsgroup-yar-tank.ru/models/tank-400/"
-        },
-        {
-          "model": "500",
-          "price": 6399000,
-          "max_benefit": 800000,
-          "source_url": "https://korsgroup-yar-tank.ru/models/tank-500/"
-        },
-        {
-          "model": "700",
-          "price": 10199000,
-          "max_benefit": 500000,
-          "source_url": "https://korsgroup-yar-tank.ru/models/tank-700/"
-        },
-        {
-          "model": "WEY 07",
-          "price": 6149000,
-          "max_benefit": 450000,
-          "source_url": "https://korsgroup-yar-tank.ru/"
-        },
-        {
-          "model": "WEY 80",
-          "price": 6449000,
-          "max_benefit": 450000,
-          "source_url": "https://korsgroup-yar-tank.ru/"
-        },
-        {
-          "model": "WEY 80 Лаундж",
-          "price": 8099000,
-          "max_benefit": 500000,
-          "source_url": "https://korsgroup-yar-tank.ru/"
-        },
-        {
-          "model": "WEY V9X",
-          "price": 9349000,
-          "max_benefit": 350000,
-          "source_url": "https://korsgroup-yar-tank.ru/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis; Одна из сумм отсутствует в текущем или предыдущем сборе. Изменение предложения требует проверки",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 8,
-      "pages_opened": 6,
-      "change": "Требует проверки",
-      "changes": [
-        "WEY 07: 6 149 000 ₽/- → 6 149 000 ₽/450 000 ₽",
-        "WEY 80: 6 449 000 ₽/- → 6 449 000 ₽/450 000 ₽",
-        "WEY 80 Лаундж: 8 099 000 ₽/- → 8 099 000 ₽/500 000 ₽",
-        "WEY V9X: 9 349 000 ₽/- → 9 349 000 ₽/350 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "WEY 07",
-          "was": {
-            "price": 6149000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6149000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80",
-          "was": {
-            "price": 6449000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 6449000,
-            "max_benefit": 450000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY 80 Лаундж",
-          "was": {
-            "price": 8099000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 8099000,
-            "max_benefit": 500000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "WEY V9X",
-          "was": {
-            "price": 9349000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 9349000,
-            "max_benefit": 350000
-          }
-        }
-      ]
     },
     {
       "id": 320,
@@ -5627,238 +4686,10 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 29,
+      "seconds": 23,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
-    },
-    {
-      "id": 138,
-      "company": "АМК Чери Юг Лендинг",
-      "responsible": "Савастьянов А.А.",
-      "site": "amk-chery.ru",
-      "brand": "TENET",
-      "models": [
-        {
-          "model": "T4",
-          "price": 1950000,
-          "max_benefit": 260000,
-          "source_url": "https://amk-chery.ru"
-        },
-        {
-          "model": "T4L",
-          "price": 2050000,
-          "max_benefit": 340000,
-          "source_url": "https://amk-chery.ru"
-        },
-        {
-          "model": "T7",
-          "price": 2240000,
-          "max_benefit": 760000,
-          "source_url": "https://amk-chery.ru"
-        },
-        {
-          "model": "T8",
-          "price": 2490000,
-          "max_benefit": 830000,
-          "source_url": "https://amk-chery.ru"
-        },
-        {
-          "model": "T9",
-          "price": 3010000,
-          "max_benefit": 1080000,
-          "source_url": "https://amk-chery.ru"
-        },
-        {
-          "model": "A8",
-          "price": 2640000,
-          "max_benefit": 660000,
-          "source_url": "https://amk-chery.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Tilda",
-      "template": "Tilda",
-      "status": "ok",
-      "seconds": 2,
-      "pages_opened": 1,
-      "change": "Изменилось",
-      "changes": [
-        "T4: 2 219 000 ₽/- → 1 950 000 ₽/260 000 ₽",
-        "T4L: 1 950 000 ₽/- → 2 050 000 ₽/340 000 ₽",
-        "T7: 2 299 000 ₽/- → 2 240 000 ₽/760 000 ₽",
-        "T8: 2 599 000 ₽/- → 2 490 000 ₽/830 000 ₽",
-        "T9: 3 499 000 ₽/- → 3 010 000 ₽/1 080 000 ₽",
-        "A8: 2 599 000 ₽/- → 2 640 000 ₽/660 000 ₽"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "T4",
-          "was": {
-            "price": 2219000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 1950000,
-            "max_benefit": 260000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "T4L",
-          "was": {
-            "price": 1950000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 2050000,
-            "max_benefit": 340000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "T7",
-          "was": {
-            "price": 2299000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 2240000,
-            "max_benefit": 760000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "T8",
-          "was": {
-            "price": 2599000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 2490000,
-            "max_benefit": 830000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "T9",
-          "was": {
-            "price": 3499000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 3010000,
-            "max_benefit": 1080000
-          }
-        },
-        {
-          "type": "changed",
-          "model": "A8",
-          "was": {
-            "price": 2599000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 2640000,
-            "max_benefit": 660000
-          }
-        }
-      ]
-    },
-    {
-      "id": 165,
-      "company": "Эстео Артекс",
-      "responsible": "Савастьянов А.А.",
-      "site": "artex-esteo.ru",
-      "brand": "ESTEO",
-      "models": [
-        {
-          "model": "ET8",
-          "price": 7690000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/et8/"
-        },
-        {
-          "model": "ET",
-          "price": 6990000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/et/"
-        },
-        {
-          "model": "ES",
-          "price": 5670000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/es/"
-        },
-        {
-          "model": "MX",
-          "price": 3890000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru"
-        },
-        {
-          "model": "EXLANTIX ET8",
-          "price": 6790000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru"
-        },
-        {
-          "model": "EXLANTIX ET",
-          "price": 5840000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru"
-        },
-        {
-          "model": "EXLANTIX ES",
-          "price": 5670000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru"
-        },
-        {
-          "model": "V27",
-          "price": 4840000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 5,
-      "pages_opened": 6,
-      "change": "Изменилось",
-      "changes": [
-        "EXLANTIX ET: 5 990 000 ₽/- → 5 840 000 ₽/-",
-        "V27: 4 990 000 ₽/- → 4 840 000 ₽/-"
-      ],
-      "diff": [
-        {
-          "type": "changed",
-          "model": "EXLANTIX ET",
-          "was": {
-            "price": 5990000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 5840000,
-            "max_benefit": "-"
-          }
-        },
-        {
-          "type": "changed",
-          "model": "V27",
-          "was": {
-            "price": 4990000,
-            "max_benefit": "-"
-          },
-          "now": {
-            "price": 4840000,
-            "max_benefit": "-"
-          }
-        }
-      ]
     },
     {
       "id": 1,
@@ -5914,351 +4745,11 @@
       "comment": "Цены и выгоды сверены по карточкам моделей на сайте",
       "template": "Карточки домена",
       "status": "ok",
-      "seconds": 9,
+      "seconds": 5,
       "pages_opened": 2,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 7"
-      ]
-    },
-    {
-      "id": 6,
-      "company": "БЕЛДЖИ ЛАХТА",
-      "responsible": "Савастьянов А.А.",
-      "site": "belgee-lahta.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "X50+",
-          "price": 2219990,
-          "max_benefit": 100000,
-          "source_url": "https://belgee-lahta.ru"
-        },
-        {
-          "model": "S50",
-          "price": 1699990,
-          "max_benefit": 200000,
-          "source_url": "https://belgee-lahta.ru"
-        },
-        {
-          "model": "X70",
-          "price": 2499990,
-          "max_benefit": 80000,
-          "source_url": "https://belgee-lahta.ru"
-        },
-        {
-          "model": "X50",
-          "price": 2079990,
-          "max_benefit": 400000,
-          "source_url": "https://belgee-lahta.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Цены и выгоды сверены по карточкам моделей на сайте",
-      "template": "Карточки домена",
-      "status": "ok",
-      "seconds": 6,
-      "pages_opened": 2,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 4"
-      ]
-    },
-    {
-      "id": 7,
-      "company": "АВАНГАРД Белджи",
-      "responsible": "Савастьянов А.А.",
-      "site": "belgee-avangard.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "Новый X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru/"
-        },
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru/"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru/"
-        },
-        {
-          "model": "X70",
-          "price": 2529990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru/"
-        },
-        {
-          "model": "X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-avangard.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 3,
-      "pages_opened": 2,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 5"
-      ]
-    },
-    {
-      "id": 71,
-      "company": "Tenet Астрахань Новые автомобили",
-      "responsible": "Савастьянов А.А.",
-      "site": "agat30-tenet.ru",
-      "brand": "TENET",
-      "models": [
-        {
-          "model": "T4L",
-          "price": 2194000,
-          "max_benefit": "-",
-          "source_url": "https://agat30-tenet.ru/models/t4l/"
-        },
-        {
-          "model": "T7",
-          "price": 2680000,
-          "max_benefit": 200000,
-          "source_url": "https://agat30-tenet.ru/models/t7/"
-        },
-        {
-          "model": "T8",
-          "price": 2899000,
-          "max_benefit": 200000,
-          "source_url": "https://agat30-tenet.ru/models/t8/"
-        },
-        {
-          "model": "T9",
-          "price": 3749000,
-          "max_benefit": 200000,
-          "source_url": "https://agat30-tenet.ru/models/t9/"
-        },
-        {
-          "model": "A8",
-          "price": 2899000,
-          "max_benefit": 100000,
-          "source_url": "https://agat30-tenet.ru/models/a8/"
-        }
-      ],
-      "screens": [
-        "data/screens/71/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 23,
-      "pages_opened": 8,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 5"
-      ]
-    },
-    {
-      "id": 106,
-      "company": "БЕЛДЖИ АЕМ",
-      "responsible": "Савастьянов А.А.",
-      "site": "belgee-aem.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "Новый X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru"
-        },
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru"
-        },
-        {
-          "model": "X70",
-          "price": 2529990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru"
-        },
-        {
-          "model": "X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-aem.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 4,
-      "pages_opened": 3,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 5"
-      ]
-    },
-    {
-      "id": 196,
-      "company": "ВипАвто Импортерский Билджи",
-      "responsible": "Савастьянов А.А.",
-      "site": "belgee-vip.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "Новый X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru"
-        },
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru"
-        },
-        {
-          "model": "X70",
-          "price": 2529990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru"
-        },
-        {
-          "model": "X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-vip.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 3,
-      "pages_opened": 3,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 5"
-      ]
-    },
-    {
-      "id": 249,
-      "company": "ДИНАМИКА БЕЛДЖИ АРХАНГЕЛЬСК",
-      "responsible": "Савастьянов А.А.",
-      "site": "belgee-dynamica.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "Новый X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-dynamica.ru/"
-        },
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-dynamica.ru/"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-dynamica.ru/"
-        },
-        {
-          "model": "X70",
-          "price": 2529990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-dynamica.ru/"
-        },
-        {
-          "model": "X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-dynamica.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 3,
-      "pages_opened": 2,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 5"
-      ]
-    },
-    {
-      "id": 284,
-      "company": "BELGEE КАРТЕЛЬ",
-      "responsible": "Савастьянов А.А.",
-      "site": "belgee-cartelauto.ru",
-      "brand": "Belgee",
-      "models": [
-        {
-          "model": "Новый X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto.ru/"
-        },
-        {
-          "model": "X50+",
-          "price": 2169990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto.ru/"
-        },
-        {
-          "model": "S50",
-          "price": 1729990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto.ru/"
-        },
-        {
-          "model": "X70",
-          "price": 2529990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto.ru/"
-        },
-        {
-          "model": "X50",
-          "price": 2099990,
-          "max_benefit": "-",
-          "source_url": "https://belgee-cartelauto.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 3,
-      "pages_opened": 2,
-      "change": "Первая проверка",
-      "changes": [
-        "Записано моделей: 5"
-      ]
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
     },
     {
       "id": 3,
@@ -6304,8 +4795,164 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 13,
+      "seconds": 10,
       "pages_opened": 8,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 6,
+      "company": "БЕЛДЖИ ЛАХТА",
+      "responsible": "Савастьянов А.А.",
+      "site": "belgee-lahta.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "X50+",
+          "price": 2219990,
+          "max_benefit": 100000,
+          "source_url": "https://belgee-lahta.ru"
+        },
+        {
+          "model": "S50",
+          "price": 1699990,
+          "max_benefit": 200000,
+          "source_url": "https://belgee-lahta.ru"
+        },
+        {
+          "model": "X70",
+          "price": 2499990,
+          "max_benefit": 80000,
+          "source_url": "https://belgee-lahta.ru"
+        },
+        {
+          "model": "X50",
+          "price": 2079990,
+          "max_benefit": 400000,
+          "source_url": "https://belgee-lahta.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Цены и выгоды сверены по карточкам моделей на сайте",
+      "template": "Карточки домена",
+      "status": "ok",
+      "seconds": 7,
+      "pages_opened": 2,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 7,
+      "company": "АВАНГАРД Белджи",
+      "responsible": "Савастьянов А.А.",
+      "site": "belgee-avangard.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "Новый X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru/"
+        },
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru/"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru/"
+        },
+        {
+          "model": "X70",
+          "price": 2529990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru/"
+        },
+        {
+          "model": "X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-avangard.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 3,
+      "pages_opened": 2,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 8,
+      "company": "ТАНК АВАНГАРД",
+      "responsible": "Савастьянов А.А.",
+      "site": "tank-avangard.ru",
+      "brand": "TANK",
+      "models": [
+        {
+          "model": "300",
+          "price": 4099000,
+          "max_benefit": 400000,
+          "source_url": "https://tank-avangard.ru/models/tank-300/"
+        },
+        {
+          "model": "400",
+          "price": 5599000,
+          "max_benefit": 700000,
+          "source_url": "https://tank-avangard.ru/models/tank-400/"
+        },
+        {
+          "model": "500",
+          "price": 6399000,
+          "max_benefit": 800000,
+          "source_url": "https://tank-avangard.ru/models/tank-500/"
+        },
+        {
+          "model": "700",
+          "price": 10199000,
+          "max_benefit": 500000,
+          "source_url": "https://tank-avangard.ru/models/tank-700/"
+        },
+        {
+          "model": "WEY 07",
+          "price": 6149000,
+          "max_benefit": 450000,
+          "source_url": "https://tank-avangard.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": 6449000,
+          "max_benefit": 450000,
+          "source_url": "https://tank-avangard.ru/"
+        },
+        {
+          "model": "WEY 80 Лаундж",
+          "price": 8099000,
+          "max_benefit": 500000,
+          "source_url": "https://tank-avangard.ru/"
+        },
+        {
+          "model": "WEY V9X",
+          "price": 9349000,
+          "max_benefit": 350000,
+          "source_url": "https://tank-avangard.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 7,
+      "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -6444,44 +5091,8 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 14,
+      "seconds": 12,
       "pages_opened": 5,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 35,
-      "company": "CHERY - РЕГИОН62",
-      "responsible": "Савастьянов А.А.",
-      "site": "region62-chery.ru",
-      "brand": "Chery",
-      "models": [
-        {
-          "model": "Tiggo 9",
-          "price": 3635000,
-          "max_benefit": 600000,
-          "source_url": "https://region62-chery.ru/models/tiggo9/"
-        },
-        {
-          "model": "Tiggo 7L",
-          "price": 2685000,
-          "max_benefit": "-",
-          "source_url": "https://region62-chery.ru/models/tiggo7l/"
-        },
-        {
-          "model": "Arrizo 8",
-          "price": 2499000,
-          "max_benefit": 250000,
-          "source_url": "https://region62-chery.ru/models/arrizo8/"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 6,
-      "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -6512,7 +5123,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -6580,7 +5191,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 13,
+      "seconds": 15,
       "pages_opened": 11,
       "change": "Не изменилось",
       "changes": [],
@@ -6616,7 +5227,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 21,
+      "seconds": 9,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -6642,6 +5253,12 @@
           "source_url": "https://uaz-avtomarket.ru"
         },
         {
+          "model": "Профи",
+          "price": 1820000,
+          "max_benefit": "-",
+          "source_url": "https://uaz-avtomarket.ru"
+        },
+        {
           "model": "Хантер",
           "price": 1800000,
           "max_benefit": "-",
@@ -6652,19 +5269,13 @@
           "price": 1520000,
           "max_benefit": "-",
           "source_url": "https://uaz-avtomarket.ru"
-        },
-        {
-          "model": "Профи",
-          "price": 1820000,
-          "max_benefit": "-",
-          "source_url": "https://uaz-avtomarket.ru"
         }
       ],
       "screens": [],
       "comment": "Собрано по общему шаблону движка УАЗ-дилер",
       "template": "УАЗ-дилер",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 2,
       "change": "Не изменилось",
       "changes": [],
@@ -6714,7 +5325,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 16,
+      "seconds": 18,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -6764,7 +5375,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 15,
+      "seconds": 19,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -6800,7 +5411,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 6,
+      "seconds": 7,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -6844,7 +5455,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 13,
+      "seconds": 11,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -6874,7 +5485,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 6,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -6922,7 +5533,7 @@
       "comment": "Собрано по общему шаблону движка УАЗ-дилер",
       "template": "УАЗ-дилер",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 5,
       "pages_opened": 2,
       "change": "Не изменилось",
       "changes": [],
@@ -6972,8 +5583,172 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 23,
+      "seconds": 19,
       "pages_opened": 8,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 71,
+      "company": "Tenet Астрахань Новые автомобили",
+      "responsible": "Савастьянов А.А.",
+      "site": "agat30-tenet.ru",
+      "brand": "TENET",
+      "models": [
+        {
+          "model": "T4L",
+          "price": 2194000,
+          "max_benefit": "-",
+          "source_url": "https://agat30-tenet.ru/models/t4l/"
+        },
+        {
+          "model": "T7",
+          "price": 2680000,
+          "max_benefit": 200000,
+          "source_url": "https://agat30-tenet.ru/models/t7/"
+        },
+        {
+          "model": "T8",
+          "price": 2899000,
+          "max_benefit": 200000,
+          "source_url": "https://agat30-tenet.ru/models/t8/"
+        },
+        {
+          "model": "T9",
+          "price": 3749000,
+          "max_benefit": 200000,
+          "source_url": "https://agat30-tenet.ru/models/t9/"
+        },
+        {
+          "model": "A8",
+          "price": 2899000,
+          "max_benefit": 100000,
+          "source_url": "https://agat30-tenet.ru/models/a8/"
+        }
+      ],
+      "screens": [
+        "data/screens/71/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 20,
+      "pages_opened": 8,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 106,
+      "company": "БЕЛДЖИ АЕМ",
+      "responsible": "Савастьянов А.А.",
+      "site": "belgee-aem.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "Новый X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru"
+        },
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru"
+        },
+        {
+          "model": "X70",
+          "price": 2529990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru"
+        },
+        {
+          "model": "X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-aem.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 4,
+      "pages_opened": 3,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 108,
+      "company": "АЕМ Основной сайт Тэнк",
+      "responsible": "Савастьянов А.А.",
+      "site": "aem-tank.ru",
+      "brand": "TANK",
+      "models": [
+        {
+          "model": "300",
+          "price": 4099000,
+          "max_benefit": 400000,
+          "source_url": "https://aem-tank.ru/models/tank-300/"
+        },
+        {
+          "model": "400",
+          "price": 5599000,
+          "max_benefit": 700000,
+          "source_url": "https://aem-tank.ru/models/tank-400/"
+        },
+        {
+          "model": "500",
+          "price": 6399000,
+          "max_benefit": 800000,
+          "source_url": "https://aem-tank.ru/models/tank-500/"
+        },
+        {
+          "model": "700",
+          "price": 10199000,
+          "max_benefit": 500000,
+          "source_url": "https://aem-tank.ru/models/tank-700/"
+        },
+        {
+          "model": "WEY 07",
+          "price": 6149000,
+          "max_benefit": 450000,
+          "source_url": "https://aem-tank.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": 6449000,
+          "max_benefit": 450000,
+          "source_url": "https://aem-tank.ru/"
+        },
+        {
+          "model": "WEY 80 Лаундж",
+          "price": 8099000,
+          "max_benefit": 500000,
+          "source_url": "https://aem-tank.ru/"
+        },
+        {
+          "model": "WEY V9X",
+          "price": 9349000,
+          "max_benefit": 350000,
+          "source_url": "https://aem-tank.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 9,
+      "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -7046,7 +5821,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 16,
+      "seconds": 13,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -7096,7 +5871,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 14,
+      "seconds": 17,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -7132,7 +5907,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -7182,7 +5957,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 16,
+      "seconds": 15,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -7224,7 +5999,7 @@
       "comment": "Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "ok",
-      "seconds": 3,
+      "seconds": 4,
       "pages_opened": 1,
       "change": "Не изменилось",
       "changes": [],
@@ -7292,7 +6067,7 @@
       "comment": "Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "ok",
-      "seconds": 35,
+      "seconds": 43,
       "pages_opened": 9,
       "change": "Не изменилось",
       "changes": [],
@@ -7364,7 +6139,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -7414,7 +6189,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 14,
+      "seconds": 13,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -7464,7 +6239,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 18,
+      "seconds": 14,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -7500,7 +6275,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 7,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -7550,8 +6325,122 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 10,
+      "seconds": 9,
       "pages_opened": 8,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 165,
+      "company": "Эстео Артекс",
+      "responsible": "Савастьянов А.А.",
+      "site": "artex-esteo.ru",
+      "brand": "ESTEO",
+      "models": [
+        {
+          "model": "EXLANTIX ET8",
+          "price": 6790000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/et8/"
+        },
+        {
+          "model": "EXLANTIX ET",
+          "price": 5840000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/et/"
+        },
+        {
+          "model": "EXLANTIX ES",
+          "price": 5670000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/es/"
+        },
+        {
+          "model": "MX",
+          "price": 3890000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru"
+        },
+        {
+          "model": "V27",
+          "price": 4840000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 5,
+      "pages_opened": 6,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 168,
+      "company": "Танк Барс Омск",
+      "responsible": "Савастьянов А.А.",
+      "site": "bars-tank.ru",
+      "brand": "TANK",
+      "models": [
+        {
+          "model": "300",
+          "price": 4099000,
+          "max_benefit": 400000,
+          "source_url": "https://bars-tank.ru/models/tank-300/"
+        },
+        {
+          "model": "400",
+          "price": 5599000,
+          "max_benefit": 700000,
+          "source_url": "https://bars-tank.ru/models/tank-400/"
+        },
+        {
+          "model": "500",
+          "price": 6399000,
+          "max_benefit": 800000,
+          "source_url": "https://bars-tank.ru/models/tank-500/"
+        },
+        {
+          "model": "700",
+          "price": 10199000,
+          "max_benefit": 500000,
+          "source_url": "https://bars-tank.ru/models/tank-700/"
+        },
+        {
+          "model": "WEY 07",
+          "price": 6149000,
+          "max_benefit": 450000,
+          "source_url": "https://bars-tank.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": 6449000,
+          "max_benefit": 450000,
+          "source_url": "https://bars-tank.ru/"
+        },
+        {
+          "model": "WEY 80 Лаундж",
+          "price": 8099000,
+          "max_benefit": 500000,
+          "source_url": "https://bars-tank.ru/"
+        },
+        {
+          "model": "WEY V9X",
+          "price": 9349000,
+          "max_benefit": 350000,
+          "source_url": "https://bars-tank.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 5,
+      "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -7586,8 +6475,122 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
+      "seconds": 5,
+      "pages_opened": 6,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 183,
+      "company": "[ct]БОРИСХОФ ТАНК ОСНОВНОЙ",
+      "responsible": "Савастьянов А.А.",
+      "site": "borishof-tank.ru",
+      "brand": "TANK",
+      "models": [
+        {
+          "model": "300",
+          "price": 4099000,
+          "max_benefit": 400000,
+          "source_url": "https://borishof-tank.ru/models/tank-300/"
+        },
+        {
+          "model": "400",
+          "price": 5599000,
+          "max_benefit": 700000,
+          "source_url": "https://borishof-tank.ru/models/tank-400/"
+        },
+        {
+          "model": "500",
+          "price": 6399000,
+          "max_benefit": 800000,
+          "source_url": "https://borishof-tank.ru/models/tank-500/"
+        },
+        {
+          "model": "700",
+          "price": 10199000,
+          "max_benefit": 500000,
+          "source_url": "https://borishof-tank.ru/models/tank-700/"
+        },
+        {
+          "model": "WEY 07",
+          "price": 6149000,
+          "max_benefit": 450000,
+          "source_url": "https://borishof-tank.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": 6449000,
+          "max_benefit": 450000,
+          "source_url": "https://borishof-tank.ru/"
+        },
+        {
+          "model": "WEY 80 Лаундж",
+          "price": 8099000,
+          "max_benefit": 500000,
+          "source_url": "https://borishof-tank.ru/"
+        },
+        {
+          "model": "WEY V9X",
+          "price": 9349000,
+          "max_benefit": 350000,
+          "source_url": "https://borishof-tank.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
       "seconds": 4,
       "pages_opened": 6,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 196,
+      "company": "ВипАвто Импортерский Билджи",
+      "responsible": "Савастьянов А.А.",
+      "site": "belgee-vip.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "Новый X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru"
+        },
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru"
+        },
+        {
+          "model": "X70",
+          "price": 2529990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru"
+        },
+        {
+          "model": "X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-vip.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 2,
+      "pages_opened": 3,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -7654,7 +6657,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 11,
+      "seconds": 9,
       "pages_opened": 11,
       "change": "Не изменилось",
       "changes": [],
@@ -7692,7 +6695,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 16,
+      "seconds": 10,
       "pages_opened": 4,
       "change": "Не изменилось",
       "changes": [],
@@ -7760,7 +6763,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 14,
+      "seconds": 9,
       "pages_opened": 11,
       "change": "Не изменилось",
       "changes": [],
@@ -7790,7 +6793,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 4,
       "pages_opened": 3,
       "change": "Не изменилось",
       "changes": [],
@@ -7840,7 +6843,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 16,
+      "seconds": 17,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -7926,8 +6929,122 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 12,
+      "seconds": 11,
       "pages_opened": 7,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 249,
+      "company": "ДИНАМИКА БЕЛДЖИ АРХАНГЕЛЬСК",
+      "responsible": "Савастьянов А.А.",
+      "site": "belgee-dynamica.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "Новый X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-dynamica.ru/"
+        },
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-dynamica.ru/"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-dynamica.ru/"
+        },
+        {
+          "model": "X70",
+          "price": 2529990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-dynamica.ru/"
+        },
+        {
+          "model": "X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-dynamica.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 3,
+      "pages_opened": 2,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 251,
+      "company": "ДИНАМИКА ТЭНК АРХАНГЕЛЬСК",
+      "responsible": "Савастьянов А.А.",
+      "site": "dynamica-tank.ru",
+      "brand": "TANK",
+      "models": [
+        {
+          "model": "300",
+          "price": 4099000,
+          "max_benefit": 400000,
+          "source_url": "https://dynamica-tank.ru/models/tank-300/"
+        },
+        {
+          "model": "400",
+          "price": 5599000,
+          "max_benefit": 700000,
+          "source_url": "https://dynamica-tank.ru/models/tank-400/"
+        },
+        {
+          "model": "500",
+          "price": 6399000,
+          "max_benefit": 800000,
+          "source_url": "https://dynamica-tank.ru/models/tank-500/"
+        },
+        {
+          "model": "700",
+          "price": 10199000,
+          "max_benefit": 500000,
+          "source_url": "https://dynamica-tank.ru/models/tank-700/"
+        },
+        {
+          "model": "WEY 07",
+          "price": 6149000,
+          "max_benefit": 450000,
+          "source_url": "https://dynamica-tank.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": 6449000,
+          "max_benefit": 450000,
+          "source_url": "https://dynamica-tank.ru/"
+        },
+        {
+          "model": "WEY 80 Лаундж",
+          "price": 8099000,
+          "max_benefit": 500000,
+          "source_url": "https://dynamica-tank.ru/"
+        },
+        {
+          "model": "WEY V9X",
+          "price": 9349000,
+          "max_benefit": 350000,
+          "source_url": "https://dynamica-tank.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 5,
+      "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -7994,7 +7111,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 12,
+      "seconds": 9,
       "pages_opened": 10,
       "change": "Не изменилось",
       "changes": [],
@@ -8030,8 +7147,56 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 6,
+      "seconds": 4,
       "pages_opened": 5,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 284,
+      "company": "BELGEE КАРТЕЛЬ",
+      "responsible": "Савастьянов А.А.",
+      "site": "belgee-cartelauto.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "Новый X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto.ru/"
+        },
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto.ru/"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto.ru/"
+        },
+        {
+          "model": "X70",
+          "price": 2529990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto.ru/"
+        },
+        {
+          "model": "X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 4,
+      "pages_opened": 2,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -8090,7 +7255,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 3,
       "pages_opened": 2,
       "change": "Не изменилось",
       "changes": [],
@@ -8140,7 +7305,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 27,
+      "seconds": 15,
       "pages_opened": 7,
       "change": "Не изменилось",
       "changes": [],
@@ -8190,7 +7355,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 24,
+      "seconds": 16,
       "pages_opened": 7,
       "change": "Не изменилось",
       "changes": [],
@@ -8240,7 +7405,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 26,
+      "seconds": 16,
       "pages_opened": 7,
       "change": "Не изменилось",
       "changes": [],
@@ -8308,8 +7473,74 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 19,
+      "seconds": 12,
       "pages_opened": 10,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 315,
+      "company": "КОРСГРУПП ТЭНК КУРСК",
+      "responsible": "Савастьянов А.А.",
+      "site": "korsgroup-kursk-tank.ru",
+      "brand": "TANK",
+      "models": [
+        {
+          "model": "300",
+          "price": 4099000,
+          "max_benefit": 400000,
+          "source_url": "https://korsgroup-kursk-tank.ru/models/tank-300/"
+        },
+        {
+          "model": "400",
+          "price": 5599000,
+          "max_benefit": 700000,
+          "source_url": "https://korsgroup-kursk-tank.ru/models/tank-400/"
+        },
+        {
+          "model": "500",
+          "price": 6399000,
+          "max_benefit": 800000,
+          "source_url": "https://korsgroup-kursk-tank.ru/models/tank-500/"
+        },
+        {
+          "model": "700",
+          "price": 10199000,
+          "max_benefit": 500000,
+          "source_url": "https://korsgroup-kursk-tank.ru/models/tank-700/"
+        },
+        {
+          "model": "WEY 07",
+          "price": 6149000,
+          "max_benefit": 450000,
+          "source_url": "https://korsgroup-kursk-tank.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": 6449000,
+          "max_benefit": 450000,
+          "source_url": "https://korsgroup-kursk-tank.ru/"
+        },
+        {
+          "model": "WEY 80 Лаундж",
+          "price": 8099000,
+          "max_benefit": 500000,
+          "source_url": "https://korsgroup-kursk-tank.ru/"
+        },
+        {
+          "model": "WEY V9X",
+          "price": 9349000,
+          "max_benefit": 350000,
+          "source_url": "https://korsgroup-kursk-tank.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 7,
+      "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -8346,8 +7577,140 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 23,
+      "seconds": 18,
       "pages_opened": 4,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 318,
+      "company": "КОРСГРУПП ТЭНК ТУЛА",
+      "responsible": "Савастьянов А.А.",
+      "site": "korsgroup-tank.ru",
+      "brand": "TANK",
+      "models": [
+        {
+          "model": "300",
+          "price": 4099000,
+          "max_benefit": 400000,
+          "source_url": "https://korsgroup-tank.ru/models/tank-300/"
+        },
+        {
+          "model": "400",
+          "price": 5599000,
+          "max_benefit": 700000,
+          "source_url": "https://korsgroup-tank.ru/models/tank-400/"
+        },
+        {
+          "model": "500",
+          "price": 6399000,
+          "max_benefit": 800000,
+          "source_url": "https://korsgroup-tank.ru/models/tank-500/"
+        },
+        {
+          "model": "700",
+          "price": 10199000,
+          "max_benefit": 500000,
+          "source_url": "https://korsgroup-tank.ru/models/tank-700/"
+        },
+        {
+          "model": "WEY 07",
+          "price": 6149000,
+          "max_benefit": 450000,
+          "source_url": "https://korsgroup-tank.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": 6449000,
+          "max_benefit": 450000,
+          "source_url": "https://korsgroup-tank.ru/"
+        },
+        {
+          "model": "WEY 80 Лаундж",
+          "price": 8099000,
+          "max_benefit": 500000,
+          "source_url": "https://korsgroup-tank.ru/"
+        },
+        {
+          "model": "WEY V9X",
+          "price": 9349000,
+          "max_benefit": 350000,
+          "source_url": "https://korsgroup-tank.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 7,
+      "pages_opened": 6,
+      "change": "Не изменилось",
+      "changes": [],
+      "diff": []
+    },
+    {
+      "id": 319,
+      "company": "КОРСГРУПП ТЭНК ЯРОСЛАВЛЬ",
+      "responsible": "Савастьянов А.А.",
+      "site": "korsgroup-yar-tank.ru",
+      "brand": "TANK",
+      "models": [
+        {
+          "model": "300",
+          "price": 4099000,
+          "max_benefit": 400000,
+          "source_url": "https://korsgroup-yar-tank.ru/models/tank-300/"
+        },
+        {
+          "model": "400",
+          "price": 5599000,
+          "max_benefit": 700000,
+          "source_url": "https://korsgroup-yar-tank.ru/models/tank-400/"
+        },
+        {
+          "model": "500",
+          "price": 6399000,
+          "max_benefit": 800000,
+          "source_url": "https://korsgroup-yar-tank.ru/models/tank-500/"
+        },
+        {
+          "model": "700",
+          "price": 10199000,
+          "max_benefit": 500000,
+          "source_url": "https://korsgroup-yar-tank.ru/models/tank-700/"
+        },
+        {
+          "model": "WEY 07",
+          "price": 6149000,
+          "max_benefit": 450000,
+          "source_url": "https://korsgroup-yar-tank.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": 6449000,
+          "max_benefit": 450000,
+          "source_url": "https://korsgroup-yar-tank.ru/"
+        },
+        {
+          "model": "WEY 80 Лаундж",
+          "price": 8099000,
+          "max_benefit": 500000,
+          "source_url": "https://korsgroup-yar-tank.ru/"
+        },
+        {
+          "model": "WEY V9X",
+          "price": 9349000,
+          "max_benefit": 350000,
+          "source_url": "https://korsgroup-yar-tank.ru/"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 5,
+      "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
