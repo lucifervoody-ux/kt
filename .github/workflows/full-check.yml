@@ -1,15 +1,30 @@
-name: Контрольный прогон 30 ноября
+name: Полный контрольный прогон
 on:
+  workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/november-check.yml']
+    paths: ['.github/workflows/full-check.yml']
 
 permissions:
   contents: write
   actions: read
 
 jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
   health:
+    needs: test
     uses: ./.github/workflows/health.yml
     secrets: inherit
 

@@ -72,7 +72,7 @@ export function buildSheets({ health, konget, utp, registry }) {
       problems,
       row: [
         Number(id), site.company || '', site.site, site.brand || '', site.responsible || '',
-        hs?.health || '', ks?.konget || '', us?.change || '',
+        openingResult(hs?.health, hs?.reason)[0], ks?.konget || '', us?.change || '',
         us?.change === CHANGE.changed ? (us.changes || []).join('; ') : '',
         // Если сайт не открылся, причина у проверки работы и у скрипта одна: пишем её один раз.
         [...new Set([hs?.reason, ks?.konget === KONGET.down && hs?.reason ? '' : ks?.reason, us?.comment].filter(Boolean))].join('; '),

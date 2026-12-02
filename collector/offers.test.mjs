@@ -90,6 +90,26 @@ test('сноски WEY привязаны к модели и версии 80 Л�
   assert.equal(labelledOffers('WEY 07\n' + note, site)[0].max_benefit, '-');
 });
 
+test('заголовки наличия и комплектации TANK объединяются в модели без потери минимальной цены', () => {
+  const row = (model, price) => ({model, price, max_benefit:'-', modelDetail:true});
+  const result = reconcileOffers([
+    row('АВТОМОБИЛИ TANK 300 В НАЛИЧИИ', '-'),
+    row('TANK 300 Премиум 2023',4399000),
+    row('300 Сити Премиум 2023',4749000),
+    row('300 Драйв 2026',3999000),
+    row('400 Премиум 2026',5599000),
+  ], [{model:'300',price:4199000,max_benefit:400000}], {brand:'TANK',site:'tank-borishof.ru'});
+  assert.deepEqual(result.map(r=>[r.model,r.price,r.max_benefit]), [['300',3999000,400000],['400',5599000,'-']]);
+});
+
+test('рекламный заголовок Dashing не добавляет модель без цены и не объединяет AWD', () => {
+  const result = reconcileOffers([
+    {model:'DASHING - лучший автомобиль**',price:'-',max_benefit:1050000},
+    {model:'Dashing AWD',price:2999000,max_benefit:790000},
+  ], [{model:'Dashing',price:1910000,max_benefit:1050000}], {brand:'Jetour',site:'promo.jetour-dynamica-arh.ru'});
+  assert.deepEqual(result.map(r=>[r.model,r.price]), [['Dashing',1910000],['Dashing AWD',2999000]]);
+});
+
 test('название с маркой не дублирует наблюдаемую модель, разные поколения сохраняются', () => {
   const row = (model, price) => ({ model, price, max_benefit: '-' });
   const gac = reconcileOffers([row('НОВЫЙ GAC S9', 6599000)], [row('S9', 6599000)],
