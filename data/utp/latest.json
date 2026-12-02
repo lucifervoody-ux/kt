@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-01",
-  "checked_at": "2026-12-01T06:21:32.730Z",
-  "previous_date": "2026-11-30",
-  "previous_checked_at": "2026-11-30T03:25:28.705Z",
-  "total_seconds": 357,
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T12:51:25.940Z",
+  "previous_date": "2026-12-01",
+  "previous_checked_at": "2026-12-01T06:21:32.730Z",
+  "total_seconds": 468,
   "parallel": 6,
   "summary": {
-    "Не изменилось": 61,
-    "Изменилось": 0,
-    "Требует проверки": 78,
-    "Ошибка доступа": 17,
-    "Первая проверка": 0,
+    "Не изменилось": 50,
+    "Изменилось": 11,
+    "Требует проверки": 76,
+    "Ошибка доступа": 15,
+    "Первая проверка": 1,
     "Нет сценария": 0
   },
   "sites": [
     {
-      "id": 34,
-      "company": "Чери Витрина Регион 62",
+      "id": 27,
+      "company": "Гак Автоимпорт Лендинг Рязань",
       "responsible": "Савастьянов А.А.",
-      "site": "cars.chery.region62.ru",
-      "brand": "Chery",
+      "site": "sale.gac-autoimport.ru",
+      "brand": "GAC",
       "models": [],
+      "screens": [],
+      "comment": "Обход моделей: page.goto: Timeout 45000ms exceeded.; Не открылась https://sale.gac-autoimport.ru: page.goto: Timeout 45000ms exceeded.",
       "status": "access_error",
-      "comment": "Пропущен: на проверке работы статус «Не работает». Повторно запустите проверку работы сайта после восстановления доступа",
+      "seconds": 136,
+      "pages_opened": 3,
       "change": "Ошибка доступа",
-      "changes": [],
-      "seconds": 0,
-      "pages_opened": 0
+      "changes": []
     },
     {
       "id": 50,
@@ -97,7 +98,7 @@
       "screens": [],
       "comment": "Профиль домена: Страница дилера недоступна для проверки; Автопоиск моделей: Страница дилера недоступна для проверки",
       "status": "access_error",
-      "seconds": 4,
+      "seconds": 6,
       "pages_opened": 3,
       "change": "Ошибка доступа",
       "changes": []
@@ -112,7 +113,7 @@
       "screens": [],
       "comment": "Профиль домена: page.goto: net::ERR_CERT_DATE_INVALID at https://srv.amk-ekt.lada.ru/; Автопоиск моделей: page.goto: net::ERR_CERT_DATE_INVALID at https://srv.amk-ekt.lada.ru/",
       "status": "access_error",
-      "seconds": 3,
+      "seconds": 6,
       "pages_opened": 3,
       "change": "Ошибка доступа",
       "changes": []
@@ -127,24 +128,10 @@
       "screens": [],
       "comment": "Профиль домена: Страница дилера недоступна для проверки; Автопоиск моделей: Страница дилера недоступна для проверки",
       "status": "access_error",
-      "seconds": 4,
+      "seconds": 3,
       "pages_opened": 3,
       "change": "Ошибка доступа",
       "changes": []
-    },
-    {
-      "id": 160,
-      "company": "Соуис Артекс",
-      "responsible": "Савастьянов А.А.",
-      "site": "soueast-artex.ru",
-      "brand": "Soueast",
-      "models": [],
-      "status": "access_error",
-      "comment": "Пропущен: на проверке работы статус «Не работает». Повторно запустите проверку работы сайта после восстановления доступа",
-      "change": "Ошибка доступа",
-      "changes": [],
-      "seconds": 0,
-      "pages_opened": 0
     },
     {
       "id": 161,
@@ -177,20 +164,6 @@
       "changes": []
     },
     {
-      "id": 192,
-      "company": "Vikingi-chery.ru Тольятти",
-      "responsible": "Савастьянов А.А.",
-      "site": "Vikingi-chery.ru",
-      "brand": "Chery",
-      "models": [],
-      "status": "access_error",
-      "comment": "Пропущен: на проверке работы статус «Не работает». Повторно запустите проверку работы сайта после восстановления доступа",
-      "change": "Ошибка доступа",
-      "changes": [],
-      "seconds": 0,
-      "pages_opened": 0
-    },
-    {
       "id": 209,
       "company": "Дав Авто Лада Чусовой",
       "responsible": "Савастьянов А.А.",
@@ -221,16 +194,16 @@
       "changes": []
     },
     {
-      "id": 275,
-      "company": "Belgee-cartelauto42.ru",
+      "id": 253,
+      "company": "ДИНАМИКА ДЖИЛИ АРХАНГЕЛЬСК",
       "responsible": "Савастьянов А.А.",
-      "site": "belgee-cartelauto42.ru",
-      "brand": "Belgee",
+      "site": "promo.geely-dynamica.ru",
+      "brand": "Geely",
       "models": [],
       "screens": [],
-      "comment": "Автопоиск моделей: Страница дилера недоступна для проверки; Обход моделей: Страница дилера недоступна для проверки",
+      "comment": "Автопоиск моделей: page.goto: Timeout 45000ms exceeded.; Обход моделей: page.goto: Timeout 45000ms exceeded.",
       "status": "access_error",
-      "seconds": 21,
+      "seconds": 146,
       "pages_opened": 3,
       "change": "Ошибка доступа",
       "changes": []
@@ -293,7 +266,7 @@
       "comment": "Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 9,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -334,7 +307,7 @@
       "comment": "Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 10,
+      "seconds": 11,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -407,7 +380,7 @@
       "comment": "Не нашлась цена: EX5 EM-i, Monjaro, Preface, Emgrand, Atlas Pro; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 30,
+      "seconds": 23,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -433,8 +406,8 @@
         },
         {
           "model": "Cityray",
-          "price": 2499990,
-          "max_benefit": 455000,
+          "price": 2549990,
+          "max_benefit": 405000,
           "source_url": "https://geely-avangard.ru/models/cityray/"
         },
         {
@@ -486,7 +459,7 @@
       "comment": "Не нашлась цена: Atlas Pro, Coolray; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 15,
+      "seconds": 18,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -521,7 +494,7 @@
       "comment": "Собрано запасным шаблоном (движок: Nuxt), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 11,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -534,95 +507,107 @@
       "brand": "Changan",
       "models": [
         {
-          "model": "ALSVIN",
-          "price": 1889900,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "CS35PLUS",
-          "price": 2049900,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "CS75PLUS",
-          "price": 2540000,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "CS95",
-          "price": 4329900,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "EADO PLUS",
-          "price": 2239900,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "HUNTERplus",
-          "price": 3133211,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "Star Truck",
-          "price": 1619900,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "Deepal G318",
-          "price": 5660000,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "Deepal S07",
-          "price": 5289900,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "Deepal S09",
-          "price": 6589900,
-          "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/"
-        },
-        {
-          "model": "Начните с легкого старта с программой CHANGAN Лайт",
-          "price": 2399900,
+          "model": "CS75 PRO",
+          "price": 2800000,
           "max_benefit": "-",
           "source_url": "https://avtoban-changanauto.ru/"
         },
         {
           "model": "CS75PLUS NEW",
-          "price": 3589900,
+          "price": 3525900,
           "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/model/cs75plus-gen4"
+          "source_url": "https://avtoban-changanauto.ru/"
         },
         {
-          "model": "CS75 PRO",
-          "price": 2800000,
+          "model": "CS75 PLUS 4 ПОКОЛЕНИЕ",
+          "price": 3989900,
           "max_benefit": "-",
-          "source_url": "https://avtoban-changanauto.ru/model/cs75pro"
+          "source_url": "https://avtoban-changanauto.ru/model/cs75plus-gen4"
         },
         {
           "model": "CS35 MAX",
           "price": 2399900,
           "max_benefit": "-",
           "source_url": "https://avtoban-changanauto.ru/model/cs35max"
+        },
+        {
+          "model": "ALSVIN",
+          "price": 1889900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru/model/alsvin"
+        },
+        {
+          "model": "CS35 PLUS NEW",
+          "price": 2249900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru/model/cs35plus-new"
+        },
+        {
+          "model": "CS95NEW",
+          "price": 4429900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru/model/cs95new"
+        },
+        {
+          "model": "EADO PLUS",
+          "price": 2364900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru/model/eadoplus"
+        },
+        {
+          "model": "HUNTERplus",
+          "price": 3133211,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru/model/hunterplus"
+        },
+        {
+          "model": "STAR TRUCK",
+          "price": 1619900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru/model/star-truck"
+        },
+        {
+          "model": "CS95",
+          "price": 4429900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru"
+        },
+        {
+          "model": "CS35PLUS",
+          "price": 2249900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru"
+        },
+        {
+          "model": "CS75PLUS",
+          "price": 3525900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru"
+        },
+        {
+          "model": "Deepal G318",
+          "price": 5660000,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru"
+        },
+        {
+          "model": "Deepal S07",
+          "price": 5289900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru"
+        },
+        {
+          "model": "Deepal S09",
+          "price": 6589900,
+          "max_benefit": "-",
+          "source_url": "https://avtoban-changanauto.ru"
         }
       ],
       "screens": [],
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 24,
+      "seconds": 25,
       "pages_opened": 14,
       "change": "Требует проверки",
       "changes": []
@@ -665,7 +650,7 @@
       "comment": "Не нашлась цена: KRX, KRS, HS; Собрано запасным шаблоном (движок: Next.js), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 12,
+      "seconds": 13,
       "pages_opened": 7,
       "change": "Требует проверки",
       "changes": []
@@ -755,71 +740,6 @@
       "changes": []
     },
     {
-      "id": 27,
-      "company": "Гак Автоимпорт Лендинг Рязань",
-      "responsible": "Савастьянов А.А.",
-      "site": "sale.gac-autoimport.ru",
-      "brand": "GAC",
-      "models": [
-        {
-          "model": "GS4",
-          "price": 2539000,
-          "max_benefit": 300000,
-          "source_url": "https://sale.gac-autoimport.ru/cars/gac-171004845"
-        },
-        {
-          "model": "GS8",
-          "price": 3399000,
-          "max_benefit": 400000,
-          "source_url": "https://sale.gac-autoimport.ru/cars/gac-171065763"
-        },
-        {
-          "model": "M8",
-          "price": 4699000,
-          "max_benefit": 200000,
-          "source_url": "https://sale.gac-autoimport.ru/cars/gac-171319200"
-        },
-        {
-          "model": "S9",
-          "price": 6499000,
-          "max_benefit": 200000,
-          "source_url": "https://sale.gac-autoimport.ru/cars/gac-171000521"
-        },
-        {
-          "model": "S7",
-          "price": 5399000,
-          "max_benefit": 200000,
-          "source_url": "https://sale.gac-autoimport.ru/cars/gac-171002393"
-        },
-        {
-          "model": "GS3",
-          "price": 1799000,
-          "max_benefit": "-",
-          "source_url": "https://sale.gac-autoimport.ru"
-        },
-        {
-          "model": "GS8 Traveller",
-          "price": 4199000,
-          "max_benefit": "-",
-          "source_url": "https://sale.gac-autoimport.ru"
-        },
-        {
-          "model": "Empow",
-          "price": 2489000,
-          "max_benefit": "-",
-          "source_url": "https://sale.gac-autoimport.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
-      "template": "*",
-      "status": "needs_check",
-      "seconds": 19,
-      "pages_opened": 18,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
       "id": 28,
       "company": "Автоимпорт Гак Рязань",
       "responsible": "Савастьянов А.А.",
@@ -887,7 +807,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 24,
+      "seconds": 26,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -961,7 +881,7 @@
       "comment": "Не нашлась цена: 3е; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 10,
       "pages_opened": 8,
       "change": "Требует проверки",
       "changes": []
@@ -979,7 +899,7 @@
       "comment": "Модели не найдены; Обход моделей: На https://exeed-service-automash.ru/ не нашлось ссылок на модели; На странице https://exeed-service-automash.ru/ не нашлось ни одной модели; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 6,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1138,7 +1058,7 @@
       "comment": "Не нашлась цена: 300, 400, 500, 700, WEY V9X, WEY 80; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 13,
+      "seconds": 11,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1211,7 +1131,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 29,
+      "seconds": 56,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -1248,13 +1168,13 @@
           "source_url": "https://sevmarka-jac.ru"
         },
         {
-          "model": "T8 PRO",
+          "model": "T9",
           "price": "-",
           "max_benefit": "-",
           "source_url": "https://sevmarka-jac.ru"
         },
         {
-          "model": "T9",
+          "model": "T8 PRO",
           "price": "-",
           "max_benefit": "-",
           "source_url": "https://sevmarka-jac.ru"
@@ -1281,10 +1201,10 @@
       "screens": [
         "data/screens/121/model-0.jpg"
       ],
-      "comment": "Не нашлась цена: RF8, T8 PRO, T9, JS6, J7, JS3; Собрано по общему шаблону движка Perxis",
+      "comment": "Не нашлась цена: RF8, T9, T8 PRO, JS6, J7, JS3; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 6,
+      "seconds": 5,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -1315,7 +1235,7 @@
       "comment": "Не нашлась цена: RF8; Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 7,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -1380,7 +1300,7 @@
       "comment": "Не нашлась цена: Tiggo 7 Pro Plug-in Hybrid, Tiggo 8 Pro Max, Tiggo 7 Pro Max, Arrizo 8, Tiggo 4, Tiggo 9, Tiggo 7L; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 16,
+      "seconds": 14,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1457,7 +1377,7 @@
       "comment": "Цена 3 300 000 ₽ повторяется у 3 моделей, нужна сверка с карточками; Не нашлась цена: T4L, Arrizo 8, Tiggo 8 Pro Max, Tiggo 7 Pro Max, Tiggo 7 Pro; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 11,
+      "seconds": 9,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1516,7 +1436,7 @@
       "comment": "Не нашлась цена: T4L, T7, T8, T9, A8, Arrizo 8, Tiggo 9; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 14,
+      "seconds": 12,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1644,7 +1564,7 @@
       "comment": "Модели не найдены; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 13,
+      "seconds": 10,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -1705,7 +1625,7 @@
       "comment": "Не нашлась цена: X50, X70; Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "needs_check",
-      "seconds": 43,
+      "seconds": 36,
       "pages_opened": 8,
       "change": "Требует проверки",
       "changes": []
@@ -1837,7 +1757,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 18,
+      "seconds": 28,
       "pages_opened": 12,
       "change": "Требует проверки",
       "changes": []
@@ -1904,8 +1824,8 @@
         },
         {
           "model": "Cityray",
-          "price": 2499990,
-          "max_benefit": 455000,
+          "price": 2549990,
+          "max_benefit": 405000,
           "source_url": "https://geely-artex.ru/models/cityray/"
         },
         {
@@ -1951,7 +1871,7 @@
       "comment": "Не нашлась цена: Atlas Pro; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 11,
+      "seconds": 10,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -2020,7 +1940,7 @@
       "comment": "Модели не найдены; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 4,
+      "seconds": 5,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -2055,90 +1975,12 @@
           "price": 10199000,
           "max_benefit": 500000,
           "source_url": "https://tank-borishof.ru/"
-        },
-        {
-          "model": "АВТОМОБИЛИ TANK 300 В НАЛИЧИИ",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-300"
-        },
-        {
-          "model": "300 Премиум 2023",
-          "price": 4399000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-300-9884861"
-        },
-        {
-          "model": "300 Сити Премиум 2023",
-          "price": 4749000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-300-9884881"
-        },
-        {
-          "model": "300 Драйв 2026",
-          "price": 3999000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-300-9885293"
-        },
-        {
-          "model": "300 Сити Драйв 2026",
-          "price": 4299000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-300-10310372"
-        },
-        {
-          "model": "АВТОМОБИЛИ TANK 400 В НАЛИЧИИ",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-400"
-        },
-        {
-          "model": "400 Премиум 2025",
-          "price": 5599000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-400-9884871"
-        },
-        {
-          "model": "400 Премиум 2026",
-          "price": 5599000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-400-10310342"
-        },
-        {
-          "model": "АВТОМОБИЛИ TANK 500 В НАЛИЧИИ",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-500"
-        },
-        {
-          "model": "500 Премиум 2026",
-          "price": 7599000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-500-9884885"
-        },
-        {
-          "model": "500 Премиум 2023",
-          "price": 7599000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-500-9884903"
-        },
-        {
-          "model": "АВТОМОБИЛИ TANK 700 В НАЛИЧИИ",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-700"
-        },
-        {
-          "model": "700 Премиум 2026",
-          "price": 10999000,
-          "max_benefit": "-",
-          "source_url": "https://tank-borishof.ru/cars/tank-700-10467409"
         }
       ],
       "screens": [
         "data/screens/181/model-0.jpg"
       ],
-      "comment": "Цена 5 599 000 ₽ повторяется у 3 моделей, нужна сверка с карточками; Не нашлась цена: АВТОМОБИЛИ TANK 300 В НАЛИЧИИ, АВТОМОБИЛИ TANK 400 В НАЛИЧИИ, АВТОМОБИЛИ TANK 500 В НАЛИЧИИ, АВТОМОБИЛИ TANK 700 В НАЛИЧИИ; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
+      "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
       "seconds": 24,
@@ -2182,7 +2024,7 @@
       "comment": "Не нашлась цена: 500, 300, 400, 700; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 23,
+      "seconds": 11,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -2243,6 +2085,18 @@
           "source_url": "https://sales.izmailovo-changanauto.ru"
         },
         {
+          "model": "UNI-V-NEW",
+          "price": 3199900,
+          "max_benefit": "-",
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
+          "model": "UNI-V",
+          "price": 2279900,
+          "max_benefit": 1050000,
+          "source_url": "https://sales.izmailovo-changanauto.ru"
+        },
+        {
           "model": "UNI-K",
           "price": 3349900,
           "max_benefit": 1350000,
@@ -2264,18 +2118,6 @@
           "model": "CS95NEW",
           "price": 3409900,
           "max_benefit": 1300000,
-          "source_url": "https://sales.izmailovo-changanauto.ru"
-        },
-        {
-          "model": "UNI-V-NEW",
-          "price": 3199900,
-          "max_benefit": "-",
-          "source_url": "https://sales.izmailovo-changanauto.ru"
-        },
-        {
-          "model": "UNI-V",
-          "price": 2279900,
-          "max_benefit": 1050000,
           "source_url": "https://sales.izmailovo-changanauto.ru"
         },
         {
@@ -2301,7 +2143,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -2396,52 +2238,8 @@
       "comment": "Не нашлась цена: UNI-S, CS35 MAX; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 10,
       "pages_opened": 3,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 195,
-      "company": "ВипАвто Витрина Солярис",
-      "responsible": "Савастьянов А.А.",
-      "site": "solaris-vip-auto.ru",
-      "brand": "Solaris",
-      "models": [
-        {
-          "model": "KRS",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://solaris-vip-auto.ru/models/krs"
-        },
-        {
-          "model": "KRX",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://solaris-vip-auto.ru/models/krx"
-        },
-        {
-          "model": "HC",
-          "price": 2470000,
-          "max_benefit": 110000,
-          "source_url": "https://solaris-vip-auto.ru/models/hc"
-        },
-        {
-          "model": "HS",
-          "price": 2440000,
-          "max_benefit": "-",
-          "source_url": "https://solaris-vip-auto.ru/models/hs"
-        }
-      ],
-      "screens": [
-        "data/screens/195/model-0.jpg",
-        "data/screens/195/0.jpg"
-      ],
-      "comment": "Не нашлась цена: KRS, KRX; Собрано по общему шаблону движка Каскад",
-      "template": "Каскад",
-      "status": "needs_check",
-      "seconds": 12,
-      "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
     },
@@ -2513,7 +2311,7 @@
       "comment": "Не нашлась цена: M7, SKM M7; Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 6,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -2584,7 +2382,7 @@
       "comment": "Не нашлась цена: Coolray, Cityray, Atlas, Monjaro, Preface, Okavango, Новый Coolray, EX5, EX5 Гибрид; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 7,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -2661,7 +2459,7 @@
       "comment": "Не нашлась цена: Новый Coolray, Emgrand, Coolray; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 4,
+      "seconds": 3,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -2702,7 +2500,7 @@
       "comment": "Не нашлась цена: Iskra, Granta, Aura, Vesta; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 9,
+      "seconds": 13,
       "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
@@ -2716,7 +2514,7 @@
       "models": [
         {
           "model": "UNI-S",
-          "price": 2379900,
+          "price": 2729900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich02.ru/model/uni-s-gen4"
         },
@@ -2728,19 +2526,19 @@
         },
         {
           "model": "UNI-V",
-          "price": 2530000,
+          "price": 2789900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich02.ru/model/uni-v-gen3"
         },
         {
           "model": "UNI-T",
-          "price": 2769900,
+          "price": 3009900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich02.ru/model/uni-t"
         },
         {
           "model": "UNI-K",
-          "price": 3700000,
+          "price": 3959900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich02.ru/model/uni-k"
         },
@@ -2761,7 +2559,7 @@
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 16,
+      "seconds": 20,
       "pages_opened": 13,
       "change": "Требует проверки",
       "changes": []
@@ -2774,113 +2572,71 @@
       "brand": "Changan",
       "models": [
         {
-          "model": "ALSVIN",
-          "price": 1889900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "CS35PLUS",
-          "price": 2049900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "CS75PLUS",
-          "price": 2540000,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "CS95",
-          "price": 4329900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "EADO PLUS",
-          "price": 2239900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "HUNTERplus",
-          "price": 3133211,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "Star Truck",
-          "price": 1619900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "UNI-S",
-          "price": 2379900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "UNI-T",
-          "price": 2769900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "UNI-V",
-          "price": 2530000,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "UNI-K",
-          "price": 3700000,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "UNI-K iDD",
-          "price": 4729900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "UNI-L",
-          "price": 2929900,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/"
-        },
-        {
-          "model": "Начните с легкого старта с программой CHANGAN Лайт",
-          "price": 2399900,
+          "model": "CS75 PRO",
+          "price": 2800000,
           "max_benefit": "-",
           "source_url": "https://demidich02-changanauto.ru/"
         },
         {
           "model": "CS75PLUS NEW",
-          "price": 3589900,
+          "price": 3989900,
           "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/model/cs75plus-gen4"
-        },
-        {
-          "model": "CS75 PRO",
-          "price": 2800000,
-          "max_benefit": "-",
-          "source_url": "https://demidich02-changanauto.ru/model/cs75pro"
+          "source_url": "https://demidich02-changanauto.ru/"
         },
         {
           "model": "CS35 MAX",
           "price": 2399900,
           "max_benefit": "-",
           "source_url": "https://demidich02-changanauto.ru/model/cs35max"
+        },
+        {
+          "model": "ALSVIN",
+          "price": 1889900,
+          "max_benefit": "-",
+          "source_url": "https://demidich02-changanauto.ru/model/alsvin"
+        },
+        {
+          "model": "CS35PLUS",
+          "price": 2249900,
+          "max_benefit": "-",
+          "source_url": "https://demidich02-changanauto.ru/model/cs35plus-new"
+        },
+        {
+          "model": "CS75PLUS",
+          "price": 3525900,
+          "max_benefit": "-",
+          "source_url": "https://demidich02-changanauto.ru/model/cs75plus-new"
+        },
+        {
+          "model": "CS95",
+          "price": 4429900,
+          "max_benefit": "-",
+          "source_url": "https://demidich02-changanauto.ru/model/cs95new"
+        },
+        {
+          "model": "EADO PLUS",
+          "price": 2364900,
+          "max_benefit": "-",
+          "source_url": "https://demidich02-changanauto.ru/model/eadoplus"
+        },
+        {
+          "model": "HUNTERplus",
+          "price": 3133211,
+          "max_benefit": "-",
+          "source_url": "https://demidich02-changanauto.ru/model/hunterplus"
+        },
+        {
+          "model": "STAR TRUCK",
+          "price": 1619900,
+          "max_benefit": "-",
+          "source_url": "https://demidich02-changanauto.ru/model/star-truck"
         }
       ],
       "screens": [],
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 20,
+      "seconds": 21,
       "pages_opened": 14,
       "change": "Требует проверки",
       "changes": []
@@ -2893,113 +2649,71 @@
       "brand": "Changan",
       "models": [
         {
-          "model": "ALSVIN",
-          "price": 1889900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "CS35PLUS",
-          "price": 2049900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "CS75PLUS",
-          "price": 2540000,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "CS95",
-          "price": 4329900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "EADO PLUS",
-          "price": 2239900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "HUNTERplus",
-          "price": 3133211,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "Star Truck",
-          "price": 1619900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "UNI-S",
-          "price": 2379900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "UNI-T",
-          "price": 2769900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "UNI-V",
-          "price": 2530000,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "UNI-K",
-          "price": 3700000,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "UNI-K iDD",
-          "price": 4729900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "UNI-L",
-          "price": 2929900,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/"
-        },
-        {
-          "model": "Начните с легкого старта с программой CHANGAN Лайт",
-          "price": 2399900,
+          "model": "CS75 PRO",
+          "price": 2800000,
           "max_benefit": "-",
           "source_url": "https://demidich-changanauto.ru/"
         },
         {
           "model": "CS75PLUS NEW",
-          "price": 3589900,
+          "price": 3989900,
           "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/model/cs75plus-gen4"
-        },
-        {
-          "model": "CS75 PRO",
-          "price": 2800000,
-          "max_benefit": "-",
-          "source_url": "https://demidich-changanauto.ru/model/cs75pro"
+          "source_url": "https://demidich-changanauto.ru/"
         },
         {
           "model": "CS35 MAX",
           "price": 2399900,
           "max_benefit": "-",
           "source_url": "https://demidich-changanauto.ru/model/cs35max"
+        },
+        {
+          "model": "ALSVIN",
+          "price": 1889900,
+          "max_benefit": "-",
+          "source_url": "https://demidich-changanauto.ru/model/alsvin"
+        },
+        {
+          "model": "CS35PLUS",
+          "price": 2249900,
+          "max_benefit": "-",
+          "source_url": "https://demidich-changanauto.ru/model/cs35plus-new"
+        },
+        {
+          "model": "CS75PLUS",
+          "price": 3525900,
+          "max_benefit": "-",
+          "source_url": "https://demidich-changanauto.ru/model/cs75plus-new"
+        },
+        {
+          "model": "CS95",
+          "price": 4429900,
+          "max_benefit": "-",
+          "source_url": "https://demidich-changanauto.ru/model/cs95new"
+        },
+        {
+          "model": "EADO PLUS",
+          "price": 2364900,
+          "max_benefit": "-",
+          "source_url": "https://demidich-changanauto.ru/model/eadoplus"
+        },
+        {
+          "model": "HUNTERplus",
+          "price": 3133211,
+          "max_benefit": "-",
+          "source_url": "https://demidich-changanauto.ru/model/hunterplus"
+        },
+        {
+          "model": "STAR TRUCK",
+          "price": 1619900,
+          "max_benefit": "-",
+          "source_url": "https://demidich-changanauto.ru/model/star-truck"
         }
       ],
       "screens": [],
       "comment": "Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "*",
       "status": "needs_check",
-      "seconds": 21,
+      "seconds": 19,
       "pages_opened": 14,
       "change": "Требует проверки",
       "changes": []
@@ -3013,7 +2727,7 @@
       "models": [
         {
           "model": "UNI-S",
-          "price": 2379900,
+          "price": 2729900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich.ru/model/uni-s-gen4"
         },
@@ -3025,19 +2739,19 @@
         },
         {
           "model": "UNI-V",
-          "price": 2530000,
+          "price": 2789900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich.ru/model/uni-v-gen3"
         },
         {
           "model": "UNI-T",
-          "price": 2769900,
+          "price": 3009900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich.ru/model/uni-t"
         },
         {
           "model": "UNI-K",
-          "price": 3700000,
+          "price": 3959900,
           "max_benefit": "-",
           "source_url": "https://uni-demidich.ru/model/uni-k"
         },
@@ -3095,13 +2809,13 @@
           "source_url": "https://demidich-jac.ru"
         },
         {
-          "model": "T8 PRO",
+          "model": "T9",
           "price": "-",
           "max_benefit": "-",
           "source_url": "https://demidich-jac.ru"
         },
         {
-          "model": "T9",
+          "model": "T8 PRO",
           "price": "-",
           "max_benefit": "-",
           "source_url": "https://demidich-jac.ru"
@@ -3128,10 +2842,10 @@
       "screens": [
         "data/screens/225/model-0.jpg"
       ],
-      "comment": "Не нашлась цена: RF8, T8 PRO, T9, JS6, J7, JS3; Собрано по общему шаблону движка Perxis",
+      "comment": "Не нашлась цена: RF8, T9, T8 PRO, JS6, J7, JS3; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Требует проверки",
       "changes": []
@@ -3237,7 +2951,7 @@
       "comment": "Не нашлась цена: CHANGAN UNI-K, CHANGAN UNI-V, CHANGAN UNI-S / CS55, CHANGAN UNI-T, CHANGAN UNI-S 4x4, CHANGAN UNI-V 2.0, CHANGAN UNI-Z; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 8,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -3319,7 +3033,7 @@
       "comment": "Не нашлась цена: Tiggo 9; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 4,
+      "seconds": 5,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -3335,7 +3049,7 @@
       "comment": "Модели не найдены; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 12,
+      "seconds": 15,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -3351,7 +3065,7 @@
       "comment": "Модели не найдены; Собрано запасным шаблоном (движок: 1С-Битрикс), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 13,
+      "seconds": 16,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -3445,7 +3159,7 @@
       "comment": "Не нашлась цена: Обновленный HAVAL F7x, F7, Обновленный Jolion, Jolion, F7x, M6, Dargo, Dargo X; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 4,
+      "seconds": 5,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -3506,23 +3220,23 @@
           "source_url": "https://perm-chery.ru/"
         },
         {
-          "model": "Tiggo 7L",
+          "model": "Tiggo 8 Pro Max",
           "price": "-",
           "max_benefit": "-",
           "source_url": "https://perm-chery.ru"
         },
         {
-          "model": "Tiggo 8 Pro Max",
+          "model": "Tiggo 7L",
           "price": "-",
           "max_benefit": "-",
           "source_url": "https://perm-chery.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: TIGGO 4 PRO 18 YEARS EDITION, Arrizo 8, Tiggo 7 Pro Max, TIGGO 7 PRO MAX FL, Tiggo 4, Tiggo 9, TIGGO 8 PRO MAX NEW, СHERY TIGGO 8 PRO MAX NEW, Tiggo 7L, Tiggo 8 Pro Max; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
+      "comment": "Не нашлась цена: TIGGO 4 PRO 18 YEARS EDITION, Arrizo 8, Tiggo 7 Pro Max, TIGGO 7 PRO MAX FL, Tiggo 4, Tiggo 9, TIGGO 8 PRO MAX NEW, СHERY TIGGO 8 PRO MAX NEW, Tiggo 8 Pro Max, Tiggo 7L; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
@@ -3613,21 +3327,9 @@
           "source_url": "https://changan-perm.ru"
         },
         {
-          "model": "CS75PLUS NEW",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://changan-perm.ru"
-        },
-        {
           "model": "CS95",
           "price": "-",
           "max_benefit": 500000,
-          "source_url": "https://changan-perm.ru"
-        },
-        {
-          "model": "CS95NEW",
-          "price": "-",
-          "max_benefit": "-",
           "source_url": "https://changan-perm.ru"
         },
         {
@@ -3641,10 +3343,22 @@
           "price": "-",
           "max_benefit": 200000,
           "source_url": "https://changan-perm.ru"
+        },
+        {
+          "model": "CS95NEW",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://changan-perm.ru"
+        },
+        {
+          "model": "CS75PLUS NEW",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://changan-perm.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: CS35PLUS, CS75PLUS, UNI-V, UNI-T, UNI-K, ALSVIN, UNI-S, UNI-Z, UNI-V 2.0, CS75 PRO, UNI-S 4x4, CS35 MAX, CS75PLUS NEW AWD, CS75PLUS NEW, CS95, CS95NEW, EADO PLUS, HUNTERplus; Собрано по общему шаблону движка Tilda",
+      "comment": "Не нашлась цена: CS35PLUS, CS75PLUS, UNI-V, UNI-T, UNI-K, ALSVIN, UNI-S, UNI-Z, UNI-V 2.0, CS75 PRO, UNI-S 4x4, CS35 MAX, CS75PLUS NEW AWD, CS95, EADO PLUS, HUNTERplus, CS95NEW, CS75PLUS NEW; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
       "seconds": 2,
@@ -3692,6 +3406,12 @@
       "brand": "HAVAL PRO",
       "models": [
         {
+          "model": "H3",
+          "price": 2349000,
+          "max_benefit": 750000,
+          "source_url": "https://dynamica-komi-havalpro.ru/"
+        },
+        {
           "model": "H7",
           "price": 2349000,
           "max_benefit": 400000,
@@ -3704,10 +3424,10 @@
           "source_url": "https://dynamica-komi-havalpro.ru/"
         },
         {
-          "model": "H3",
-          "price": 2349000,
-          "max_benefit": 750000,
-          "source_url": "https://dynamica-komi-havalpro.ru"
+          "model": "Экспресс-оценка вашего автомобиля",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://dynamica-komi-havalpro.ru/"
         },
         {
           "model": "H5",
@@ -3717,10 +3437,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: H9, H5; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
+      "comment": "Не нашлась цена: H9, Экспресс-оценка вашего автомобиля, H5; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 6,
+      "seconds": 15,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -3761,7 +3481,7 @@
       "comment": "Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 14,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -3834,7 +3554,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 35,
+      "seconds": 27,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
@@ -3899,7 +3619,7 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 6,
+      "seconds": 14,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -3912,6 +3632,42 @@
       "brand": "TANK",
       "models": [
         {
+          "model": "400",
+          "price": "-",
+          "max_benefit": 700000,
+          "source_url": "https://tank-dynamica.ru/"
+        },
+        {
+          "model": "500",
+          "price": "-",
+          "max_benefit": 850000,
+          "source_url": "https://tank-dynamica.ru/"
+        },
+        {
+          "model": "700",
+          "price": "-",
+          "max_benefit": 500000,
+          "source_url": "https://tank-dynamica.ru/"
+        },
+        {
+          "model": "WEY 07",
+          "price": "-",
+          "max_benefit": 800000,
+          "source_url": "https://tank-dynamica.ru/"
+        },
+        {
+          "model": "WEY 05",
+          "price": "-",
+          "max_benefit": 1100000,
+          "source_url": "https://tank-dynamica.ru/"
+        },
+        {
+          "model": "WEY 80",
+          "price": "-",
+          "max_benefit": 650000,
+          "source_url": "https://tank-dynamica.ru/"
+        },
+        {
           "model": "WEY V9X",
           "price": "-",
           "max_benefit": "-",
@@ -3922,109 +3678,14 @@
           "price": "-",
           "max_benefit": 400000,
           "source_url": "https://tank-dynamica.ru"
-        },
-        {
-          "model": "400",
-          "price": "-",
-          "max_benefit": 700000,
-          "source_url": "https://tank-dynamica.ru"
-        },
-        {
-          "model": "500",
-          "price": "-",
-          "max_benefit": 850000,
-          "source_url": "https://tank-dynamica.ru"
-        },
-        {
-          "model": "700",
-          "price": "-",
-          "max_benefit": 500000,
-          "source_url": "https://tank-dynamica.ru"
-        },
-        {
-          "model": "WEY 07",
-          "price": "-",
-          "max_benefit": 800000,
-          "source_url": "https://tank-dynamica.ru"
-        },
-        {
-          "model": "WEY 80",
-          "price": "-",
-          "max_benefit": 650000,
-          "source_url": "https://tank-dynamica.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: WEY V9X, 300, 400, 500, 700, WEY 07, WEY 80; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
+      "comment": "Не нашлась цена: 400, 500, 700, WEY 07, WEY 05, WEY 80, WEY V9X, 300; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 16,
       "pages_opened": 1,
-      "change": "Требует проверки",
-      "changes": []
-    },
-    {
-      "id": 253,
-      "company": "ДИНАМИКА ДЖИЛИ АРХАНГЕЛЬСК",
-      "responsible": "Савастьянов А.А.",
-      "site": "promo.geely-dynamica.ru",
-      "brand": "Geely",
-      "models": [
-        {
-          "model": "EX5 Гибрид",
-          "price": 3220000,
-          "max_benefit": 600000,
-          "source_url": "https://promo.geely-dynamica.ru/"
-        },
-        {
-          "model": "Cityray",
-          "price": 2290000,
-          "max_benefit": 850000,
-          "source_url": "https://promo.geely-dynamica.ru/"
-        },
-        {
-          "model": "Monjaro",
-          "price": 3876990,
-          "max_benefit": 800000,
-          "source_url": "https://promo.geely-dynamica.ru/"
-        },
-        {
-          "model": "Preface",
-          "price": 2755990,
-          "max_benefit": 750000,
-          "source_url": "https://promo.geely-dynamica.ru/"
-        },
-        {
-          "model": "Atlas",
-          "price": 2943990,
-          "max_benefit": 830000,
-          "source_url": "https://promo.geely-dynamica.ru/"
-        },
-        {
-          "model": "Okavango",
-          "price": 3078990,
-          "max_benefit": 800000,
-          "source_url": "https://promo.geely-dynamica.ru/"
-        },
-        {
-          "model": "Emgrand",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://promo.geely-dynamica.ru"
-        },
-        {
-          "model": "Новый Coolray",
-          "price": "-",
-          "max_benefit": "-",
-          "source_url": "https://promo.geely-dynamica.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Не нашлась цена: Emgrand, Новый Coolray; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить; Модели найдены автопоиском карточек на главной, цифры проверьте",
-      "template": "*",
-      "status": "needs_check",
-      "seconds": 7,
-      "pages_opened": 3,
       "change": "Требует проверки",
       "changes": []
     },
@@ -4035,6 +3696,12 @@
       "site": "jetour-kaliningrad.ru",
       "brand": "Jetour",
       "models": [
+        {
+          "model": "TRADE-IN",
+          "price": "-",
+          "max_benefit": 860000,
+          "source_url": "https://jetour-kaliningrad.ru/"
+        },
         {
           "model": "Dashing",
           "price": 1850000,
@@ -4055,10 +3722,10 @@
         }
       ],
       "screens": [],
-      "comment": "Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
+      "comment": "Не нашлась цена: TRADE-IN; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 17,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4093,7 +3760,7 @@
       "comment": "Не нашлась цена: C5 NEW; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 14,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4140,7 +3807,7 @@
       "comment": "Не нашлась цена: J7; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 6,
+      "seconds": 14,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4152,6 +3819,18 @@
       "site": "jetour-dynamica-vologda.ru",
       "brand": "Jetour",
       "models": [
+        {
+          "model": "Получить комплектации и цены",
+          "price": "-",
+          "max_benefit": "-",
+          "source_url": "https://jetour-dynamica-vologda.ru/"
+        },
+        {
+          "model": "TRADE-IN",
+          "price": "-",
+          "max_benefit": 400000,
+          "source_url": "https://jetour-dynamica-vologda.ru/"
+        },
         {
           "model": "X70",
           "price": "-",
@@ -4196,10 +3875,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: X70, X50; Собрано по общему шаблону движка Tilda",
+      "comment": "Не нашлась цена: Получить комплектации и цены, TRADE-IN, X70, X50; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 16,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4246,7 +3925,7 @@
       "comment": "Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 7,
+      "seconds": 15,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4275,7 +3954,7 @@
       "comment": "Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 5,
+      "seconds": 14,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4322,7 +4001,7 @@
       "comment": "Не нашлась цена: Dashing, T2, T1, X70, X50; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 16,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4334,12 +4013,6 @@
       "site": "promo.jetour-dynamica-arh.ru",
       "brand": "Jetour",
       "models": [
-        {
-          "model": "DASHING - лучший автомобиль",
-          "price": "-",
-          "max_benefit": 1050000,
-          "source_url": "https://promo.jetour-dynamica-arh.ru/"
-        },
         {
           "model": "Dashing",
           "price": 1910000,
@@ -4378,10 +4051,10 @@
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: DASHING - лучший автомобиль; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
+      "comment": "Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 16,
       "pages_opened": 1,
       "change": "Требует проверки",
       "changes": []
@@ -4393,12 +4066,6 @@
       "site": "jetour-dynamica-cherepovets.ru",
       "brand": "Jetour",
       "models": [
-        {
-          "model": "T2",
-          "price": 3348000,
-          "max_benefit": 811000,
-          "source_url": "https://jetour-dynamica-cherepovets.ru/"
-        },
         {
           "model": "T1 Гибрид",
           "price": "-",
@@ -4428,14 +4095,20 @@
           "price": 2199000,
           "max_benefit": 900000,
           "source_url": "https://jetour-dynamica-cherepovets.ru"
+        },
+        {
+          "model": "T2",
+          "price": 3348000,
+          "max_benefit": 811000,
+          "source_url": "https://jetour-dynamica-cherepovets.ru"
         }
       ],
       "screens": [],
-      "comment": "Не нашлась цена: T1 Гибрид; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
+      "comment": "Не нашлась цена: T1 Гибрид; Автопоиск моделей: page.evaluate: TypeError: Cannot read properties of null (reading 'scrollHeight'); Предложения подтверждены в HTML главной. Проверка в браузере не завершена; Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 7,
-      "pages_opened": 1,
+      "seconds": 45,
+      "pages_opened": 2,
       "change": "Требует проверки",
       "changes": []
     },
@@ -4487,8 +4160,49 @@
       "comment": "Не нашлась цена: F7x; Собрано по общему шаблону движка Tilda; Модели найдены автопоиском карточек на главной, цифры проверьте",
       "template": "Tilda",
       "status": "needs_check",
-      "seconds": 8,
+      "seconds": 16,
       "pages_opened": 1,
+      "change": "Требует проверки",
+      "changes": []
+    },
+    {
+      "id": 275,
+      "company": "Belgee-cartelauto42.ru",
+      "responsible": "Савастьянов А.А.",
+      "site": "belgee-cartelauto42.ru",
+      "brand": "Belgee",
+      "models": [
+        {
+          "model": "X50+",
+          "price": 2169990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto42.ru"
+        },
+        {
+          "model": "X50",
+          "price": 2099990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto42.ru"
+        },
+        {
+          "model": "S50",
+          "price": 1729990,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto42.ru"
+        },
+        {
+          "model": "X70",
+          "price": 2039000,
+          "max_benefit": "-",
+          "source_url": "https://belgee-cartelauto42.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Автопоиск моделей: Страница дилера недоступна для проверки; Обход моделей: Страница дилера недоступна для проверки; Предложения подтверждены в HTML главной. Проверка в браузере не завершена; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
+      "template": "*",
+      "status": "needs_check",
+      "seconds": 12,
+      "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
     },
@@ -4540,7 +4254,7 @@
       "comment": "Автопоиск моделей: Страница дилера недоступна для проверки; Обход моделей: Страница дилера недоступна для проверки; Предложения подтверждены в HTML главной. Проверка в браузере не завершена; Собрано запасным шаблоном (движок: Не определён), цифры надо проверить",
       "template": "*",
       "status": "needs_check",
-      "seconds": 14,
+      "seconds": 11,
       "pages_opened": 4,
       "change": "Требует проверки",
       "changes": []
@@ -4566,8 +4280,8 @@
         },
         {
           "model": "Cityray",
-          "price": 2499990,
-          "max_benefit": 455000,
+          "price": 2549990,
+          "max_benefit": 405000,
           "source_url": "https://www.geely-cartelauto.ru/models/cityray/"
         },
         {
@@ -4613,7 +4327,7 @@
       "comment": "Не нашлась цена: EX5 EM-i; Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "needs_check",
-      "seconds": 12,
+      "seconds": 11,
       "pages_opened": 10,
       "change": "Требует проверки",
       "changes": []
@@ -4686,10 +4400,854 @@
       "comment": "Не нашлась цена: GS3; Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "needs_check",
-      "seconds": 23,
+      "seconds": 36,
       "pages_opened": 11,
       "change": "Требует проверки",
       "changes": []
+    },
+    {
+      "id": 3,
+      "company": "Ли Авто Авангард",
+      "responsible": "Савастьянов А.А.",
+      "site": "avangard-liauto.ru",
+      "brand": "Li Auto",
+      "models": [
+        {
+          "model": "Li L6",
+          "price": 6890000,
+          "max_benefit": "-",
+          "source_url": "https://avangard-liauto.ru/models/li-l6/"
+        },
+        {
+          "model": "Li L7",
+          "price": 9019000,
+          "max_benefit": "-",
+          "source_url": "https://avangard-liauto.ru/models/li-l7/"
+        },
+        {
+          "model": "Li L9",
+          "price": 10495000,
+          "max_benefit": "-",
+          "source_url": "https://avangard-liauto.ru/models/li-l9/"
+        },
+        {
+          "model": "Li L8",
+          "price": 9690000,
+          "max_benefit": "-",
+          "source_url": "https://avangard-liauto.ru/models/li-l8/"
+        },
+        {
+          "model": "L9 Livis",
+          "price": 12190000,
+          "max_benefit": "-",
+          "source_url": "https://avangard-liauto.ru/models/li-l9-livis/"
+        }
+      ],
+      "screens": [
+        "data/screens/3/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 13,
+      "pages_opened": 8,
+      "change": "Изменилось",
+      "changes": [
+        "Li L8: 10 390 000 ₽/- → 9 690 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "Li L8",
+          "was": {
+            "price": 10390000,
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 9690000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "company": "АВТОЛОЦМАН Джили Лендинг",
+      "responsible": "Савастьянов А.А.",
+      "site": "geely-autolocman.ru",
+      "brand": "Geely",
+      "models": [
+        {
+          "model": "EX5 Гибрид",
+          "price": 3229990,
+          "max_benefit": 250000,
+          "source_url": "https://geely-autolocman.ru/models/model-ex5-em-i/"
+        },
+        {
+          "model": "Новый Coolray",
+          "price": 2624990,
+          "max_benefit": 150000,
+          "source_url": "https://geely-autolocman.ru/models/coolray-2026/"
+        },
+        {
+          "model": "Cityray",
+          "price": 2549990,
+          "max_benefit": 405000,
+          "source_url": "https://geely-autolocman.ru/models/cityray/"
+        },
+        {
+          "model": "Atlas",
+          "price": 3259990,
+          "max_benefit": 190000,
+          "source_url": "https://geely-autolocman.ru/models/geely-atlas-2024/"
+        },
+        {
+          "model": "Okavango",
+          "price": 3514990,
+          "max_benefit": 350000,
+          "source_url": "https://geely-autolocman.ru/models/okavango/"
+        },
+        {
+          "model": "Monjaro",
+          "price": 4409990,
+          "max_benefit": 190000,
+          "source_url": "https://geely-autolocman.ru/models/monjaro/"
+        },
+        {
+          "model": "Preface",
+          "price": 3079990,
+          "max_benefit": 250000,
+          "source_url": "https://geely-autolocman.ru/models/geely-preface/"
+        },
+        {
+          "model": "EX5",
+          "price": 4099990,
+          "max_benefit": 200000,
+          "source_url": "https://geely-autolocman.ru/models/model-ex5/"
+        }
+      ],
+      "screens": [
+        "data/screens/42/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 12,
+      "pages_opened": 11,
+      "change": "Изменилось",
+      "changes": [
+        "Cityray: 2 499 990 ₽/455 000 ₽ → 2 549 990 ₽/405 000 ₽"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "Cityray",
+          "was": {
+            "price": 2499990,
+            "max_benefit": 455000
+          },
+          "now": {
+            "price": 2549990,
+            "max_benefit": 405000
+          }
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "company": "Джетур БЕТА ФИНАНС",
+      "responsible": "Савастьянов А.А.",
+      "site": "jetour-beta.ru",
+      "brand": "Jetour",
+      "models": [
+        {
+          "model": "T1 Гибрид",
+          "price": 3899000,
+          "max_benefit": 800000,
+          "source_url": "https://jetour-beta.ru/models/t1-hybrid"
+        },
+        {
+          "model": "Dashing",
+          "price": 1539900,
+          "max_benefit": 1050000,
+          "source_url": "https://jetour-beta.ru/models/dashing"
+        },
+        {
+          "model": "T2",
+          "price": 3589000,
+          "max_benefit": 860000,
+          "source_url": "https://jetour-beta.ru/models/t2"
+        },
+        {
+          "model": "X70+",
+          "price": 2099000,
+          "max_benefit": 1110000,
+          "source_url": "https://jetour-beta.ru/models/x70-plus"
+        },
+        {
+          "model": "X90+",
+          "price": 2349900,
+          "max_benefit": 1150000,
+          "source_url": "https://jetour-beta.ru/models/x90-plus"
+        },
+        {
+          "model": "X70",
+          "price": 1949000,
+          "max_benefit": 700000,
+          "source_url": "https://jetour-beta.ru/models/x70"
+        },
+        {
+          "model": "T1",
+          "price": 3175000,
+          "max_benefit": 825000,
+          "source_url": "https://jetour-beta.ru/"
+        },
+        {
+          "model": "Dashing AWD",
+          "price": 2759000,
+          "max_benefit": 940000,
+          "source_url": "https://jetour-beta.ru/"
+        },
+        {
+          "model": "Votour V5",
+          "price": 2259900,
+          "max_benefit": "-",
+          "source_url": "https://jetour-beta.ru/"
+        }
+      ],
+      "screens": [
+        "data/screens/123/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Каскад",
+      "template": "Каскад",
+      "status": "ok",
+      "seconds": 38,
+      "pages_opened": 9,
+      "change": "Изменилось",
+      "changes": [
+        "Новая модель: Votour V5 2 259 900 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "new",
+          "model": "Votour V5",
+          "now": {
+            "price": 2259900,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "company": "АРТЕКС ЛИСЯН",
+      "responsible": "Савастьянов А.А.",
+      "site": "artex-liauto.ru",
+      "brand": "Li Auto",
+      "models": [
+        {
+          "model": "Li L6",
+          "price": 6890000,
+          "max_benefit": "-",
+          "source_url": "https://artex-liauto.ru/models/li-l6/"
+        },
+        {
+          "model": "Li L7",
+          "price": 9019000,
+          "max_benefit": "-",
+          "source_url": "https://artex-liauto.ru/models/li-l7/"
+        },
+        {
+          "model": "Li L9",
+          "price": 10495000,
+          "max_benefit": "-",
+          "source_url": "https://artex-liauto.ru/models/li-l9/"
+        },
+        {
+          "model": "Li L8",
+          "price": 9690000,
+          "max_benefit": "-",
+          "source_url": "https://artex-liauto.ru/models/li-l8/"
+        },
+        {
+          "model": "L9 Livis",
+          "price": 12190000,
+          "max_benefit": "-",
+          "source_url": "https://artex-liauto.ru/models/li-l9-livis/"
+        }
+      ],
+      "screens": [
+        "data/screens/157/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 10,
+      "pages_opened": 8,
+      "change": "Изменилось",
+      "changes": [
+        "Li L8: 10 390 000 ₽/- → 9 690 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "Li L8",
+          "was": {
+            "price": 10390000,
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 9690000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "company": "Эстео Артекс",
+      "responsible": "Савастьянов А.А.",
+      "site": "artex-esteo.ru",
+      "brand": "ESTEO",
+      "models": [
+        {
+          "model": "EXLANTIX ET8",
+          "price": 6790000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/et8/"
+        },
+        {
+          "model": "EXLANTIX ET",
+          "price": 5840000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/et/"
+        },
+        {
+          "model": "EXLANTIX ES",
+          "price": 5670000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru/exlantix/es/"
+        },
+        {
+          "model": "MX",
+          "price": 3590000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru"
+        },
+        {
+          "model": "V27",
+          "price": 4840000,
+          "max_benefit": "-",
+          "source_url": "https://artex-esteo.ru"
+        }
+      ],
+      "screens": [],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 5,
+      "pages_opened": 6,
+      "change": "Изменилось",
+      "changes": [
+        "MX: 3 890 000 ₽/- → 3 590 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "MX",
+          "was": {
+            "price": 3890000,
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 3590000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "company": "ВипАвто Импортерский Джили",
+      "responsible": "Савастьянов А.А.",
+      "site": "geely-vip-auto.ru",
+      "brand": "Geely",
+      "models": [
+        {
+          "model": "EX5 Гибрид",
+          "price": 3229990,
+          "max_benefit": 250000,
+          "source_url": "https://geely-vip-auto.ru/models/model-ex5-em-i/"
+        },
+        {
+          "model": "Новый Coolray",
+          "price": 2624990,
+          "max_benefit": 150000,
+          "source_url": "https://geely-vip-auto.ru/models/coolray-2026/"
+        },
+        {
+          "model": "Cityray",
+          "price": 2549990,
+          "max_benefit": 405000,
+          "source_url": "https://geely-vip-auto.ru/models/cityray/"
+        },
+        {
+          "model": "Atlas",
+          "price": 3259990,
+          "max_benefit": 190000,
+          "source_url": "https://geely-vip-auto.ru/models/geely-atlas-2024/"
+        },
+        {
+          "model": "Okavango",
+          "price": 3514990,
+          "max_benefit": 350000,
+          "source_url": "https://geely-vip-auto.ru/models/okavango/"
+        },
+        {
+          "model": "Monjaro",
+          "price": 4409990,
+          "max_benefit": 190000,
+          "source_url": "https://geely-vip-auto.ru/models/monjaro/"
+        },
+        {
+          "model": "Preface",
+          "price": 3079990,
+          "max_benefit": 250000,
+          "source_url": "https://geely-vip-auto.ru/models/geely-preface/"
+        },
+        {
+          "model": "EX5",
+          "price": 4099990,
+          "max_benefit": 200000,
+          "source_url": "https://geely-vip-auto.ru/models/model-ex5/"
+        }
+      ],
+      "screens": [
+        "data/screens/198/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 8,
+      "pages_opened": 11,
+      "change": "Изменилось",
+      "changes": [
+        "Cityray: 2 499 990 ₽/455 000 ₽ → 2 549 990 ₽/405 000 ₽"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "Cityray",
+          "was": {
+            "price": 2499990,
+            "max_benefit": 455000
+          },
+          "now": {
+            "price": 2549990,
+            "max_benefit": 405000
+          }
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "company": "ГАРАНТ СОИСТ",
+      "responsible": "Савастьянов А.А.",
+      "site": "soueast-automarket.ru",
+      "brand": "Soueast",
+      "models": [
+        {
+          "model": "S06",
+          "price": 2699000,
+          "max_benefit": "-",
+          "source_url": "https://soueast-automarket.ru/models/s06"
+        },
+        {
+          "model": "S07",
+          "price": 2999000,
+          "max_benefit": "-",
+          "source_url": "https://soueast-automarket.ru/models/s07"
+        },
+        {
+          "model": "S09",
+          "price": 3899000,
+          "max_benefit": "-",
+          "source_url": "https://soueast-automarket.ru/models/s09"
+        }
+      ],
+      "screens": [
+        "data/screens/203/model-2.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 20,
+      "pages_opened": 4,
+      "change": "Изменилось",
+      "changes": [
+        "S06: 2 589 000 ₽/- → 2 699 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "S06",
+          "was": {
+            "price": 2589000,
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 2699000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "company": "Джили Пермь",
+      "responsible": "Савастьянов А.А.",
+      "site": "geely-davauto.ru",
+      "brand": "Geely",
+      "models": [
+        {
+          "model": "EX5 Гибрид",
+          "price": 3229990,
+          "max_benefit": 250000,
+          "source_url": "https://geely-davauto.ru/models/model-ex5-em-i/"
+        },
+        {
+          "model": "Новый Coolray",
+          "price": 2624990,
+          "max_benefit": 150000,
+          "source_url": "https://geely-davauto.ru/models/coolray-2026/"
+        },
+        {
+          "model": "Cityray",
+          "price": 2549990,
+          "max_benefit": 405000,
+          "source_url": "https://geely-davauto.ru/models/cityray/"
+        },
+        {
+          "model": "Atlas",
+          "price": 3259990,
+          "max_benefit": 190000,
+          "source_url": "https://geely-davauto.ru/models/geely-atlas-2024/"
+        },
+        {
+          "model": "Okavango",
+          "price": 3514990,
+          "max_benefit": 350000,
+          "source_url": "https://geely-davauto.ru/models/okavango/"
+        },
+        {
+          "model": "Monjaro",
+          "price": 4409990,
+          "max_benefit": 190000,
+          "source_url": "https://geely-davauto.ru/models/monjaro/"
+        },
+        {
+          "model": "Preface",
+          "price": 3079990,
+          "max_benefit": 250000,
+          "source_url": "https://geely-davauto.ru/models/geely-preface/"
+        },
+        {
+          "model": "EX5",
+          "price": 4099990,
+          "max_benefit": 200000,
+          "source_url": "https://geely-davauto.ru/models/model-ex5/"
+        }
+      ],
+      "screens": [
+        "data/screens/215/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 12,
+      "pages_opened": 11,
+      "change": "Изменилось",
+      "changes": [
+        "Cityray: 2 499 990 ₽/455 000 ₽ → 2 549 990 ₽/405 000 ₽"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "Cityray",
+          "was": {
+            "price": 2499990,
+            "max_benefit": 455000
+          },
+          "now": {
+            "price": 2549990,
+            "max_benefit": 405000
+          }
+        }
+      ]
+    },
+    {
+      "id": 252,
+      "company": "Джили Импортерский",
+      "responsible": "Савастьянов А.А.",
+      "site": "geely-dynamica.ru",
+      "brand": "Geely",
+      "models": [
+        {
+          "model": "EX5 Гибрид",
+          "price": 3229990,
+          "max_benefit": 250000,
+          "source_url": "https://geely-dynamica.ru/models/model-ex5-em-i/"
+        },
+        {
+          "model": "Новый Coolray",
+          "price": 2624990,
+          "max_benefit": 150000,
+          "source_url": "https://geely-dynamica.ru/models/coolray-2026/"
+        },
+        {
+          "model": "Cityray",
+          "price": 2549990,
+          "max_benefit": 405000,
+          "source_url": "https://geely-dynamica.ru/models/cityray/"
+        },
+        {
+          "model": "Atlas",
+          "price": 3259990,
+          "max_benefit": 190000,
+          "source_url": "https://geely-dynamica.ru/models/geely-atlas-2024/"
+        },
+        {
+          "model": "Okavango",
+          "price": 3514990,
+          "max_benefit": 350000,
+          "source_url": "https://geely-dynamica.ru/models/okavango/"
+        },
+        {
+          "model": "Monjaro",
+          "price": 4409990,
+          "max_benefit": 190000,
+          "source_url": "https://geely-dynamica.ru/models/monjaro/"
+        },
+        {
+          "model": "Preface",
+          "price": 3079990,
+          "max_benefit": 250000,
+          "source_url": "https://geely-dynamica.ru/models/geely-preface/"
+        },
+        {
+          "model": "EX5",
+          "price": 4099990,
+          "max_benefit": 200000,
+          "source_url": "https://geely-dynamica.ru/models/model-ex5/"
+        }
+      ],
+      "screens": [
+        "data/screens/252/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 8,
+      "pages_opened": 10,
+      "change": "Изменилось",
+      "changes": [
+        "Cityray: 2 499 990 ₽/455 000 ₽ → 2 549 990 ₽/405 000 ₽"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "Cityray",
+          "was": {
+            "price": 2499990,
+            "max_benefit": 455000
+          },
+          "now": {
+            "price": 2549990,
+            "max_benefit": 405000
+          }
+        }
+      ]
+    },
+    {
+      "id": 314,
+      "company": "КОРСГРУПП ДЖИЛИ НОВОМОСКОВСК",
+      "responsible": "Савастьянов А.А.",
+      "site": "korsgroup-geely.ru",
+      "brand": "Geely",
+      "models": [
+        {
+          "model": "EX5 Гибрид",
+          "price": 3229990,
+          "max_benefit": 250000,
+          "source_url": "https://korsgroup-geely.ru/models/model-ex5-em-i/"
+        },
+        {
+          "model": "Новый Coolray",
+          "price": 2624990,
+          "max_benefit": 150000,
+          "source_url": "https://korsgroup-geely.ru/models/coolray-2026/"
+        },
+        {
+          "model": "Cityray",
+          "price": 2549990,
+          "max_benefit": 405000,
+          "source_url": "https://korsgroup-geely.ru/models/cityray/"
+        },
+        {
+          "model": "Atlas",
+          "price": 3259990,
+          "max_benefit": 190000,
+          "source_url": "https://korsgroup-geely.ru/models/geely-atlas-2024/"
+        },
+        {
+          "model": "Okavango",
+          "price": 3514990,
+          "max_benefit": 350000,
+          "source_url": "https://korsgroup-geely.ru/models/okavango/"
+        },
+        {
+          "model": "Monjaro",
+          "price": 4409990,
+          "max_benefit": 190000,
+          "source_url": "https://korsgroup-geely.ru/models/monjaro/"
+        },
+        {
+          "model": "Preface",
+          "price": 3079990,
+          "max_benefit": 250000,
+          "source_url": "https://korsgroup-geely.ru/models/geely-preface/"
+        },
+        {
+          "model": "EX5",
+          "price": 4099990,
+          "max_benefit": 200000,
+          "source_url": "https://korsgroup-geely.ru/models/model-ex5/"
+        }
+      ],
+      "screens": [
+        "data/screens/314/model-0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Perxis",
+      "template": "Perxis",
+      "status": "ok",
+      "seconds": 16,
+      "pages_opened": 10,
+      "change": "Изменилось",
+      "changes": [
+        "Cityray: 2 499 990 ₽/455 000 ₽ → 2 549 990 ₽/405 000 ₽"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "Cityray",
+          "was": {
+            "price": 2499990,
+            "max_benefit": 455000
+          },
+          "now": {
+            "price": 2549990,
+            "max_benefit": 405000
+          }
+        }
+      ]
+    },
+    {
+      "id": 316,
+      "company": "КОРСГРУПП СУИСТ КУРСК",
+      "responsible": "Савастьянов А.А.",
+      "site": "soueast-kors-kursk.ru",
+      "brand": "Soueast",
+      "models": [
+        {
+          "model": "S06",
+          "price": 2699000,
+          "max_benefit": "-",
+          "source_url": "https://soueast-kors-kursk.ru/models/s06"
+        },
+        {
+          "model": "S07",
+          "price": 2999000,
+          "max_benefit": "-",
+          "source_url": "https://soueast-kors-kursk.ru/models/s07"
+        },
+        {
+          "model": "S09",
+          "price": 3899000,
+          "max_benefit": "-",
+          "source_url": "https://soueast-kors-kursk.ru/models/s09"
+        }
+      ],
+      "screens": [
+        "data/screens/316/model-2.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка TradeDealer",
+      "template": "TradeDealer",
+      "status": "ok",
+      "seconds": 21,
+      "pages_opened": 4,
+      "change": "Изменилось",
+      "changes": [
+        "S06: 2 589 000 ₽/- → 2 699 000 ₽/-"
+      ],
+      "diff": [
+        {
+          "type": "changed",
+          "model": "S06",
+          "was": {
+            "price": 2589000,
+            "max_benefit": "-"
+          },
+          "now": {
+            "price": 2699000,
+            "max_benefit": "-"
+          }
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "company": "ВипАвто Витрина Солярис",
+      "responsible": "Савастьянов А.А.",
+      "site": "solaris-vip-auto.ru",
+      "brand": "Solaris",
+      "models": [
+        {
+          "model": "KRS",
+          "price": 2445000,
+          "max_benefit": "-",
+          "source_url": "https://solaris-vip-auto.ru/models/krs"
+        },
+        {
+          "model": "KRX",
+          "price": 2585000,
+          "max_benefit": "-",
+          "source_url": "https://solaris-vip-auto.ru/models/krx"
+        },
+        {
+          "model": "HC",
+          "price": 2570000,
+          "max_benefit": "-",
+          "source_url": "https://solaris-vip-auto.ru/models/hc"
+        },
+        {
+          "model": "HS",
+          "price": 2440000,
+          "max_benefit": "-",
+          "source_url": "https://solaris-vip-auto.ru/models/hs"
+        }
+      ],
+      "screens": [
+        "data/screens/195/0.jpg"
+      ],
+      "comment": "Собрано по общему шаблону движка Каскад",
+      "template": "Каскад",
+      "status": "ok",
+      "seconds": 15,
+      "pages_opened": 6,
+      "change": "Первая проверка",
+      "changes": [
+        "Записано моделей: 4"
+      ]
     },
     {
       "id": 1,
@@ -4745,58 +5303,8 @@
       "comment": "Цены и выгоды сверены по карточкам моделей на сайте",
       "template": "Карточки домена",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 2,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 3,
-      "company": "Ли Авто Авангард",
-      "responsible": "Савастьянов А.А.",
-      "site": "avangard-liauto.ru",
-      "brand": "Li Auto",
-      "models": [
-        {
-          "model": "Li L6",
-          "price": 6890000,
-          "max_benefit": "-",
-          "source_url": "https://avangard-liauto.ru/models/li-l6/"
-        },
-        {
-          "model": "Li L7",
-          "price": 9019000,
-          "max_benefit": "-",
-          "source_url": "https://avangard-liauto.ru/models/li-l7/"
-        },
-        {
-          "model": "Li L9",
-          "price": 10495000,
-          "max_benefit": "-",
-          "source_url": "https://avangard-liauto.ru/models/li-l9/"
-        },
-        {
-          "model": "Li L8",
-          "price": 10390000,
-          "max_benefit": "-",
-          "source_url": "https://avangard-liauto.ru/models/li-l8/"
-        },
-        {
-          "model": "L9 Livis",
-          "price": 12190000,
-          "max_benefit": "-",
-          "source_url": "https://avangard-liauto.ru/models/li-l9-livis/"
-        }
-      ],
-      "screens": [
-        "data/screens/3/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 10,
-      "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -4951,7 +5459,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 7,
+      "seconds": 8,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -5047,7 +5555,7 @@
       "comment": "Собрано по общему шаблону движка Tilda",
       "template": "Tilda",
       "status": "ok",
-      "seconds": 3,
+      "seconds": 4,
       "pages_opened": 1,
       "change": "Не изменилось",
       "changes": [],
@@ -5091,7 +5599,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 12,
+      "seconds": 18,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -5123,76 +5631,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 6,
+      "seconds": 9,
       "pages_opened": 5,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 42,
-      "company": "АВТОЛОЦМАН Джили Лендинг",
-      "responsible": "Савастьянов А.А.",
-      "site": "geely-autolocman.ru",
-      "brand": "Geely",
-      "models": [
-        {
-          "model": "EX5 Гибрид",
-          "price": 3229990,
-          "max_benefit": 250000,
-          "source_url": "https://geely-autolocman.ru/models/model-ex5-em-i/"
-        },
-        {
-          "model": "Новый Coolray",
-          "price": 2624990,
-          "max_benefit": 150000,
-          "source_url": "https://geely-autolocman.ru/models/coolray-2026/"
-        },
-        {
-          "model": "Cityray",
-          "price": 2499990,
-          "max_benefit": 455000,
-          "source_url": "https://geely-autolocman.ru/models/cityray/"
-        },
-        {
-          "model": "Atlas",
-          "price": 3259990,
-          "max_benefit": 190000,
-          "source_url": "https://geely-autolocman.ru/models/geely-atlas-2024/"
-        },
-        {
-          "model": "Okavango",
-          "price": 3514990,
-          "max_benefit": 350000,
-          "source_url": "https://geely-autolocman.ru/models/okavango/"
-        },
-        {
-          "model": "Monjaro",
-          "price": 4409990,
-          "max_benefit": 190000,
-          "source_url": "https://geely-autolocman.ru/models/monjaro/"
-        },
-        {
-          "model": "Preface",
-          "price": 3079990,
-          "max_benefit": 250000,
-          "source_url": "https://geely-autolocman.ru/models/geely-preface/"
-        },
-        {
-          "model": "EX5",
-          "price": 4099990,
-          "max_benefit": 200000,
-          "source_url": "https://geely-autolocman.ru/models/model-ex5/"
-        }
-      ],
-      "screens": [
-        "data/screens/42/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 15,
-      "pages_opened": 11,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -5227,7 +5667,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 9,
+      "seconds": 23,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -5275,7 +5715,7 @@
       "comment": "Собрано по общему шаблону движка УАЗ-дилер",
       "template": "УАЗ-дилер",
       "status": "ok",
-      "seconds": 6,
+      "seconds": 4,
       "pages_opened": 2,
       "change": "Не изменилось",
       "changes": [],
@@ -5325,7 +5765,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 18,
+      "seconds": 17,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -5375,7 +5815,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 19,
+      "seconds": 16,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -5411,7 +5851,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 7,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -5455,7 +5895,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 11,
+      "seconds": 12,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -5485,7 +5925,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 6,
+      "seconds": 5,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -5533,7 +5973,7 @@
       "comment": "Собрано по общему шаблону движка УАЗ-дилер",
       "template": "УАЗ-дилер",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 4,
       "pages_opened": 2,
       "change": "Не изменилось",
       "changes": [],
@@ -5583,7 +6023,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 19,
+      "seconds": 16,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -5633,7 +6073,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 20,
+      "seconds": 18,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -5681,7 +6121,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 3,
       "pages_opened": 3,
       "change": "Не изменилось",
       "changes": [],
@@ -5747,7 +6187,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 9,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -5777,7 +6217,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 6,
+      "seconds": 5,
       "pages_opened": 3,
       "change": "Не изменилось",
       "changes": [],
@@ -5821,7 +6261,7 @@
       "comment": "Собрано по общему шаблону движка TradeDealer",
       "template": "TradeDealer",
       "status": "ok",
-      "seconds": 13,
+      "seconds": 9,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -5871,7 +6311,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 17,
+      "seconds": 13,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -5957,7 +6397,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 15,
+      "seconds": 11,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -5999,76 +6439,8 @@
       "comment": "Собрано по общему шаблону движка Каскад",
       "template": "Каскад",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 5,
       "pages_opened": 1,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 123,
-      "company": "Джетур БЕТА ФИНАНС",
-      "responsible": "Савастьянов А.А.",
-      "site": "jetour-beta.ru",
-      "brand": "Jetour",
-      "models": [
-        {
-          "model": "T1 Гибрид",
-          "price": 3899000,
-          "max_benefit": 800000,
-          "source_url": "https://jetour-beta.ru/models/t1-hybrid"
-        },
-        {
-          "model": "Dashing",
-          "price": 1539900,
-          "max_benefit": 1050000,
-          "source_url": "https://jetour-beta.ru/models/dashing"
-        },
-        {
-          "model": "T2",
-          "price": 3589000,
-          "max_benefit": 860000,
-          "source_url": "https://jetour-beta.ru/models/t2"
-        },
-        {
-          "model": "X70+",
-          "price": 2099000,
-          "max_benefit": 1110000,
-          "source_url": "https://jetour-beta.ru/models/x70-plus"
-        },
-        {
-          "model": "X90+",
-          "price": 2349900,
-          "max_benefit": 1150000,
-          "source_url": "https://jetour-beta.ru/models/x90-plus"
-        },
-        {
-          "model": "X70",
-          "price": 1949000,
-          "max_benefit": 700000,
-          "source_url": "https://jetour-beta.ru/models/x70"
-        },
-        {
-          "model": "T1",
-          "price": 3175000,
-          "max_benefit": 825000,
-          "source_url": "https://jetour-beta.ru/"
-        },
-        {
-          "model": "Dashing AWD",
-          "price": 2759000,
-          "max_benefit": 940000,
-          "source_url": "https://jetour-beta.ru/"
-        }
-      ],
-      "screens": [
-        "data/screens/123/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Каскад",
-      "template": "Каскад",
-      "status": "ok",
-      "seconds": 43,
-      "pages_opened": 9,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -6139,7 +6511,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 6,
+      "seconds": 5,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -6189,7 +6561,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 13,
+      "seconds": 11,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -6239,7 +6611,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 14,
+      "seconds": 16,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -6275,105 +6647,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 6,
-      "pages_opened": 6,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 157,
-      "company": "АРТЕКС ЛИСЯН",
-      "responsible": "Савастьянов А.А.",
-      "site": "artex-liauto.ru",
-      "brand": "Li Auto",
-      "models": [
-        {
-          "model": "Li L6",
-          "price": 6890000,
-          "max_benefit": "-",
-          "source_url": "https://artex-liauto.ru/models/li-l6/"
-        },
-        {
-          "model": "Li L7",
-          "price": 9019000,
-          "max_benefit": "-",
-          "source_url": "https://artex-liauto.ru/models/li-l7/"
-        },
-        {
-          "model": "Li L9",
-          "price": 10495000,
-          "max_benefit": "-",
-          "source_url": "https://artex-liauto.ru/models/li-l9/"
-        },
-        {
-          "model": "Li L8",
-          "price": 10390000,
-          "max_benefit": "-",
-          "source_url": "https://artex-liauto.ru/models/li-l8/"
-        },
-        {
-          "model": "L9 Livis",
-          "price": 12190000,
-          "max_benefit": "-",
-          "source_url": "https://artex-liauto.ru/models/li-l9-livis/"
-        }
-      ],
-      "screens": [
-        "data/screens/157/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 9,
-      "pages_opened": 8,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 165,
-      "company": "Эстео Артекс",
-      "responsible": "Савастьянов А.А.",
-      "site": "artex-esteo.ru",
-      "brand": "ESTEO",
-      "models": [
-        {
-          "model": "EXLANTIX ET8",
-          "price": 6790000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/et8/"
-        },
-        {
-          "model": "EXLANTIX ET",
-          "price": 5840000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/et/"
-        },
-        {
-          "model": "EXLANTIX ES",
-          "price": 5670000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru/exlantix/es/"
-        },
-        {
-          "model": "MX",
-          "price": 3890000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru"
-        },
-        {
-          "model": "V27",
-          "price": 4840000,
-          "max_benefit": "-",
-          "source_url": "https://artex-esteo.ru"
-        }
-      ],
-      "screens": [],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 5,
+      "seconds": 7,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -6439,7 +6713,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 7,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -6475,7 +6749,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -6541,7 +6815,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -6596,180 +6870,6 @@
       "diff": []
     },
     {
-      "id": 198,
-      "company": "ВипАвто Импортерский Джили",
-      "responsible": "Савастьянов А.А.",
-      "site": "geely-vip-auto.ru",
-      "brand": "Geely",
-      "models": [
-        {
-          "model": "EX5 Гибрид",
-          "price": 3229990,
-          "max_benefit": 250000,
-          "source_url": "https://geely-vip-auto.ru/models/model-ex5-em-i/"
-        },
-        {
-          "model": "Новый Coolray",
-          "price": 2624990,
-          "max_benefit": 150000,
-          "source_url": "https://geely-vip-auto.ru/models/coolray-2026/"
-        },
-        {
-          "model": "Cityray",
-          "price": 2499990,
-          "max_benefit": 455000,
-          "source_url": "https://geely-vip-auto.ru/models/cityray/"
-        },
-        {
-          "model": "Atlas",
-          "price": 3259990,
-          "max_benefit": 190000,
-          "source_url": "https://geely-vip-auto.ru/models/geely-atlas-2024/"
-        },
-        {
-          "model": "Okavango",
-          "price": 3514990,
-          "max_benefit": 350000,
-          "source_url": "https://geely-vip-auto.ru/models/okavango/"
-        },
-        {
-          "model": "Monjaro",
-          "price": 4409990,
-          "max_benefit": 190000,
-          "source_url": "https://geely-vip-auto.ru/models/monjaro/"
-        },
-        {
-          "model": "Preface",
-          "price": 3079990,
-          "max_benefit": 250000,
-          "source_url": "https://geely-vip-auto.ru/models/geely-preface/"
-        },
-        {
-          "model": "EX5",
-          "price": 4099990,
-          "max_benefit": 200000,
-          "source_url": "https://geely-vip-auto.ru/models/model-ex5/"
-        }
-      ],
-      "screens": [
-        "data/screens/198/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 9,
-      "pages_opened": 11,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 203,
-      "company": "ГАРАНТ СОИСТ",
-      "responsible": "Савастьянов А.А.",
-      "site": "soueast-automarket.ru",
-      "brand": "Soueast",
-      "models": [
-        {
-          "model": "S06",
-          "price": 2589000,
-          "max_benefit": "-",
-          "source_url": "https://soueast-automarket.ru/models/s06"
-        },
-        {
-          "model": "S07",
-          "price": 2999000,
-          "max_benefit": "-",
-          "source_url": "https://soueast-automarket.ru/models/s07"
-        },
-        {
-          "model": "S09",
-          "price": 3899000,
-          "max_benefit": "-",
-          "source_url": "https://soueast-automarket.ru/models/s09"
-        }
-      ],
-      "screens": [
-        "data/screens/203/model-2.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "ok",
-      "seconds": 10,
-      "pages_opened": 4,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 215,
-      "company": "Джили Пермь",
-      "responsible": "Савастьянов А.А.",
-      "site": "geely-davauto.ru",
-      "brand": "Geely",
-      "models": [
-        {
-          "model": "EX5 Гибрид",
-          "price": 3229990,
-          "max_benefit": 250000,
-          "source_url": "https://geely-davauto.ru/models/model-ex5-em-i/"
-        },
-        {
-          "model": "Новый Coolray",
-          "price": 2624990,
-          "max_benefit": 150000,
-          "source_url": "https://geely-davauto.ru/models/coolray-2026/"
-        },
-        {
-          "model": "Cityray",
-          "price": 2499990,
-          "max_benefit": 455000,
-          "source_url": "https://geely-davauto.ru/models/cityray/"
-        },
-        {
-          "model": "Atlas",
-          "price": 3259990,
-          "max_benefit": 190000,
-          "source_url": "https://geely-davauto.ru/models/geely-atlas-2024/"
-        },
-        {
-          "model": "Okavango",
-          "price": 3514990,
-          "max_benefit": 350000,
-          "source_url": "https://geely-davauto.ru/models/okavango/"
-        },
-        {
-          "model": "Monjaro",
-          "price": 4409990,
-          "max_benefit": 190000,
-          "source_url": "https://geely-davauto.ru/models/monjaro/"
-        },
-        {
-          "model": "Preface",
-          "price": 3079990,
-          "max_benefit": 250000,
-          "source_url": "https://geely-davauto.ru/models/geely-preface/"
-        },
-        {
-          "model": "EX5",
-          "price": 4099990,
-          "max_benefit": 200000,
-          "source_url": "https://geely-davauto.ru/models/model-ex5/"
-        }
-      ],
-      "screens": [
-        "data/screens/215/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 9,
-      "pages_opened": 11,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
       "id": 219,
       "company": "Демидыч Тенет Плюс",
       "responsible": "Савастьянов А.А.",
@@ -6793,7 +6893,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 6,
       "pages_opened": 3,
       "change": "Не изменилось",
       "changes": [],
@@ -6843,7 +6943,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 17,
+      "seconds": 16,
       "pages_opened": 8,
       "change": "Не изменилось",
       "changes": [],
@@ -6929,7 +7029,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 11,
+      "seconds": 12,
       "pages_opened": 7,
       "change": "Не изменилось",
       "changes": [],
@@ -7050,74 +7150,6 @@
       "diff": []
     },
     {
-      "id": 252,
-      "company": "Джили Импортерский",
-      "responsible": "Савастьянов А.А.",
-      "site": "geely-dynamica.ru",
-      "brand": "Geely",
-      "models": [
-        {
-          "model": "EX5 Гибрид",
-          "price": 3229990,
-          "max_benefit": 250000,
-          "source_url": "https://geely-dynamica.ru/models/model-ex5-em-i/"
-        },
-        {
-          "model": "Новый Coolray",
-          "price": 2624990,
-          "max_benefit": 150000,
-          "source_url": "https://geely-dynamica.ru/models/coolray-2026/"
-        },
-        {
-          "model": "Cityray",
-          "price": 2499990,
-          "max_benefit": 455000,
-          "source_url": "https://geely-dynamica.ru/models/cityray/"
-        },
-        {
-          "model": "Atlas",
-          "price": 3259990,
-          "max_benefit": 190000,
-          "source_url": "https://geely-dynamica.ru/models/geely-atlas-2024/"
-        },
-        {
-          "model": "Okavango",
-          "price": 3514990,
-          "max_benefit": 350000,
-          "source_url": "https://geely-dynamica.ru/models/okavango/"
-        },
-        {
-          "model": "Monjaro",
-          "price": 4409990,
-          "max_benefit": 190000,
-          "source_url": "https://geely-dynamica.ru/models/monjaro/"
-        },
-        {
-          "model": "Preface",
-          "price": 3079990,
-          "max_benefit": 250000,
-          "source_url": "https://geely-dynamica.ru/models/geely-preface/"
-        },
-        {
-          "model": "EX5",
-          "price": 4099990,
-          "max_benefit": 200000,
-          "source_url": "https://geely-dynamica.ru/models/model-ex5/"
-        }
-      ],
-      "screens": [
-        "data/screens/252/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 9,
-      "pages_opened": 10,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
       "id": 254,
       "company": "ДИНАМИКА ЧЕРИ АРХАНГЕЛЬСК",
       "responsible": "Савастьянов А.А.",
@@ -7147,7 +7179,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 5,
       "pages_opened": 5,
       "change": "Не изменилось",
       "changes": [],
@@ -7195,7 +7227,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 4,
+      "seconds": 3,
       "pages_opened": 2,
       "change": "Не изменилось",
       "changes": [],
@@ -7305,7 +7337,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 15,
+      "seconds": 19,
       "pages_opened": 7,
       "change": "Не изменилось",
       "changes": [],
@@ -7355,7 +7387,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 16,
+      "seconds": 19,
       "pages_opened": 7,
       "change": "Не изменилось",
       "changes": [],
@@ -7405,76 +7437,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 16,
+      "seconds": 20,
       "pages_opened": 7,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 314,
-      "company": "КОРСГРУПП ДЖИЛИ НОВОМОСКОВСК",
-      "responsible": "Савастьянов А.А.",
-      "site": "korsgroup-geely.ru",
-      "brand": "Geely",
-      "models": [
-        {
-          "model": "EX5 Гибрид",
-          "price": 3229990,
-          "max_benefit": 250000,
-          "source_url": "https://korsgroup-geely.ru/models/model-ex5-em-i/"
-        },
-        {
-          "model": "Новый Coolray",
-          "price": 2624990,
-          "max_benefit": 150000,
-          "source_url": "https://korsgroup-geely.ru/models/coolray-2026/"
-        },
-        {
-          "model": "Cityray",
-          "price": 2499990,
-          "max_benefit": 455000,
-          "source_url": "https://korsgroup-geely.ru/models/cityray/"
-        },
-        {
-          "model": "Atlas",
-          "price": 3259990,
-          "max_benefit": 190000,
-          "source_url": "https://korsgroup-geely.ru/models/geely-atlas-2024/"
-        },
-        {
-          "model": "Okavango",
-          "price": 3514990,
-          "max_benefit": 350000,
-          "source_url": "https://korsgroup-geely.ru/models/okavango/"
-        },
-        {
-          "model": "Monjaro",
-          "price": 4409990,
-          "max_benefit": 190000,
-          "source_url": "https://korsgroup-geely.ru/models/monjaro/"
-        },
-        {
-          "model": "Preface",
-          "price": 3079990,
-          "max_benefit": 250000,
-          "source_url": "https://korsgroup-geely.ru/models/geely-preface/"
-        },
-        {
-          "model": "EX5",
-          "price": 4099990,
-          "max_benefit": 200000,
-          "source_url": "https://korsgroup-geely.ru/models/model-ex5/"
-        }
-      ],
-      "screens": [
-        "data/screens/314/model-0.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка Perxis",
-      "template": "Perxis",
-      "status": "ok",
-      "seconds": 12,
-      "pages_opened": 10,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -7539,46 +7503,8 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 7,
+      "seconds": 5,
       "pages_opened": 6,
-      "change": "Не изменилось",
-      "changes": [],
-      "diff": []
-    },
-    {
-      "id": 316,
-      "company": "КОРСГРУПП СУИСТ КУРСК",
-      "responsible": "Савастьянов А.А.",
-      "site": "soueast-kors-kursk.ru",
-      "brand": "Soueast",
-      "models": [
-        {
-          "model": "S06",
-          "price": 2589000,
-          "max_benefit": "-",
-          "source_url": "https://soueast-kors-kursk.ru/models/s06"
-        },
-        {
-          "model": "S07",
-          "price": 2999000,
-          "max_benefit": "-",
-          "source_url": "https://soueast-kors-kursk.ru/models/s07"
-        },
-        {
-          "model": "S09",
-          "price": 3899000,
-          "max_benefit": "-",
-          "source_url": "https://soueast-kors-kursk.ru/models/s09"
-        }
-      ],
-      "screens": [
-        "data/screens/316/model-2.jpg"
-      ],
-      "comment": "Собрано по общему шаблону движка TradeDealer",
-      "template": "TradeDealer",
-      "status": "ok",
-      "seconds": 18,
-      "pages_opened": 4,
       "change": "Не изменилось",
       "changes": [],
       "diff": []
@@ -7643,7 +7569,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 7,
+      "seconds": 5,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
@@ -7709,7 +7635,7 @@
       "comment": "Собрано по общему шаблону движка Perxis",
       "template": "Perxis",
       "status": "ok",
-      "seconds": 5,
+      "seconds": 6,
       "pages_opened": 6,
       "change": "Не изменилось",
       "changes": [],
