@@ -105,6 +105,18 @@ test('листы таблицы: сводка по сайтам, проблем�
   for (const spec of Object.values(sheets)) assert.ok(spec.rows.every((r) => r.length === spec.columns.length));
 });
 
+test('сводка и основной лист одинаково отображают все статусы работы сайта', () => {
+  for (const health of Object.values(HEALTH)) {
+    const site = { id: 1, site: 'dealer.ru', health, reason: 'Исходная причина' };
+    const sheets = buildSheets({ health: { sites: [site] } });
+    const summary = sheets['Сводка'].rows[0];
+    const detailed = sheets['Сайты и скрипт'].rows[0];
+    assert.equal(summary[5], detailed[2], health);
+    assert.equal(summary[9], site.reason);
+    assert.ok(['Работает', 'Не работает', 'Проверить вручную'].includes(summary[5]));
+  }
+});
+
 test('выгрузка пишет в колонки человека по заголовкам и выбирает значения из его списков', () => {
   const spec = {
     columns: [{ title: 'ID' }, { title: 'Сайт' }, { title: 'Статус' }, { title: 'Изменения' }, { title: 'Пояснение' }],
