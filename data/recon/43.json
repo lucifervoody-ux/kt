@@ -6,7 +6,7 @@
  "engine": "WordPress",
  "final_url": "https://autolocman-probeg.ru/category/novosti-i-akcii/",
  "konget": [
-  "https://app.konget.ru/inject?token=58de53064efa44ed93bb30014dfa2903",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718526299",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://cars.jetour-ai71.ru/models/t1",
  "konget": [
-  "https://app.konget.ru/inject?token=de3d68dd8cf0443d93d0b3e4dc39d519",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718496453",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

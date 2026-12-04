@@ -6,7 +6,7 @@
  "engine": "Tilda",
  "final_url": "https://amk-sam.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=a72d5316dbcd46f48f62b5a7d548b2af",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718771350",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

@@ -6,7 +6,7 @@
  "engine": "Tilda",
  "final_url": "https://vw-artan.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=7f0617432dc2427d933e5b8349ba9cad",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718794143",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

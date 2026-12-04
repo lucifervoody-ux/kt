@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://avtoruss-service.ru/promo/darim-10000-na-obslujivanie-vashego-avtomobilya",
  "konget": [
-  "https://app.konget.ru/inject?token=c54b32807de64f05be9ebf8dd8c8c476",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718541124",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

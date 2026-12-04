@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://amg-commerce.ru/buildings/",
  "konget": [
-  "https://app.konget.ru/inject?token=23c10fb1e6c94ad1941c9d27a9072978",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718742503",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

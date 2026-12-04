@@ -6,7 +6,7 @@
  "engine": "Tilda",
  "final_url": "https://avtoban-moskvich.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=06c6f39c96e5463ba2470f2e107ff226",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718455138",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

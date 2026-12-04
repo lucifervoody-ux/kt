@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://aemholding.ru/cars/1689249",
  "konget": [
-  "https://app.konget.ru/inject?token=2b216a50f8b14470aef0f3f2025ffb65",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718696366",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

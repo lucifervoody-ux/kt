@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://vip-auto-tver.ru/cars/924965",
  "konget": [
-  "https://app.konget.ru/inject?token=aeec07fa5d74406193779ae4b06efd47",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718906576",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

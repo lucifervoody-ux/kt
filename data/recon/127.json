@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://jac-beta.ru/special-offers/6989",
  "konget": [
-  "https://app.konget.ru/inject?token=1b22d8b6ad5e4a54975257fee4420b0a",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718715985",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

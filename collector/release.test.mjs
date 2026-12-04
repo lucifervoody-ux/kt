@@ -3,9 +3,9 @@ import test from 'node:test';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { previousOf, splitUnverified, store } from './common.mjs';
+import { redactTokens, previousOf, splitUnverified, store } from './common.mjs';
 import { parseSites, validateExport } from './sheet.mjs';
-import { verifyExport } from './export.mjs';
+import { planExport, verifyExport } from './export.mjs';
 import { isModelPageLink, verifiedCardResults } from './site-profile.mjs';
 import { reportAvailability } from '../src/lib/status.js';
 import { cleanModel } from './lib.mjs';
@@ -122,4 +122,45 @@ test('обход моделей исключает фотогалерею до �
   assert.equal(isModelPageLink(home + 'models/geely-ex5?mobile', home), true);
   assert.equal(isModelPageLink(home + 'models/catalog.html', home), true);
   assert.equal(isModelPageLink('https://other.example/models/x', home), false);
+});
+
+test('выгрузка отклоняет точечные отчёты и несовместимые даты УТП', () => {
+  for (const field of ['health', 'konget', 'utp']) {
+    const r = reports();
+    r[field].partial = true;
+    assert.throws(() => validateExport(r), /завершённый отчёт/);
+  }
+  for (const date of ['2026-11-24', '2026-11-27']) {
+    const r = reports();
+    r.utp.checked_at = date;
+    assert.throws(() => validateExport(r), /24 часа/);
+  }
+});
+
+test('план выгрузки обнаруживает формулу в хвосте управляемой колонки', () => {
+  const properties = { title: 'Отчёт', sheetId: 1, gridProperties: { rowCount: 20 } };
+  const sheets = { Отчёт: { columns: [{title: 'ID'}, {title: 'Сайт'}], rows: [[1, 'example.org']] } };
+  const rows = [{ values: [{formattedValue: 'ID'}, {formattedValue: 'Сайт'}] }, ...Array.from({length: 12}, () => ({}))];
+  rows[12].values = [{userEnteredValue: {formulaValue: '=1'}}];
+  const grid = { sheets: [{ properties, data: [{rowData: rows}] }] };
+  assert.throws(() => planExport(sheets, { sheets: [{properties}] }, grid), /A13/);
+  rows[12].values.unshift({}, {});
+  assert.equal(planExport(sheets, { sheets: [{properties}] }, grid).requests.length, 2);
+});
+
+test('база сравнения учитывает успех и адрес каждого сайта', t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'monitor-history-'));
+  t.after(() => fs.rmSync(dir, {recursive: true, force: true}));
+  const db = store('utp', dir);
+  const a = {id: 1, site: 'a.example', status: 'ok', models: [{model: 'A'}]};
+  const b = {...a, id: 2, site: 'b.example'};
+  db.save({date: '2026-12-01', sites: [a, b]});
+  db.save({date: '2026-12-02', sites: [{...a, status: 'access_error'}, {...b, site: 'c.example'}]});
+  db.save({date: '2026-12-03', partial: true, sites: [{...a, models: [{model: 'B'}]}]});
+  assert.deepEqual([...db.successfulBySite('2026-12-03', [a,b]).values()], [a,b]);
+});
+
+test('снимки скрывают токены в URL и HTML без изменения статуса скрипта', () => {
+  assert.equal(redactTokens('/inject?x=1&amp;token=example123&other=1'), '/inject?x=1&amp;token=[redacted]&other=1');
+  assert.equal(redactTokens('Скрипт есть'), 'Скрипт есть');
 });

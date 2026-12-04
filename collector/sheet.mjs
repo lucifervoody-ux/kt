@@ -34,7 +34,7 @@ export function validateExport({ health, konget, utp, registry }) {
     ['Скрипт Конгет', konget, 'konget', KONGET, active],
     ['УТП', utp, 'change', CHANGE, active.filter(s => s.utp)],
   ]) {
-    if (!Array.isArray(report?.sites) || report.stopped || !Number.isFinite(Date.parse(report.checked_at))) {
+    if (!Array.isArray(report?.sites) || report.partial || report.stopped || !Number.isFinite(Date.parse(report.checked_at))) {
       throw new Error(`${name}: нужен завершённый отчёт. Запустите проверку повторно`);
     }
     assertUniqueIds(report.sites);
@@ -46,6 +46,10 @@ export function validateExport({ health, konget, utp, registry }) {
     if (missing.length) throw new Error(`${name}: нет результата по адресам из реестра (ID: ${missing.map(s => s.id).join(', ')})`);
   }
   if (health.checked_at !== konget.checked_at) throw new Error('Сайты и скрипт проверены в разных прогонах. Повторите объединённую проверку');
+  const elapsed = Date.parse(utp.checked_at) - Date.parse(health.checked_at);
+  if (active.some(site => site.utp) && (elapsed < 0 || elapsed > 24 * 3600_000)) {
+    throw new Error('Для выгрузки нужна проверка сайтов за 24 часа до сбора УТП. Повторите проверки');
+  }
 }
 
 export function buildSheets({ health, konget, utp, registry }) {

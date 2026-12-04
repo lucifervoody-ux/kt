@@ -6,7 +6,7 @@
  "engine": "Tilda",
  "final_url": "https://promo.geely-davauto.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=07c9864c75244467be518bbd2dea0b2a",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718957634",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

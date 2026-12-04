@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://dialog-kazan-haval.ru/owners/",
  "konget": [
-  "https://app.konget.ru/inject?token=9325cb14ecf14510b187f51024ff0a4f",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793719017024",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

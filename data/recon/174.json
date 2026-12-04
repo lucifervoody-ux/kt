@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://chery-bars.ru/customers/buy/offers/",
  "konget": [
-  "https://app.konget.ru/inject?token=28e9242f68be44a5889268385a148365",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718829409",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

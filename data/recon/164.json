@@ -6,7 +6,7 @@
  "engine": "TradeDealer",
  "final_url": "https://gac-artex-rnd.ru/models/gs4?mobile",
  "konget": [
-  "https://app.konget.ru/inject?token=5f26e4111f91490ca04dc70724f64243",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718806097",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

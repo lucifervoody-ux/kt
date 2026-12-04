@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://jetour-beta.ru/models/t1-hybrid",
  "konget": [
-  "https://app.konget.ru/inject?token=6a504f992fa94e9c8f6711b59b1d54ef",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718720966",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

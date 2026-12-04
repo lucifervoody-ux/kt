@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://promo.armada-okt-haval.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=84ceccbb89884e6e96b16f432e16aa5f",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718785852",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

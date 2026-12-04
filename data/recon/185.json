@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://borishof-havalpro.ru/owners/",
  "konget": [
-  "https://app.konget.ru/inject?token=336ef547fff044938d5420b6b47847a9",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718856088",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

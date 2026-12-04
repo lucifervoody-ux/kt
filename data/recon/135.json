@@ -6,7 +6,7 @@
  "engine": "Tilda",
  "final_url": "https://promo.alfitplus.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=a28347f4df774936bc1ff3e73c9f225e",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718736857",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

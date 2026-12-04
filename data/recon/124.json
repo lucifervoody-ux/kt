@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://tenet-beta-pulkovo.ru/models/",
  "konget": [
-  "https://app.konget.ru/inject?token=12878c40f2e54151a73d561cbfb3a889",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718709297",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

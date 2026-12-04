@@ -12,8 +12,19 @@ export const ROOT = path.resolve(import.meta.dirname, '..');
 export const SCENARIOS = path.join(ROOT, 'scenarios');
 export const DATA = path.join(ROOT, 'data');
 
+export function redactTokens(text) {
+  const values = new Set();
+  const masked = text.replace(/([?&](?:amp;)?token=)([a-z0-9._~%+\/-]+)/gi, (_, prefix, value) => {
+    if (/^[a-z0-9]{32}$/i.test(value)) values.add(value);
+    return prefix + '[redacted]';
+  });
+  let result = masked;
+  for (const value of values) result = result.replaceAll(value, '[redacted]');
+  return result;
+}
+
 export function log(...args) {
-  console.log(new Date().toISOString().slice(11, 19), ...args);
+  console.log(new Date().toISOString().slice(11, 19), 'Konget Monitor', ...args.map(arg => typeof arg === 'string' ? redactTokens(arg) : arg));
 }
 
 // Сценарии сайтов (scenarios/*.yaml): где на сайте модели, цены и выгоды — нужны для сверки УТП.
@@ -144,11 +155,33 @@ export function store(kind, data = DATA) {
       }
       return null;
     },
+    successfulBySite(today, sites) {
+      const byId = new Map();
+      const wanted = new Map(sites.map(site => [String(site.id), siteAddress(site.site)]));
+      function include(report) {
+        if (!report || report.date > today || report.partial || report.stopped) return;
+        for (const row of report.sites || []) {
+          const id = String(row.id);
+          if (wanted.get(id) === siteAddress(row.site) && row.status === 'ok' && row.models?.length) {
+            byId.set(id, row);
+            wanted.delete(id);
+          }
+        }
+      }
+      include(readJson(path.join(dir, 'latest.json')));
+      if (fs.existsSync(history)) {
+        for (const file of fs.readdirSync(history).sort().reverse()) {
+          if (!wanted.size) break;
+          if (/^\d{4}-\d{2}-\d{2}\.json$/.test(file) && file.slice(0, 10) <= today) include(readJson(path.join(history, file)));
+        }
+      }
+      return byId;
+    },
     // Пишет итог и удаляет историю старше 3,5 месяцев.
     save(report) {
       assertUniqueIds(report.sites);
       fs.mkdirSync(history, { recursive: true });
-      const text = JSON.stringify(report, null, 2);
+      const text = redactTokens(JSON.stringify(report, null, 2));
       fs.writeFileSync(path.join(dir, 'latest.json'), text);
       if (!report.partial && !report.stopped) fs.writeFileSync(path.join(history, `${report.date}.json`), text);
       const dates = fs.readdirSync(history).map((f) => f.replace('.json', ''));

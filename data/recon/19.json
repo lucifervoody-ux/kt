@@ -6,7 +6,7 @@
  "engine": "TradeDealer",
  "final_url": "https://avtoban-jetour.ru/purchase/credit?main_menu#/credit/new/jetour?year=2026",
  "konget": [
-  "https://app.konget.ru/inject?token=5908c212d5074e1ca9ca16cec2706517",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718455307",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

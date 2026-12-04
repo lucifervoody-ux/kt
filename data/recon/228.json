@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://demidich-chery.ru/customers/buy/offers/",
  "konget": [
-  "https://app.konget.ru/inject?token=0e3c348876d6449297200c14e9f75274",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718986707",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

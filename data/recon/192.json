@@ -6,7 +6,7 @@
  "engine": "Joomla",
  "final_url": "https://mtz.ru/catalog/traktory",
  "konget": [
-  "https://app.konget.ru/inject?token=9d59364f896d4394bfb3e3a6d841d856",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718881567",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

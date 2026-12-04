@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useHistory } from 'react-router-dom';
 import {
-  IonContent, IonIcon, IonPage, IonRefresher, IonRefresherContent, IonSpinner, useIonAlert, useIonToast,
+  IonContent, IonIcon, IonPage, IonRefresher, IonRefresherContent, IonSpinner, useIonAlert, useIonToast, useIonViewWillEnter,
 } from '@ionic/react';
 import { play, keyOutline, alertCircle, lockClosed, gridOutline, openOutline } from 'ionicons/icons';
 import { useApp } from '../lib/AppContext';
@@ -81,8 +81,8 @@ function JobCard({ job, index }) {
           role: 'destructive',
           handler: () => {
             stop(job.key)
-              .then(() => toast({ message: 'Останавливаю. Проверенное сохранится через минуту.', duration: 3500, color: 'warning', position: 'top' }))
-              .catch((e) => toast({ message: e.message, duration: 4000, color: 'danger', position: 'top' }));
+              .then(() => toast({ header: 'Konget Monitor', message: 'Останавливаю. Проверенное сохранится через минуту.', duration: 3500, color: 'warning', position: 'top' }))
+              .catch((e) => toast({ header: 'Konget Monitor', message: e.message, duration: 4000, color: 'danger', position: 'top' }));
           },
         },
       ],
@@ -100,9 +100,9 @@ function JobCard({ job, index }) {
     }
     try {
       await start(job.key);
-      toast({ message: job.started, duration: 3500, color: 'success', position: 'top' });
+      toast({ header: 'Konget Monitor', message: job.started, duration: 3500, color: 'success', position: 'top' });
     } catch (e) {
-      toast({ message: e.message, duration: 4000, color: 'danger', position: 'top' });
+      toast({ header: 'Konget Monitor', message: e.message, duration: 4000, color: 'danger', position: 'top' });
     }
   };
 
@@ -143,6 +143,7 @@ function JobCard({ job, index }) {
 }
 
 export default function Home() {
+  useIonViewWillEnter(() => { document.title = 'Konget Monitor'; });
   const { settings, refresh, error } = useApp();
   return (
     <IonPage>
@@ -153,8 +154,8 @@ export default function Home() {
 
         <div className="page wide">
           <header className="greet">
-            <h1>УТП Конгет</h1>
-            <div className="greet-small">Проверка сайтов дилеров</div>
+            <h1>Konget Monitor</h1>
+            <div className="greet-small">Проверка сайтов дилеров · Версия {__MONITOR_VERSION__}</div>
           </header>
 
           {!settings.token && (

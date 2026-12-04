@@ -1,6 +1,6 @@
 {
-  "name": "УТП Конгет",
-  "short_name": "УТП",
+  "name": "Konget Monitor",
+  "short_name": "Konget Monitor",
   "description": "Сбор цен и выгод с сайтов дилеров",
   "start_url": "./",
   "scope": "./",

@@ -6,7 +6,7 @@
  "engine": "Joomla",
  "final_url": "https://hc-russia.ru/customer-center/company-clients",
  "konget": [
-  "https://app.konget.ru/inject?token=5f292978dc64484b98021c7c4066a832",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718876637",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

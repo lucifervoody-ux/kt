@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://hongqi-avangard.ru/pages/finance",
  "konget": [
-  "https://app.konget.ru/inject?token=e65cb9d66e9e4eac8b4314d4b520201e",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718420728",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

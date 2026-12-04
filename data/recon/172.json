@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://bars-havalpro.ru/owners/",
  "konget": [
-  "https://app.konget.ru/inject?token=05a6c820e02c4947bcfea110e5dc769c",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718827393",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

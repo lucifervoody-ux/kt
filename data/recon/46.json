@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://uaz-avtomarket.ru/cars/stock-new",
  "konget": [
-  "https://app.konget.ru/inject?token=5843235006ec489981f0301f9b70f00a",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718528380",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

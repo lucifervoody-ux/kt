@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://geely-vip-auto.ru/models/",
  "konget": [
-  "https://app.konget.ru/inject?token=51e62dbc129e4236b6c38e8ef02137cf",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718914684",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

@@ -6,7 +6,7 @@
  "engine": "TradeDealer",
  "final_url": "https://jetour-ai71.ru/purchase/credit?main_menu#/credit/new/jetour?year=2026",
  "konget": [
-  "https://app.konget.ru/inject?token=0f2b93ec7ed14b948c1673ed9ba81021",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718490566",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],
