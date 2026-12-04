@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://chery-spb-pulkovo.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=998bf2f7dcfa46a7a2d2b24a37114ea9",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718734875",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

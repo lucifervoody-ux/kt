@@ -6,7 +6,7 @@
  "engine": "1С-Битрикс",
  "final_url": "https://artexauto.ru/catalog/new/",
  "konget": [
-  "https://app.konget.ru/inject?token=35311542dcd1439bb9535c2e24197110",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718802316",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

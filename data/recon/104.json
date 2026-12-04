@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://agat30-chery.ru/customers/buy/offers/",
  "konget": [
-  "https://app.konget.ru/inject?token=d8d85ce7bf4f4b46b9ef47487b40b143",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718670176",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

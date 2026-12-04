@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://kia-avtoban.ru/models/",
  "konget": [
-  "https://app.konget.ru/inject?token=a30120e4563f4000bf64bf30f248f6b6",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718460643",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

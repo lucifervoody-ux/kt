@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://deepal-avtoban.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=bf2f4bfbb1e54174892c9d4c5a370d30",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718442729",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

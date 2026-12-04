@@ -6,7 +6,7 @@
  "engine": "TradeDealer",
  "final_url": "https://volga-avtomarket.ru/models/volga-k50",
  "konget": [
-  "https://app.konget.ru/inject?token=c517cb3b80d0428aa46c0039f29b4e12",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718526737",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

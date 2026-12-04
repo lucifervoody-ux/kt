@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://avtoduk-exeed.ru/buy/test-drive/",
  "konget": [
-  "https://app.konget.ru/inject?token=af1ff2f3ca4647c5bed86f89a96037ff",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718577091",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

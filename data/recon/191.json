@@ -6,7 +6,7 @@
  "engine": "Joomla",
  "final_url": "https://traktor-velikan.ru/technics/traktor",
  "konget": [
-  "https://app.konget.ru/inject?token=87df7a6e4ca343b18ae6a6252ca80ae5",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718873241",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://chery-beta-pulkovo.ru/customers/buy/offers/",
  "konget": [
-  "https://app.konget.ru/inject?token=7499b8b0e330417da273f2640e521421",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718729937",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

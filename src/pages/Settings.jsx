@@ -1,12 +1,12 @@
 import { useState } from 'react';
-import { IonContent, IonIcon, IonInput, IonPage, IonSpinner, useIonToast } from '@ionic/react';
+import { IonContent, IonIcon, IonInput, IonPage, IonSpinner, useIonToast, useIonViewWillEnter } from '@ionic/react';
 import { checkmarkCircle, keyOutline, openOutline, lockClosed } from 'ionicons/icons';
 import { useApp } from '../lib/AppContext';
 import { checkToken } from '../lib/github';
 
 const STEPS = [
   <>Открой на GitHub <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">создание ключа <IonIcon icon={openOutline} /></a></>,
-  <>Имя — «УТП Конгет», срок — например, год</>,
+  <>Имя — «Konget Monitor», срок — например, год</>,
   <><b>Repository access</b> → Only select repositories → <b>kt</b></>,
   <><b>Permissions</b> → Actions: <b>Read and write</b>, Contents: <b>Read-only</b></>,
   <>Нажми <b>Generate token</b>, скопируй ключ и вставь ниже</>,
@@ -23,6 +23,7 @@ const SHEET_STEPS = (repo) => [
 ];
 
 export default function Settings() {
+  useIonViewWillEnter(() => { document.title = 'Настройки · Konget Monitor'; });
   const { settings, setSettings, refresh } = useApp();
   const [repo, setRepo] = useState(settings.repo);
   const [token, setToken] = useState(settings.token);
@@ -36,7 +37,7 @@ export default function Settings() {
     setSettings(next);
     const res = next.token ? await checkToken(next) : { ok: true, text: 'Сохранено. Без ключа можно только смотреть результаты.' };
     setBusy(false);
-    toast({ message: res.text, duration: 3500, color: res.ok ? 'success' : 'danger', position: 'top' });
+    toast({ header: 'Konget Monitor', message: res.text, duration: 3500, color: res.ok ? 'success' : 'danger', position: 'top' });
     refresh();
   };
 

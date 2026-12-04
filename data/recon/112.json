@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://promo.aem-tank.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=a0404ef98a7048d3a23e9dfeb8633b8d",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718684636",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

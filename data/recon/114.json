@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://sale.aem-haval.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=094b97d6da39445f8266289e2283f666",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718685861",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

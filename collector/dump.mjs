@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
-import { ROOT, log, runQueue } from './common.mjs';
+import { ROOT, log, redactTokens, runQueue } from './common.mjs';
 
 const OUT = path.join(ROOT, 'debug');
 const urls = String(process.argv[2] || process.env.URLS || '').split(/[\s,]+/).filter(Boolean)
@@ -26,11 +26,11 @@ async function main() {
         for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 150)); }
       });
       await page.waitForTimeout(1500);
-      fs.writeFileSync(path.join(OUT, `${name}.html`), await page.content());
-      fs.writeFileSync(path.join(OUT, `${name}.txt`), `${page.url()}\n\n${await page.evaluate(() => document.body.innerText)}`);
+      fs.writeFileSync(path.join(OUT, `${name}.html`), redactTokens(await page.content()));
+      fs.writeFileSync(path.join(OUT, `${name}.txt`), redactTokens(`${page.url()}\n\n${await page.evaluate(() => document.body.innerText)}`));
       log(`сохранил ${url}`);
     } catch (e) {
-      fs.writeFileSync(path.join(OUT, `${name}.txt`), `ОШИБКА ${e.message.split('\n')[0]}`);
+      fs.writeFileSync(path.join(OUT, `${name}.txt`), redactTokens(`ОШИБКА ${e.message.split('\n')[0]}`));
       log(`не открылась ${url}: ${e.message.split('\n')[0]}`);
     } finally {
       await context.close();

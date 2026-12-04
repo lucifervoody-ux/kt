@@ -50,6 +50,8 @@ export function planExport(sheets, info, grid) {
     const last = Math.min(rowCount, first + spec.rows.length);
     checks.push({ title, first, last, columns: placed, range: `'${title}'!A${first}:${letter(endColumn)}${last}` });
     for (const { index, values } of placed) {
+      const formulaRow = rows.findIndex((row, i) => i >= first - 1 && row.values?.[index]?.userEnteredValue?.formulaValue);
+      if (formulaRow >= 0) throw new Error(`«${title}»!${letter(index)}${formulaRow + 1}: формула в колонке выгрузки. Запись остановлена`);
       requests.push({ updateCells: {
         range: { sheetId, startRowIndex: first - 1, endRowIndex: rowCount, startColumnIndex: index, endColumnIndex: index + 1 },
         fields: 'userEnteredValue',
@@ -96,8 +98,8 @@ export async function exportResults({ dryRun = false } = {}) {
   const info = await api(token, `${SHEETS_API}/${id}?fields=${encodeURIComponent('properties.title,sheets.properties(sheetId,title,gridProperties.rowCount)')}`);
   const titles = Object.keys(sheets);
   // Шапка ищется в первых строках листа, данные пишутся под ней, но не выше строки 3 (B3).
-  const ranges = titles.map((t) => `'${t}'!1:8`);
-  const fields = 'sheets(properties.title,data(rowData.values(formattedValue,dataValidation.condition.values)))';
+  const ranges = titles.map((t) => `'${t}'`);
+  const fields = 'sheets(properties.title,data(rowData.values(userEnteredValue/formulaValue,formattedValue,dataValidation.condition.values)))';
   const grid = await api(token, `${SHEETS_API}/${id}?${ranges.map((r) => `ranges=${encodeURIComponent(r)}`).join('&')}&fields=${encodeURIComponent(fields)}`);
 
   const { requests, checks } = planExport(sheets, info, grid);

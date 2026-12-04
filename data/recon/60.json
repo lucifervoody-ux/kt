@@ -6,7 +6,7 @@
  "engine": "WordPress",
  "final_url": "https://avtotrade-kostroma.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=e12a1bb182644206ac95da6914307345",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718565437",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

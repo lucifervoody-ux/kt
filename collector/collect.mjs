@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import {
-  SKIP_REASON, host, loadSites, previousOf, readJson, siteUrl, splitUnverified, store,
+  SKIP_REASON, host, loadSites, previousOf, redactTokens, readJson, siteUrl, splitUnverified, store,
 } from './common.mjs';
 import { BLOCKED, detectEngine } from './checks.mjs';
 import { isModelPageLink, modelRoute, profileRows, sameSite, verifiedCardResults } from './site-profile.mjs';
@@ -104,7 +104,7 @@ async function snapshot(page, site, name) {
   const screen = `data/screens/${site.id}/${name}.jpg`;
   const captured = await page.screenshot({ path: path.join(ROOT, screen), fullPage: true, type: 'jpeg', quality: 50, timeout: 10000 })
     .then(() => true, () => false);
-  fs.writeFileSync(path.join(SCREENS, String(site.id), `${name}.html`), await page.content());
+  fs.writeFileSync(path.join(SCREENS, String(site.id), `${name}.html`), redactTokens(await page.content()));
   return captured ? screen : null;
 }
 
@@ -595,7 +595,7 @@ async function main() {
   const now = new Date();
   const today = now.toISOString().slice(0, 10);
   const previous = utpStore.previous(today, true);
-  const prevById = new Map((previous?.sites || []).map((s) => [String(s.id), s]));
+  const prevById = utpStore.successfulBySite(today, scenarios);
   log(`Сайтов к проверке: ${scenarios.length}. Прошлый сбор: ${previous?.date || 'нет'}`);
 
   // CHROMIUM_PATH: путь к своему браузеру, если Playwright не скачал свой.

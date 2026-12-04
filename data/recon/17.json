@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://avtoban-changanauto.ru/customers/dealer",
  "konget": [
-  "https://app.konget.ru/inject?token=2914c5d6f3c0480f852dd89bd480fd66",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718448296",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

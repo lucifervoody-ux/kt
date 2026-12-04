@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://tradein-vip.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=9b99dd9064424eb593f4f16b9dcf77b4",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718897984",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

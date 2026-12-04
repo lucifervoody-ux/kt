@@ -1,6 +1,6 @@
 # Выгрузка в Google-таблицу. Запускается кнопкой «Выгрузить данные в таблицу» в приложении.
 # Нужны секреты GOOGLE_SERVICE_ACCOUNT и SHEET_ID (Settings → Secrets and variables → Actions).
-name: Выгрузка в таблицу
+name: Konget Monitor — Выгрузка в таблицу
 
 on:
   workflow_dispatch:

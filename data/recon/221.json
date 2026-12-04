@@ -6,7 +6,7 @@
  "engine": "Tilda",
  "final_url": "https://dalex-group.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=c9213682495d4ab680e2b70693fb94ab",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718966341",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

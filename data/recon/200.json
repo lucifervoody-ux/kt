@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://solaris-vip-auto.ru/models/krs",
  "konget": [
-  "https://app.konget.ru/inject?token=7b7d3e000fcd4c53933aac3653d45a3f",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718902553",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

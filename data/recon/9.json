@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://avangard-spb-tank.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=ed528beca9b8446f973a43bdf2b1e59f",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718433023",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

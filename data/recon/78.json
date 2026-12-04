@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://agat-havalpro.ru/owners/",
  "konget": [
-  "https://app.konget.ru/inject?token=0a83f0af52954ddb83761945638dd5ae",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718613665",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

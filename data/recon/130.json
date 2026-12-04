@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://chery-center-spb.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=850f81b1ea364d3c8f84f0d1027e6e2d",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718728152",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

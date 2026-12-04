@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://autoimport-tmb-havalpro.ru/owners/",
  "konget": [
-  "https://app.konget.ru/inject?token=2d750f31f59e42c786ba868df20c9402",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718469597",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

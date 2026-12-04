@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://bestune-betaonego.ru/offers/7496",
  "konget": [
-  "https://app.konget.ru/inject?token=4fd6052703f74fb6bff6893bebd1e194",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718712717",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

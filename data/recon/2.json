@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://lixiang-avangard.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=1923ed39a3c343069442a4313476c508",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718420676",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

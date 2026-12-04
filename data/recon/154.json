@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://antikorservis-chery.ru/customers/buy/offers/",
  "konget": [
-  "https://app.konget.ru/inject?token=717e530dad5d4afda2838c063fde4116",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718777720",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

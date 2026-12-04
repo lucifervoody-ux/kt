@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://lada-davauto.ru/offers/5329",
  "konget": [
-  "https://app.konget.ru/inject?token=1a1439350b3740fa8c073a3fd14feae0",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718944599",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

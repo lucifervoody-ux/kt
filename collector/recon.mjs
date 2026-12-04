@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
-import { DATA, argValue, loadSites, log, runQueue, siteUrl } from './common.mjs';
+import { DATA, argValue, loadSites, log, redactTokens, runQueue, siteUrl } from './common.mjs';
 import { detectEngine } from './checks.mjs';
 
 const PARALLEL = Number(process.env.PARALLEL) || 6;
@@ -114,7 +114,7 @@ async function main() {
   await runQueue(sites, PARALLEL, async (site) => {
     const r = await look(browser, site);
     rows.push({ id: site.id, engine: r.engine || '' });
-    fs.writeFileSync(path.join(OUT, `${site.id}.json`), JSON.stringify({ id: site.id, site: site.site, brand: site.brand, ...r }, null, 1));
+    fs.writeFileSync(path.join(OUT, `${site.id}.json`), redactTokens(JSON.stringify({ id: site.id, site: site.site, brand: site.brand, ...r }, null, 1)));
     log(`[${site.id}] ${site.site}: ${r.engine || r.error}`);
   }, save);
   await browser.close();

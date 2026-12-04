@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://region62-chery.ru/customers/buy/offers/",
  "konget": [
-  "https://app.konget.ru/inject?token=976978764fe04fa19e92c33c1e995ee9",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718501094",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

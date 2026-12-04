@@ -6,7 +6,7 @@
  "engine": "WordPress",
  "final_url": "https://auto-locman.ru/maintenance/credit/",
  "konget": [
-  "https://app.konget.ru/inject?token=cfa78e80ab284be8b8e149c8439e6155",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718515007",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://amkcentr-chery.ru/customers/buy/offers/",
  "konget": [
-  "https://app.konget.ru/inject?token=5f98d34e39ea412f82af8101a05c3e24",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718754321",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

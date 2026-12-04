@@ -6,7 +6,7 @@
  "engine": "TradeDealer",
  "final_url": "https://kgm-betasever.ru/purchase/trade-in",
  "konget": [
-  "https://app.konget.ru/inject?token=558319d5d315425b900d293f195a37aa",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718698200",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

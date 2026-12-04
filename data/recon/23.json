@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://sprobegom.avtodel.com/cars/1045725",
  "konget": [
-  "https://app.konget.ru/inject?token=f5a7cd6e845e40d2a6b9313460a377f8",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718467110",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

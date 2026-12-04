@@ -6,7 +6,7 @@
  "engine": "Tilda",
  "final_url": "https://swm-beta-kudrovo.tilda.ws/",
  "konget": [
-  "https://app.konget.ru/inject?token=82936377b8874058b295dcb3295f6ff8",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718728566",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

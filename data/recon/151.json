@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://jetour-amr.ru/cars/1393192",
  "konget": [
-  "https://app.konget.ru/inject?token=28fe2fec3b4a4994ac52017734c26444",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718770173",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

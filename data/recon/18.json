@@ -6,7 +6,7 @@
  "engine": "Next.js",
  "final_url": "https://solaris-avtoban.ru/models/solaris-hc",
  "konget": [
-  "https://app.konget.ru/inject?token=8640cf44896f4b62bf30fb531779845c",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718453169",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://omoda-agat-nn.ru/customers/",
  "konget": [
-  "https://app.konget.ru/inject?token=9bba85d4d4584eb999ae7a7ec63831b0",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718678999",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

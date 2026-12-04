@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://kmv-havalpro.ru/cars/1733886",
  "konget": [
-  "https://app.konget.ru/inject?token=3e18e8d6fa5148baa44eee871a20cd4a",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718595503",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

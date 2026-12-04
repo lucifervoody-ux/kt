@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://lp.tank-borishof.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=2459a4bcaf184cd2a39749ce85d0b8a3",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718859322",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

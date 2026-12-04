@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://uni-demidich.ru/customers/dealer",
  "konget": [
-  "https://app.konget.ru/inject?token=e17a5fa8f8c94ee08a09c6effa59ac49",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718979060",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

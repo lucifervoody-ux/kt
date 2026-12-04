@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://demidich-changanauto.ru/customers/dealer",
  "konget": [
-  "https://app.konget.ru/inject?token=cbf878fddf5d4ba6967d1d3b88c9f88e",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718978258",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

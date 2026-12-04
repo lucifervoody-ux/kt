@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://dialog-almet-haval.ru/owners/",
  "konget": [
-  "https://app.konget.ru/inject?token=63c9486e4f7148808a14fa8e74291c0f",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793719019505",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://artex-liauto.ru/technologies/",
  "konget": [
-  "https://app.konget.ru/inject?token=f120e3072ad14993924bff7e06eb32b4",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718796863",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

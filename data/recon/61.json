@@ -6,7 +6,7 @@
  "engine": "Perxis",
  "final_url": "https://avtotrade-haval.ru/owners/",
  "konget": [
-  "https://app.konget.ru/inject?token=332cbd397bdd47c7ad359a1398fdea26",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718564150",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

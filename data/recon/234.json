@@ -6,7 +6,7 @@
  "engine": "1С-Битрикс",
  "final_url": "https://www.demidich.ru/cars/",
  "konget": [
-  "https://app.konget.ru/inject?token=273e2dd635ca4ab9b7c5a2f0a48e8317",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793719001106",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

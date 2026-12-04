@@ -6,7 +6,7 @@
  "engine": "Не определён",
  "final_url": "https://jetour-64.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=9d41209e39194e4b9d55823e2ac238da",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718769460",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],

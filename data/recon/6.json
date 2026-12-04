@@ -6,7 +6,7 @@
  "engine": "Nuxt",
  "final_url": "https://belgee-lahta.ru/",
  "konget": [
-  "https://app.konget.ru/inject?token=deb618487f2341febe2092b64b7642e7",
+  "https://app.konget.ru/inject?token=[redacted]",
   "https://cdn.konget.ru/client?no_cache=1793718420637",
   "https://cdn.konget.ru/client/static/css/app.dc15c9b92b75050435a5.css"
  ],
