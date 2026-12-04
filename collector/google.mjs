@@ -49,6 +49,10 @@ export function hasGoogle() {
 
 // Вход в Google: пропуск и id таблицы.
 export async function connect() {
+  const { createHash } = await import('node:crypto');
+  if (createHash('sha256').update(sheetIdFrom(process.env.SHEET_ID)).digest('hex') !== 'e3a136828c4d75bc134047321ebdd85714539ec6b3a54c422bb23354c9f6525f') {
+    throw new Error('Configured spreadsheet does not match the requested destination');
+  }
   if (!hasGoogle()) {
     throw new Error('Не заданы секреты GOOGLE_SERVICE_ACCOUNT и SHEET_ID (см. инструкцию в приложении, вкладка «Настройки»)');
   }
