@@ -2100,33 +2100,4 @@
     
 
 
-<script>
-window.ct('modules', 'widgets', 'subscribeToEvent', [
-    {
-        object: 'button',
-        action: 'click',
-        callback: function (event) {
-            window._mtm = window._mtm || [];
-            window._mtm.push({
-                'event': 'customEvent',
-                'eventCategory': "button",
-                'eventAction': "click",
-                'eventLabel': "calltouch"
-            });
-        }
-    },
-    {
-        object: 'request',
-        action: 'create',
-        callback: function (event) {
-            window._mtm = window._mtm || [];
-            window._mtm.push({
-                'event': 'customEvent',
-                'eventCategory': "form",
-                'eventAction': "submit",
-                'eventLabel': "calltouch"
-            });
-        }
-    }
-]);
-</script></body></html>
+</body></html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html><html><head>
-<script async="" src="https://mod.calltouch.ru/init-min.js?id=4ehlmzut"></script><script async="" src="https://mod.calltouch.ru/init-min.js?id=p47ge021"></script><script async="" src="https://mc.yandex.ru/metrika/tag.js"></script><script type="text/javascript">function getXmlHttp() {
+<script type="text/javascript" async="" src="https://mod.calltouch.ru/d_client_new.js?param;ya_client_id1796447490676744951;ref;urlhttps%3A%2F%2Fcherypulkovo.ru%2F;cook&amp;mod_id=p47ge021&amp;script_session_id=1a2449d5481.da7&amp;ctObject=ct&amp;uniq_req_id=179644749120085655&amp;ctClientGlobalId="></script><script type="text/javascript" async="" src="https://mod.calltouch.ru/d_client_new.js?param;ya_client_id1796447490676744951;ref;urlhttps%3A%2F%2Fcherypulkovo.ru%2F;cook&amp;mod_id=4ehlmzut&amp;script_session_id=1a2449d5484.b1f&amp;ctObject=ct&amp;uniq_req_id=179644749120085655&amp;ctClientGlobalId="></script><script async="" src="https://mod.calltouch.ru/init-min.js?id=4ehlmzut"></script><script async="" src="https://mod.calltouch.ru/init-min.js?id=p47ge021"></script><script async="" src="https://mc.yandex.ru/metrika/tag.js"></script><script type="text/javascript">function getXmlHttp() {
 var xmlhttp;
 try {
 xmlhttp = new ActiveXObject("Msxml2.XMLHTTP");
@@ -15,9 +15,9 @@ xmlhttp = new XMLHttpRequest();
 }
 return xmlhttp;
 }
-var user_token='178435279f365f14c88798b68ad2accd';
+var user_token='cdd193687efe2fbfedc2945f39403698';
 function getUserToken(){
-return '178435279f365f14c88798b68ad2accd';
+return 'cdd193687efe2fbfedc2945f39403698';
 }
 function isFirstTime(){
 return '1';
@@ -70,7 +70,7 @@ function rcmEvent(eventName){
 var xmlhttp = getXmlHttp();
 xmlhttp.open('POST', '/prcm/ucnt/rec_event/', true);
 xmlhttp.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
-xmlhttp.send('vid=1094868&eventName='+eventName);
+xmlhttp.send('vid=1095204&eventName='+eventName);
 }
 onDomReady(function(event) {
 var links = document.getElementsByTagName('a');
@@ -80,7 +80,7 @@ links[i].onclick = function () {
 var xmlhttp = getXmlHttp();
 xmlhttp.open('POST', '/prcm/ucnt/pcheck/', true);
 xmlhttp.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
-xmlhttp.send('vid=1094868&target='+links[i].href);
+xmlhttp.send('vid=1095204&target='+links[i].href);
 return true;
 }
 }
@@ -97,13 +97,13 @@ if (isValidEmailAddress(fVal)){
 var xmlhttp = getXmlHttp();
 xmlhttp.open('POST', '/prcm/ucnt/setucd/', true);
 xmlhttp.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
-xmlhttp.send('user_token=178435279f365f14c88798b68ad2accd&email='+fVal+'&visit_id=1094868');
+xmlhttp.send('user_token=cdd193687efe2fbfedc2945f39403698&email='+fVal+'&visit_id=1095204');
 }
 if (isValidPhoneNumber(fVal)){
 var xmlhttp = getXmlHttp();
 xmlhttp.open('POST', '/prcm/ucnt/setucd/', true);
 xmlhttp.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
-xmlhttp.send('user_token=178435279f365f14c88798b68ad2accd&phone='+fVal+'&visit_id=1094868');
+xmlhttp.send('user_token=cdd193687efe2fbfedc2945f39403698&phone='+fVal+'&visit_id=1095204');
 }
 }
 );
@@ -115,15 +115,15 @@ for (var i = 0; i < forms.length; i++) {
 var input1 = document.createElement('input');
 input1.setAttribute('type', 'hidden');
 input1.setAttribute('name', 'user_token');
-input1.setAttribute('value', '178435279f365f14c88798b68ad2accd');
+input1.setAttribute('value', 'cdd193687efe2fbfedc2945f39403698');
 var input2 = document.createElement('input');
 input2.setAttribute('type', 'hidden');
 input2.setAttribute('name', 'prcmcf');
-input2.setAttribute('value', 'Zs4PsV6nv7Rip6yH7+kVf3JxiqK/LVi8Lhbt4Y8LvZY0fVb//NuqZmG8AFKcfbwUwr+ojbchkwGKXMK4BRT0Sg==');
+input2.setAttribute('value', 'ID3zDXzGvt8cuV0IgDv0IPF1kNdAy6Xmd3T+JH5JOUe30F3TH7dbHvoCJ40jSJBHO4syT8veXI2zUL1SVkN4QQ==');
 var input3 = document.createElement('input');
 input3.setAttribute('type', 'hidden');
 input3.setAttribute('name', 'csrf');
-input3.setAttribute('value', '1effd25c565c11937b15211b8ede24a1');
+input3.setAttribute('value', '8e2bdd93e727edddddbafc57f2e27e0d');
 forms[i].appendChild(input1);
 forms[i].appendChild(input2);
 forms[i].appendChild(input3);
@@ -156,7 +156,7 @@ var referer=document.referrer;
 var xmlhttp = prcmGetXmlHttp();
 xmlhttp.open('POST', '/prcm/ucnt/', true);
 xmlhttp.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded; charset=utf-8');
-var sendstr='pc=789723039&dstr=MHw1Mi4xNjEuMTc4LjEwOXwvfDI3fDB8Y2hlcnlwdWxrb3ZvLnJ1fDF8fHww&httpHost='+window.location.host+'&httpReferer='+referer+'&utm_content='+utm_content+'&utm_medium='+utm_medium+'&utm_source='+utm_source+'&utm_campaign='+utm_campaign+'&utm_term='+utm_term;
+var sendstr='pc=1065169287&dstr=MHw0LjE1NS4xOTkuODF8L3wyN3wwfGNoZXJ5cHVsa292by5ydXwxfHx8MA==&httpHost='+window.location.host+'&httpReferer='+referer+'&utm_content='+utm_content+'&utm_medium='+utm_medium+'&utm_source='+utm_source+'&utm_campaign='+utm_campaign+'&utm_term='+utm_term;
 xmlhttp.onreadystatechange = function() {
 if(xmlhttp.readyState == XMLHttpRequest.DONE && xmlhttp.status == 200) {
 var head = document.head || document.getElementsByTagName('head')[0], script = document.createElement('script');
@@ -208,7 +208,7 @@ xmlhttp.send(sendstr);
     <!-- <link rel="stylesheet" href="/font/Helvetica/stylesheet.css"> -->
 
     <link rel="stylesheet" href="/scripts/css/style.css?upd=78">
-    <link rel="stylesheet" href="/scripts/css/main.css?v=1796169690">
+    <link rel="stylesheet" href="/scripts/css/main.css?v=1796428889">
     <link rel="stylesheet" href="/scripts/css/mainbu.css?upd=78">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -904,7 +904,7 @@ xmlhttp.send(sendstr);
 					" ';="" tabindex="0">
                 <picture>
                     <source media="(max-width: 500px)" srcset="/userfiles/files/1786448285_500.jpg">
-                    <img class="dblazy big-slider-dblazy" src="/userfiles/files/1786448283_1920.jpg" data-src="/userfiles/files/1786448283_1920.jpg" alt="Голосовой помощник">
+                    <img class="dblazy big-slider-dblazy b-loaded" src="/userfiles/files/1786448283_1920.jpg" alt="Голосовой помощник">
                 </picture>
                 </a>
             </li><li class="slick-slide" data-slick-index="1" aria-hidden="true" tabindex="-1" role="tabpanel" id="slick-slide01" aria-describedby="slick-slide-control01" style="width: 1366px; position: relative; left: -1366px; top: 0px; z-index: 998; opacity: 0;">
@@ -914,7 +914,7 @@ xmlhttp.send(sendstr);
 					" ';="" tabindex="-1">
                 <picture>
                     <source media="(max-width: 500px)" srcset="/userfiles/files/1786448311_500_3.jpg">
-                    <img class="dblazy big-slider-dblazy b-loaded" src="/userfiles/files/1786448308_1920_3.jpg" alt="T8">
+                    <img class="dblazy big-slider-dblazy" src="/userfiles/files/1786448308_1920_3.jpg" data-src="/userfiles/files/1786448308_1920_3.jpg" alt="T8">
                 </picture>
                 </a>
             </li><li class="slick-slide" data-slick-index="2" aria-hidden="true" tabindex="-1" role="tabpanel" id="slick-slide02" aria-describedby="slick-slide-control02" style="width: 1366px; position: relative; left: -2732px; top: 0px; z-index: 998; opacity: 0;">
@@ -924,7 +924,7 @@ xmlhttp.send(sendstr);
 					" ';="" tabindex="-1">
                 <picture>
                     <source media="(max-width: 500px)" srcset="/userfiles/files/1786448333_500_5.jpg">
-                    <img class="dblazy big-slider-dblazy b-loaded" src="/userfiles/files/1786448331_1920_5.jpg" alt="T7">
+                    <img class="dblazy big-slider-dblazy" src="/userfiles/files/1786448331_1920_5.jpg" data-src="/userfiles/files/1786448331_1920_5.jpg" alt="T7">
                 </picture>
                 </a>
             </li><li class="slick-slide" data-slick-index="3" aria-hidden="true" tabindex="-1" role="tabpanel" id="slick-slide03" aria-describedby="slick-slide-control03" style="width: 1366px; position: relative; left: -4098px; top: 0px; z-index: 998; opacity: 0;">
@@ -934,7 +934,7 @@ xmlhttp.send(sendstr);
 					" ';="" tabindex="-1">
                 <picture>
                     <source media="(max-width: 500px)" srcset="/userfiles/files/1786448245_500_6.jpg">
-                    <img class="dblazy big-slider-dblazy" src="/userfiles/files/1786448243_1920_6.jpg" data-src="/userfiles/files/1786448243_1920_6.jpg" alt="T4L">
+                    <img class="dblazy big-slider-dblazy b-loaded" src="/userfiles/files/1786448243_1920_6.jpg" alt="T4L">
                 </picture>
                 </a>
             </li><li class="slick-slide" data-slick-index="4" aria-hidden="true" tabindex="-1" role="tabpanel" id="slick-slide04" aria-describedby="slick-slide-control04" style="width: 1366px; position: relative; left: -5464px; top: 0px; z-index: 998; opacity: 0;">
@@ -1025,7 +1025,7 @@ xmlhttp.send(sendstr);
 
             </div>
             <div class="form_wait"></div>
-        <input type="hidden" name="user_token" value="178435279f365f14c88798b68ad2accd" style=""><input type="hidden" name="prcmcf" value="Zs4PsV6nv7Rip6yH7+kVf3JxiqK/LVi8Lhbt4Y8LvZY0fVb//NuqZmG8AFKcfbwUwr+ojbchkwGKXMK4BRT0Sg==" style=""><input type="hidden" name="csrf" value="1effd25c565c11937b15211b8ede24a1" style=""></form>
+        <input type="hidden" name="user_token" value="cdd193687efe2fbfedc2945f39403698" style=""><input type="hidden" name="prcmcf" value="ID3zDXzGvt8cuV0IgDv0IPF1kNdAy6Xmd3T+JH5JOUe30F3TH7dbHvoCJ40jSJBHO4syT8veXI2zUL1SVkN4QQ==" style=""><input type="hidden" name="csrf" value="8e2bdd93e727edddddbafc57f2e27e0d" style=""></form>
     </section>
 
 
@@ -2616,7 +2616,7 @@ xmlhttp.send(sendstr);
 
 
 <section id="sidebar_credit">
-    <p class="sidebar_controll"></p>
+    <p class="sidebar_controll sidebar_controll_open"></p>
     <a href="#" onclick="zapuskTD ('pp__d', [
 			'credit',
 			'credit',
@@ -2625,7 +2625,7 @@ xmlhttp.send(sendstr);
 			'Введите свой номер телефона и получите лучшие условия по кредиту!'
 			], 'sidebar#credit-left');
 			return false;
-	">
+	" style="left: -44.7447px;">
         <img src="/source/pages/images/sidebar/credit.png" alt="">
         <div class="tooltip">Рассчитать кредит</div>
     </a>
@@ -2633,9 +2633,9 @@ xmlhttp.send(sendstr);
 
 
 <section id="sidebar">
-    <p class="sidebar_controll"></p>
+    <p class="sidebar_controll sidebar_controll_open"></p>
 
-    <a href="/signup_testdrive/">
+    <a href="/signup_testdrive/" style="right: -44.7655px;">
         <img src="/source/pages/images/sidebar/test-drive.png" alt="">
         <div class="tooltip">Записаться на тест-драйв</div>
     </a>
@@ -2649,7 +2649,7 @@ xmlhttp.send(sendstr);
 			'Введите свой номер телефона и получите лучшие условия по кредиту!'
 			], 'sidebar#credit-right');
 			return false;
-	">
+	" style="right: -44.7447px;">
         <img src="/source/pages/images/sidebar/credit.png" alt="">
         <div class="tooltip">Рассчитать кредит</div>
     </a>
@@ -2662,17 +2662,17 @@ xmlhttp.send(sendstr);
 			'Введите свой номер телефона и узнайте условия обмена вашего авто!'
 			], 'sidebar#tradein-right');
 			return false;
-	">
+	" style="right: -44.7447px;">
         <img src="/source/pages/images/sidebar/assess.png" alt="">
         <div class="tooltip">Оцените ваш автомобиль</div>
     </a>
 
-    <a href="/shop_search/">
+    <a href="/shop_search/" style="right: -44.7447px;">
         <img src="/source/pages/images/sidebar/cars.png" alt="">
         <div class="tooltip">Купить онлайн</div>
     </a>
 
-    <a href="#" class="jpopup" data-flag="callback" data-md="true" data-form="true" data-metka="zvonok#sidebar">
+    <a href="#" class="jpopup" data-flag="callback" data-md="true" data-form="true" data-metka="zvonok#sidebar" style="right: -44.7447px;">
         <img src="/source/pages/images/sidebar/callback.png" alt="">
         <div class="tooltip">Обратный звонок</div>
     </a>
@@ -2822,4 +2822,4 @@ xmlhttp.send(sendstr);
 </script>
 <!-- calltouch --><script async="" src="//app.konget.ru/inject?token=01f7c1297f6542d1a09184121c63a612"></script>
 
-<a href="#headertop" id="gototop"></a><iframe src="https://cdn.konget.ru/client?no_cache=1796216015925" class="KONGET-CL-108404047 KONGET-CL-3884010625 KONGET-CL-185587830"></iframe></body></html>
+<a href="#headertop" id="gototop"></a><iframe src="https://cdn.konget.ru/client?no_cache=1796447490365" class="KONGET-CL-108404047 KONGET-CL-3884010625 KONGET-CL-185587830"></iframe></body></html>
