@@ -1,6 +1,7 @@
+import { publicHtml } from './public-html.mjs';
 import { chromium } from 'playwright';
 import {
-  HEALTH, HEALTH_ORDER, KONGET, KONGET_ORDER, kongetVerdict, changedSince, countBy, detectEngine, healthVerdict, sortBy,
+  BLOCKED, PROTECTED_CODES, HEALTH, HEALTH_ORDER, KONGET, KONGET_ORDER, kongetVerdict, changedSince, countBy, detectEngine, healthVerdict, sortBy,
 } from './checks.mjs';
 import {
   argValue, keepUnchecked, loadSites, log, previousOf, runQueue, siteBase, siteUrl, store,
@@ -10,7 +11,7 @@ const PARALLEL = Number(process.env.PARALLEL) || 6;
 const TIMEOUT = 30_000;
 const RETRY_TIMEOUT = 60_000;
 
-async function checkOnce(browser, site, timeout) {
+async function checkOnce(browser, site, timeout, retry = false) {
   const context = await browser.newContext({ locale: 'ru-RU', viewport: { width: 1366, height: 900 } });
   const page = await context.newPage();
   const requests = [];
@@ -37,7 +38,10 @@ async function checkOnce(browser, site, timeout) {
     let dom = await page.content().catch(() => '');
     const status = res?.status() || 0;
     // Контейнер тегов может добавить скрипт через несколько секунд после загрузки.
-    const deadline = Date.now() + (Number(process.env.SETTLE_MS) || 12_000);
+    if (retry && status >= 200 && status < 300 && !BLOCKED.test(await page.title().catch(() => ''))) {
+      await page.evaluate(() => window.scrollBy(0, 320)).catch(() => {});
+    }
+    const deadline = Date.now() + (Number(process.env.SETTLE_MS) || (retry ? 18_000 : 12_000));
     while (status < 400 && Date.now() < deadline && !requests.some((u) => /app\.konget\.ru\/inject\?[^#]*token=/i.test(u)) && !/app\.konget\.ru\/inject\?token=/i.test(html + dom)) {
       await page.waitForTimeout(500);
       dom = await page.content().catch(() => '');
@@ -64,11 +68,25 @@ async function checkOnce(browser, site, timeout) {
 // Если сайт не ответил, но это может быть временным или закрытым доступом, пробуем ещё раз, подольше.
 export async function checkSite(browser, site) {
   const first = await checkOnce(browser, site, TIMEOUT);
-  if (!first.error && ![HEALTH.manual, HEALTH.stub].includes(healthVerdict({ ...first, site: site.site, finalUrl: first.final_url }).health)) return first;
-  const retry = await checkOnce(browser, site, RETRY_TIMEOUT);
-  const best = retry.error && !first.error ? first : retry;
-  const evidence = [first, retry].find(attempt => kongetVerdict(attempt).tokens.length);
-  return evidence ? { ...best, requests: [...(best.requests || []), ...(evidence.requests || [])], html: evidence.html, bundles: evidence.bundles, dom: best.dom || evidence.dom } : best;
+  const firstHealth = healthVerdict({ ...first, site: site.site, finalUrl: first.final_url }).health;
+  if (!first.error && ![HEALTH.manual, HEALTH.stub].includes(firstHealth) && kongetVerdict(first).konget !== KONGET.manual) return first;
+  const retry = await checkOnce(browser, site, RETRY_TIMEOUT, true);
+  const retryHealth = healthVerdict({ ...retry, site: site.site, finalUrl: retry.final_url }).health;
+  const healthy = [HEALTH.ok, HEALTH.slow];
+  const best = (retry.error && !first.error) || (healthy.includes(firstHealth) && !healthy.includes(retryHealth)) ? first : retry;
+  const evidence = [best, first, retry].find(attempt => kongetVerdict(attempt).tokens.length);
+  const incompletePage = best.status === 200 && (best.text || '').trim().length < 80;
+  const protectedPage = [first, retry].some(raw => PROTECTED_CODES.includes(raw.status)
+    || BLOCKED.test([raw.title, raw.text?.slice(0, 2000)].join(' ')));
+  if (!evidence && !protectedPage && (incompletePage || /timeout/i.test(best.error || ''))) {
+    const context = await browser.newContext();
+    try {
+      const html = await publicHtml(context.request, siteUrl(site));
+      if (!BLOCKED.test(html.replace(/<[^>]+>/g, ' ').slice(0, 2000)) && kongetVerdict({ html }).tokens.length) return { ...best, html };
+    } catch { /* Нет независимого подтверждения подключения скрипта. */ }
+    finally { await context.close(); }
+  }
+  return evidence ? { ...best, requests: [...(best.requests || []), ...(evidence.requests || [])], html: evidence.html, bundles: evidence.bundles, dom: evidence.dom } : best;
 }
 
 async function main() {

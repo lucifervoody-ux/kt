@@ -6,6 +6,7 @@
 // 2. Открывает страницы сайта в браузере и берёт модели, цены и выгоды по сценарию.
 // 3. Сравнивает с прошлым сбором и пишет итог в data/utp/latest.json и data/utp/history/<дата>.json.
 
+import { publicHtml } from './public-html.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
@@ -284,7 +285,7 @@ async function collectModelPages(context, site, cfg) {
 
 async function autoScroll(page) {
   await page.evaluate(async () => {
-    const height = document.body.scrollHeight;
+    const height = document.scrollingElement?.scrollHeight || document.body?.scrollHeight || 0;
     for (let y = 0; y < height; y += Math.max(600, Math.ceil(height / 30))) {
       window.scrollTo(0, y);
       await new Promise((r) => setTimeout(r, 150));
@@ -317,14 +318,14 @@ function fromTemplate(site, t) {
 const profiles = new Map(Object.entries(JSON.parse(fs.readFileSync(path.join(TEMPLATES, 'sites.json'), 'utf8')))
   .map(([address, profile]) => [host(address), profile]));
 
-async function collectSite(browser, site) {
+export async function collectSite(browser, site) {
   const profile = profiles.get(host(site.site));
-  if (profile) site.profile = profile;
+  if (profile && String(profile.id) === String(site.id)) site.profile = profile;
   if (!site.pages?.length && !site.models) {
     const known = healthById.get(String(site.id));
     let engine = known && host(known.site) === host(site.site) ? known.engine : '';
     if (site.profile && site.profile.engine !== '*' && !templates.has(engine)) engine = site.profile.engine;
-    if (!engine || !templates.has(engine)) {
+    if ((!engine || !templates.has(engine)) && !site.profile?.readStaticCardsFirst) {
       // Движок неизвестен или для него ещё нет шаблона: открываем главную, определяем движок
       // и сохраняем снимок — по нему можно сделать шаблон.
       const context = await browser.newContext({ locale: 'ru-RU', viewport: { width: 1366, height: 900 }, ignoreHTTPSErrors: false });
@@ -368,6 +369,46 @@ async function collectSite(browser, site) {
   return collectSiteWith(browser, site);
 }
 
+async function readStaticOffers(context, site) {
+  const html = await publicHtml(context.request, siteUrl(site));
+  if (!html) return null;
+  const staticRows = [];
+  const page = await context.newPage();
+  try {
+    const {text, cards, scoped} = await page.evaluate(({markup, cfg}) => {
+      const doc = new DOMParser().parseFromString(markup, 'text/html');
+      doc.querySelectorAll('script,style,noscript,svg,template').forEach(el => el.remove());
+      const cards = [...doc.querySelectorAll('.t-rec')].map(card => [...card.querySelectorAll('.tn-atom')].map(el => el.textContent));
+      const scoped = cfg ? [...doc.querySelectorAll(cfg.card)].map(card => {
+        const label = card.querySelector(cfg.model);
+        const raw = cfg.model_attr ? label?.getAttribute(cfg.model_attr) || '' : label?.textContent || '';
+        const model = Object.entries(cfg.model_map || {}).find(([key]) => raw.includes(key))?.[1] || (cfg.model_attr ? '' : raw);
+        return {model, price: cfg.price ? card.querySelector(cfg.price)?.textContent || '' : '',
+          benefit: cfg.benefit ? [...card.querySelectorAll(cfg.benefit)].map(el => el.textContent).join(' | ') : ''};
+      }) : [];
+      const walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
+      const lines = [];
+      while (walker.nextNode()) lines.push(walker.currentNode.textContent.trim());
+      return {text: lines.filter(Boolean).join('\n'), cards, scoped};
+    }, {markup: html, cfg: site.profile?.card});
+    if (!BLOCKED.test(text.slice(0, 2000))) {
+      for (const item of scoped) {
+        const model = cleanModel(item.model, site.brand);
+        const prices = isVehiclePrice(item.price) ? parsePrices(item.price).filter(n => n >= MIN_PRICE && n <= MAX_PRICE) : [];
+        const benefit = benefitTotal(item.benefit);
+        if (model && (prices.length || benefit)) staticRows.push({model, price: prices.length ? Math.min(...prices) : '-', max_benefit: benefit || '-', source_url: siteUrl(site)});
+      }
+      const offers = [...staticRows, ...labelledOffers(text, site, site.profile?.modelNames), ...atomOffers(cards, site)];
+      if (offers.some(row => Number.isFinite(row.price) || Number.isFinite(row.max_benefit))) {
+        site.sourceText = text;
+        site.offerCards = cards;
+        return { rows: staticRows, text };
+      }
+    }
+  } finally { await page.close(); }
+  return null;
+}
+
 async function collectSiteWith(browser, site) {
   const base = {
     id: site.id, company: site.company || '', responsible: site.responsible || '', site: site.site, brand: site.brand || '', file: site.file,
@@ -384,6 +425,14 @@ async function collectSiteWith(browser, site) {
     const notes = [];
     let domainCards = [];
     let anyOpened = false;
+    if (site.profile?.readStaticCardsFirst) {
+      const first = await readStaticOffers(context, site).catch(() => null);
+      if (first?.rows.length) {
+        rows.push(...first.rows);
+        site.staticRows = first.rows;
+        anyOpened = true;
+      }
+    }
     let unfinished = false;
     let autoUsed = false;
     // auto: сначала ищем карточки моделей на главной без селекторов; нашлись — обход моделей не нужен.
@@ -471,45 +520,12 @@ async function collectSiteWith(browser, site) {
     }
     if (!site.expired && (!anyOpened || (site.profile?.card && !rows.some(r => Number.isFinite(r.price))))) {
       // Доступ к статической версии иногда сохраняется при сбое браузерной загрузки.
-      try {
-        const response = await fetch(siteUrl(site), { redirect: 'error', signal: AbortSignal.timeout(15000) });
-        if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) throw new Error('Нет HTML страницы');
-        const html = await response.text();
-        const page = await context.newPage();
-        try {
-          const {text, cards, scoped} = await page.evaluate(({markup, cfg}) => {
-            const doc = new DOMParser().parseFromString(markup, 'text/html');
-            doc.querySelectorAll('script,style,noscript,svg,template').forEach(el => el.remove());
-            const cards = [...doc.querySelectorAll('.t-rec')].map(card => [...card.querySelectorAll('.tn-atom')].map(el => el.textContent));
-            const scoped = cfg ? [...doc.querySelectorAll(cfg.card)].map(card => {
-              const label = card.querySelector(cfg.model);
-              const raw = cfg.model_attr ? label?.getAttribute(cfg.model_attr) || '' : label?.textContent || '';
-              const model = Object.entries(cfg.model_map || {}).find(([key]) => raw.includes(key))?.[1] || (cfg.model_attr ? '' : raw);
-              return {model, price: cfg.price ? card.querySelector(cfg.price)?.textContent || '' : '',
-                benefit: cfg.benefit ? [...card.querySelectorAll(cfg.benefit)].map(el => el.textContent).join(' | ') : ''};
-            }) : [];
-            const walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
-            const lines = [];
-            while (walker.nextNode()) lines.push(walker.currentNode.textContent.trim());
-            return {text: lines.filter(Boolean).join('\n'), cards, scoped};
-          }, {markup: html, cfg: site.profile?.card});
-          if (!BLOCKED.test(text.slice(0, 2000))) {
-            for (const item of scoped) {
-              const model = cleanModel(item.model, site.brand);
-              const prices = isVehiclePrice(item.price) ? parsePrices(item.price).filter(n => n >= MIN_PRICE && n <= MAX_PRICE) : [];
-              const benefit = benefitTotal(item.benefit);
-              if (model && (prices.length || benefit)) rows.push({model, price: prices.length ? Math.min(...prices) : '-', max_benefit: benefit || '-', source_url: siteUrl(site)});
-            }
-            const offers = [...rows, ...labelledOffers(text, site, site.profile?.modelNames), ...atomOffers(cards, site)];
-            if (offers.some(row => Number.isFinite(row.price) || Number.isFinite(row.max_benefit))) {
-              site.sourceText = text;
-              site.offerCards = cards;
-              anyOpened = true;
-              notes.push('Предложения подтверждены в HTML главной. Проверка в браузере не завершена');
-            }
-          }
-        } finally { await page.close(); }
-      } catch { /* Сохраняем причины основной ошибки доступа. */ }
+      const fallback = await readStaticOffers(context, site).catch(() => null);
+      if (fallback) {
+        rows.push(...fallback.rows);
+        anyOpened = true;
+        notes.push('Предложения подтверждены в HTML главной. Проверка в браузере не завершена');
+      }
     }
     if (!anyOpened) return { ...base, status: 'access_error', comment: notes.join('; ') };
 
@@ -667,7 +683,7 @@ async function main() {
           const labelled = labelledOffers(site.sourceText || site.visibleText, site, site.profile?.modelNames);
           const cards = atomOffers(site.offerCards || [], site);
           const covered = new Set(cards.map(row => modelKey(row.model)));
-          const confirmed = [...cards, ...labelled.filter(row => !covered.has(modelKey(row.model)))]
+          const confirmed = mergeModels([...(site.staticRows || []), ...cards, ...labelled.filter(row => !covered.has(modelKey(row.model)))])
             .filter(row => Number.isFinite(row.price) || Number.isFinite(row.max_benefit))
             .map(row => ({...row, source_url: siteUrl(site)}));
           resolve({ id: site.id, site: site.site, brand: site.brand, company: site.company,
@@ -689,7 +705,7 @@ async function main() {
   await browser.close();
 }
 
-main().catch((e) => {
+if (process.argv[1] === import.meta.filename) main().catch((e) => {
   console.error(e);
   process.exit(1);
 });

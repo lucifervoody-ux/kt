@@ -1,3 +1,7 @@
+import { checkSite } from './health.mjs';
+import { kongetVerdict, KONGET } from './checks.mjs';
+import { reconcileOffers } from './offers.mjs';
+import { publicHtml } from './public-html.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
@@ -163,4 +167,47 @@ test('база сравнения учитывает успех и адрес к
 test('снимки скрывают токены в URL и HTML без изменения статуса скрипта', () => {
   assert.equal(redactTokens('/inject?x=1&amp;token=example123&other=1'), '/inject?x=1&amp;token=[redacted]&other=1');
   assert.equal(redactTokens('Скрипт есть'), 'Скрипт есть');
+});
+
+test('при переходе между страницами источник соответствует минимальной цене М90', () => {
+  const page = {model: 'М90', modelDetail: true, price: 3819000, max_benefit: 500000, source_url: 'https://dealer.example/models/m90/'};
+  const home = {model: 'М90', price: 3812000, max_benefit: 500000};
+  const site = {site: 'dealer.example', brand: 'Москвич'};
+  const [row] = reconcileOffers([page], [home], site);
+  assert.equal(row.price, 3812000);
+  assert.equal(row.source_url, 'https://dealer.example');
+});
+
+test('чтение HTML следует только редиректам своего сайта и принимает только успешный HTML', async () => {
+  for (const [location, code, want] of [['/catalog', 200, 'html'], ['/catalog', 403, ''], ['https://other.example', 200, '']]) {
+    const urls = [];
+    let disposed = 0;
+    const request = {get: async (url, options) => {
+      urls.push(url);
+      assert.equal(options.maxRedirects, 0);
+      const status = urls.length === 1 ? 302 : code;
+      return {headers: () => ({location, 'content-type': 'text/html'}), status: () => status,
+        ok: () => status === 200, text: async () => 'html', dispose: async () => disposed++};
+    }};
+    assert.equal(await publicHtml(request, 'https://dealer.example'), want);
+    assert.equal(urls.length, location.startsWith('https:') ? 1 : 2);
+    assert.equal(disposed, urls.length);
+  }
+});
+
+test('после таймаута независимый HTTP-ответ может подтвердить только найденный скрипт', async () => {
+  for (const html of ['<script src="//app.konget.ru/inject?token=sampleValue"></script>', '<html></html>']) {
+    const browser = {newContext: async () => ({
+      close: async () => {},
+      newPage: async () => ({on() {}, async goto() {throw new Error('Timeout 30000ms exceeded');}}),
+      request: {get: async () => ({
+        headers: () => ({'content-type': 'text/html'}), status: () => 200, ok: () => true,
+        text: async () => html, dispose: async () => {},
+      })},
+    })};
+    const raw = await checkSite(browser, {site: 'dealer.example'});
+    assert.match(raw.error, /Timeout/);
+    const verdict = kongetVerdict(raw);
+    assert.equal(verdict.konget, html.includes('inject') ? KONGET.ok : KONGET.down);
+  }
 });

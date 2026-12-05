@@ -183,7 +183,9 @@ export function reconcileOffers(rows, labelled, site) {
     const useDetail = modelDetail && validPrice(row.price);
     const price = confirmedPrice && !useDetail ? fact.price : row.price;
     const maxBenefit = !modelDetail && Number.isFinite(fact?.max_benefit) ? fact.max_benefit : row.max_benefit;
-    kept.push({...row, model, price, max_benefit: maxBenefit});
+    const source = confirmedPrice && !useDetail && price !== row.price
+      ? { source_url: /^https?:/.test(site.site) ? site.site : 'https://' + site.site } : {};
+    kept.push({...row, ...source, model, price, max_benefit: maxBenefit});
   }
   return mergeModels([...kept, ...labelled.map(row => ({...row, source_url: /^https?:/.test(site.site) ? site.site : 'https://'+site.site}))]);
 }
