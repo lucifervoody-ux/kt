@@ -38,7 +38,7 @@ const STUB = [
 
 // Защита сайта не пускает проверку (часто закрыт доступ из-за рубежа, откуда работает GitHub).
 // Людям сайт может открываться, но проверить его программа не может.
-export const BLOCKED = /визит заблокирован|access blocked|web\s+page\s+blocked|access\s+denied|403\s+forbidden|доступ\s+(запрещ[её]н|ограничен)|подтвердите,?\s+что\s+вы\s+не\s+робот|checking\s+your\s+browser/i;
+export const BLOCKED = /визит заблокирован|access blocked|web\s+page\s+blocked|access\s+denied|403\s+forbidden|доступ\s+(запрещ[её]н|ограничен)|подтвердите,?\s+что\s+вы\s+не\s+робот|checking\s+your\s+browser|the url you requested has been blocked/i;
 
 // Итог проверки сайта по тому, что вернул браузер.
 // Ошибки, после которых точно ясно, что сайт не работает: домена нет или сервер сам отказал.

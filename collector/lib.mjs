@@ -178,7 +178,10 @@ export function mergeModels(rows) {
       byKey.set(key, { ...r, model: r.model.replace(/\s+/g, ' ').trim() });
       continue;
     }
-    if (r.price !== '-' && (prev.price === '-' || r.price < prev.price)) prev.price = r.price;
+    if (r.price !== '-' && (prev.price === '-' || r.price < prev.price)) {
+      prev.price = r.price;
+      if (r.source_url) prev.source_url = r.source_url;
+    }
     if (r.max_benefit !== '-' && (prev.max_benefit === '-' || r.max_benefit > prev.max_benefit)) {
       prev.max_benefit = r.max_benefit;
     }

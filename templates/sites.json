@@ -464,6 +464,7 @@
     ]
   },
   "sale.gac-autoimport.ru": {
+    "readStaticCardsFirst": true,
     "id": 27,
     "engine": "*",
     "brand": "GAC",
